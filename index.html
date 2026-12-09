@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f2ea" />
+    <meta
+      name="description"
+      content="Veyra is an independent global consultancy shaping strategy, digital products and intelligent operations for ambitious organisations."
+    />
+    <meta property="og:title" content="Veyra — Clarity for consequential decisions" />
+    <meta
+      property="og:description"
+      content="Strategy, design and technology for organisations navigating change."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Veyra" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Veyra — Clarity for consequential decisions" />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og-image.jpg" />
+    <meta name="author" content="Veyra" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="Veyra Journal" href="%BASE_URL%feed.xml" />
+    <title>Veyra — Clarity for consequential decisions</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "%VITE_SITE_URL%/#organization",
+            "name": "Veyra",
+            "url": "%VITE_SITE_URL%",
+            "logo": "%VITE_SITE_URL%/icon-512.png",
+            "description": "An independent global consultancy working across strategy, design and technology.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "18 Clerkenwell Green",
+              "addressLocality": "London",
+              "postalCode": "EC1R 0DP",
+              "addressCountry": "GB"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "email": "hello@veyra.com",
+              "contactType": "customer service"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "%VITE_SITE_URL%/#website",
+            "name": "Veyra",
+            "url": "%VITE_SITE_URL%",
+            "publisher": { "@id": "%VITE_SITE_URL%/#organization" },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "%VITE_SITE_URL%/search?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      }
+    </script>
+    <noscript>
+      <style>.reveal{opacity:1!important;transform:none!important}</style>
+    </noscript>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('veyra-theme');
+          var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Veyra Journal</title>
+    <link>https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal</link>
+    <description>Ideas on strategy, technology, design and the craft of deciding well.</description>
+    <language>en-GB</language>
+    <lastBuildDate>Wed, 09 Dec 2026 17:05:50 GMT</lastBuildDate>
+    <atom:link href="https://jawadiftikhar-dev.github.io/veyra-global-consulting/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The boardroom agenda for 2027</title>
+      <link>https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/boardroom-agenda-2027</link>
+      <guid isPermaLink="true">https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/boardroom-agenda-2027</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Strategy</category>
+      <description>Five questions we expect boards to be judged on in the year ahead, and how to get ahead of them.</description>
+    </item>
+    <item>
+      <title>The quiet advantage: decision quality at scale</title>
+      <link>https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/decision-quality-at-scale</link>
+      <guid isPermaLink="true">https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/decision-quality-at-scale</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Strategy</category>
+      <description>Most transformation programmes optimise the work. The durable advantage comes from improving the decisions around it.</description>
+    </item>
+    <item>
+      <title>AI won’t fix a broken operating model</title>
+      <link>https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/ai-wont-fix-a-broken-operating-model</link>
+      <guid isPermaLink="true">https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/ai-wont-fix-a-broken-operating-model</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>AI</category>
+      <description>The most expensive AI programme is the one that automates a process nobody should be running.</description>
+    </item>
+    <item>
+      <title>Designing trust into digital services</title>
+      <link>https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/designing-trust-into-digital-services</link>
+      <guid isPermaLink="true">https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/designing-trust-into-digital-services</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Design</category>
+      <description>Trust is not a visual style. It is the accumulated evidence that a service will do what it says, especially when something goes wrong.</description>
+    </item>
+    <item>
+      <title>The new economics of customer retention</title>
+      <link>https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/new-economics-of-retention</link>
+      <guid isPermaLink="true">https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/new-economics-of-retention</guid>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+      <category>Strategy</category>
+      <description>Retention is not a discount strategy. It is the accumulated value of keeping a promise.</description>
+    </item>
+    <item>
+      <title>Why transformation needs a translator</title>
+      <link>https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/transformation-needs-a-translator</link>
+      <guid isPermaLink="true">https://jawadiftikhar-dev.github.io/veyra-global-consulting/journal/transformation-needs-a-translator</guid>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <description>The most underrated role in a major change is the person who can move between the boardroom, the delivery team and the customer.</description>
+    </item>
+  </channel>
+</rss>

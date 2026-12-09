@@ -1,0 +1,21 @@
+/*
+ * Only the Latin faces used by this English-language site are shipped.
+ * Newsreader uses `optional` so a slow font response can never become a late
+ * LCP candidate or shift the page after first paint. Italic display text is
+ * synthesised from the same variable face.
+ */
+@font-face {
+  font-family: 'Manrope Variable';
+  font-style: normal;
+  font-display: optional;
+  font-weight: 200 800;
+  src: url('../assets/fonts/manrope-latin.woff2') format('woff2-variations');
+}
+
+@font-face {
+  font-family: 'Newsreader Variable';
+  font-style: normal;
+  font-display: optional;
+  font-weight: 200 800;
+  src: url('../assets/fonts/newsreader-latin.woff2') format('woff2-variations');
+}

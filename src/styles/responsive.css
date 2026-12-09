@@ -1,0 +1,1432 @@
+@media (max-width: 1180px) {
+  :root {
+    --gutter: clamp(20px, 3.4vw, 40px);
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-grid;
+  }
+
+  .header-inner {
+    gap: 16px;
+  }
+
+  .header-actions {
+    margin-left: auto;
+  }
+
+  .home-hero-grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(340px, 0.9fr);
+    gap: 34px;
+  }
+
+  .industries-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .about-team-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1020px) {
+  .home-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .home-hero-copy {
+    max-width: 820px;
+  }
+
+  .hero-visual {
+    width: min(100%, 620px);
+    min-height: 500px;
+    margin-inline: auto;
+  }
+
+  .home-hero-foot {
+    margin-top: 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats-band-grid,
+  .approach-grid,
+  .testimonial-section-grid,
+  .about-intro-grid,
+  .about-visual-grid,
+  .about-stats-grid,
+  .service-fit-grid,
+  .service-detail-grid,
+  .service-capabilities-grid,
+  .service-related-grid,
+  .industries-approach-grid,
+  .project-challenge-grid,
+  .project-approach-grid,
+  .case-detail-block,
+  .pricing-faq-grid,
+  .team-principles-grid,
+  .testimonials-feature,
+  .journal-newsletter,
+  .careers-intro-grid,
+  .contact-grid,
+  .faq-layout,
+  .partners-longevity-grid,
+  .resources-note,
+  .legal-hero-inner,
+  .search-page-layout,
+  .job-detail-grid,
+  .office-map-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .home-intro-grid {
+    grid-template-columns: 1fr 0.8fr;
+    gap: 40px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .quote-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .resources-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .partner-wall {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .partners-wall {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .benefit-card:nth-child(2) {
+    border-right: 0;
+  }
+
+  .benefit-card:nth-child(n + 3) {
+    padding-top: 24px;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .process-step:nth-child(2) {
+    border-right: 0;
+  }
+
+  .process-step:nth-child(n + 3) {
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+
+  .office-map-visual {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .office-map-panel {
+    min-height: 340px;
+  }
+
+  .legal-layout {
+    grid-template-columns: 1fr;
+    justify-content: stretch;
+  }
+
+  .legal-toc {
+    position: static;
+  }
+
+  .legal-toc ol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
+  }
+
+  .legal-toc .text-link {
+    margin-top: 12px;
+  }
+
+  .job-detail-aside,
+  .faq-aside {
+    position: static;
+  }
+
+  .job-detail-aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .job-aside-card {
+    grid-column: span 2;
+  }
+
+  .search-page-aside {
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+
+  .maintenance-main {
+    grid-template-columns: 1fr;
+  }
+
+  .maintenance-art {
+    max-width: 330px;
+  }
+
+  .maintenance-copy {
+    max-width: 680px;
+  }
+}
+
+@media (max-width: 900px) {
+  .page-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .page-hero-aside {
+    max-width: 620px;
+  }
+
+  .page-hero .breadcrumbs {
+    margin-bottom: 54px;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+
+  .section-heading-aside {
+    width: min(600px, 100%);
+  }
+
+  .home-intro-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-intro-aside {
+    padding-top: 0;
+  }
+
+  .principles-grid {
+    grid-template-columns: 1fr;
+    border-top: 0;
+    margin-top: 34px;
+  }
+
+  .principle-card,
+  .principle-card + .principle-card {
+    padding: 18px 0;
+    border-right: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .principle-card h3 {
+    margin-top: 12px;
+  }
+
+  .footer-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-newsletter {
+    flex-direction: column;
+  }
+
+  .footer-newsletter .newsletter-form {
+    width: min(100%, 480px);
+  }
+
+  .posts-grid-three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .post-card-featured {
+    grid-column: span 1;
+  }
+
+  .post-card-featured .post-card-link {
+    display: flex;
+  }
+
+  .post-card-featured .post-card-title {
+    font-size: 29px;
+  }
+
+  .home-work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-work-item-1 {
+    grid-column: span 1;
+  }
+
+  .home-work-item-1 .project-art {
+    aspect-ratio: 5 / 4;
+  }
+
+  .testimonial-section-grid {
+    gap: 32px;
+  }
+
+  .testimonial-section-intro {
+    max-width: 500px;
+  }
+
+  .approach-intro {
+    position: static;
+  }
+
+  .approach-intro p:not(.eyebrow) {
+    max-width: 500px;
+  }
+
+  .cta-band {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .project-meta-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .project-meta-grid > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .project-meta-grid > div:first-child {
+    padding-left: 20px;
+  }
+
+  .project-meta-grid > div:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+
+  .case-feature-link {
+    grid-template-columns: 1fr;
+  }
+
+  .case-feature-art {
+    aspect-ratio: 16 / 9;
+  }
+
+  .case-feature-copy {
+    padding: 8px 8px 16px;
+  }
+
+  .pricing-packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-package {
+    min-height: unset;
+  }
+
+  .pricing-description {
+    min-height: 0;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .partners-wall {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .quote-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .resources-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .value-card {
+    padding: 22px 22px 0 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .value-card + .value-card {
+    padding-left: 22px;
+  }
+
+  .value-card:nth-child(2) {
+    border-right: 0;
+  }
+
+  .value-card:nth-child(n + 3) {
+    padding-top: 22px;
+  }
+
+  .about-stats-values {
+    max-width: 600px;
+  }
+
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-next strong {
+    font-size: 26px;
+  }
+
+  .case-related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .case-results-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .case-result:nth-child(2) {
+    border-right: 0;
+  }
+
+  .project-outcomes-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .project-outcome:nth-child(2) {
+    border-right: 0;
+  }
+
+  .project-outcome:last-child {
+    grid-column: span 2;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery-item:last-child {
+    grid-column: span 2;
+  }
+
+  .service-row-link {
+    grid-template-columns: 30px 48px minmax(0, 1fr) 38px;
+  }
+
+  .service-row-capabilities {
+    display: none;
+  }
+
+  .team-principles-grid {
+    gap: 32px;
+  }
+
+  .journal-post-body {
+    max-width: none;
+  }
+
+  .journal-post-newsletter {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .journal-post-newsletter .newsletter-form {
+    width: min(100%, 440px);
+  }
+
+  .contact-map-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-chat-band {
+    flex-wrap: wrap;
+  }
+
+  .contact-chat-band .btn {
+    margin-left: 60px;
+  }
+
+  .partners-wall-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .resources-toolbar,
+  .portfolio-toolbar,
+  .journal-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .portfolio-tools {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .portfolio-search {
+    flex: 1;
+  }
+
+  .portfolio-search input {
+    width: 100%;
+  }
+
+  .careers-filters {
+    flex-wrap: wrap;
+  }
+
+  .careers-filter-count {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .job-row {
+    grid-template-columns: 130px 1fr 36px;
+  }
+
+  .legal-hero-inner {
+    margin-top: 36px;
+  }
+
+  .search-page-form {
+    flex-wrap: wrap;
+    border-radius: var(--radius-md);
+    padding: 10px;
+  }
+
+  .search-page-form input {
+    min-width: 160px;
+  }
+
+  .search-page-form .btn {
+    width: 100%;
+  }
+
+  .not-found-code {
+    font-size: clamp(100px, 26vw, 190px);
+  }
+
+  .maintenance-header {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --section-y: clamp(56px, 10vw, 82px);
+    --header-height: 68px;
+  }
+
+  .announcement-message {
+    display: none;
+  }
+
+  .announcement-inner {
+    min-height: 30px;
+  }
+
+  .header-inner {
+    height: var(--header-height);
+  }
+
+  .header-contact {
+    display: none;
+  }
+
+  .logo-word {
+    font-size: 23px;
+  }
+
+  .logo-mark {
+    width: 31px;
+    height: 31px;
+  }
+
+  .home-hero {
+    padding-top: 30px;
+  }
+
+  .home-hero-copy h1 {
+    margin-top: 16px;
+  }
+
+  .home-hero-proof {
+    gap: 22px;
+  }
+
+  .home-hero-proof strong {
+    font-size: 22px;
+  }
+
+  .hero-visual {
+    min-height: 430px;
+    padding-inline: 0;
+  }
+
+  .hero-dashboard {
+    width: min(100%, 390px);
+    padding: 14px;
+  }
+
+  .hero-float-a {
+    left: 0;
+    top: 10%;
+  }
+
+  .hero-float-b {
+    right: 0;
+    bottom: 14%;
+  }
+
+  .hero-float-c {
+    display: none;
+  }
+
+  .home-hero-foot {
+    font-size: 7px;
+  }
+
+  .client-strip-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+
+  .services-grid,
+  .posts-grid-three,
+  .posts-grid-two,
+  .portfolio-grid,
+  .case-grid,
+  .team-grid,
+  .quote-grid,
+  .resources-grid,
+  .partners-wall,
+  .about-team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card-link {
+    min-height: 280px;
+  }
+
+  .stats-band-values,
+  .about-stats-values {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat-value {
+    min-height: 110px;
+    padding: 17px;
+  }
+
+  .stat-value strong {
+    font-size: 42px;
+  }
+
+  .approach-item {
+    grid-template-columns: 38px 1fr;
+    gap: 12px;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .footer-legal {
+    gap: 12px;
+  }
+
+  .footer-legal span {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .footer-cta h2 {
+    font-size: clamp(40px, 10vw, 62px);
+  }
+
+  .footer-cta-link {
+    min-height: 54px;
+  }
+
+  .page-hero {
+    padding-top: 30px;
+  }
+
+  .page-hero .breadcrumbs {
+    margin-bottom: 38px;
+  }
+
+  .page-hero h1 {
+    font-size: clamp(42px, 11vw, 62px);
+  }
+
+  .page-hero-lead {
+    font-size: 13px;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(34px, 8.6vw, 48px);
+  }
+
+  .home-intro-grid h2,
+  .about-intro-grid h2,
+  .service-fit-grid h2,
+  .service-detail-grid h2,
+  .service-capabilities-grid h2,
+  .industries-approach-grid h2,
+  .pricing-faq-grid h2,
+  .team-principles-grid h2,
+  .partners-longevity-grid h2,
+  .contact-info h2,
+  .faq-aside h2 {
+    font-size: clamp(34px, 9vw, 48px);
+  }
+
+  .cta-band {
+    padding: 24px;
+  }
+
+  .cta-band h2 {
+    font-size: clamp(30px, 7.5vw, 40px);
+  }
+
+  .cta-band-actions {
+    width: 100%;
+  }
+
+  .cta-band-actions .btn {
+    width: 100%;
+  }
+
+  .project-detail-art,
+  .case-detail-art,
+  .journal-post-art .site-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .project-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-meta-grid > div {
+    border-right: 0 !important;
+    border-top: 1px solid var(--line);
+    padding: 14px 0 !important;
+  }
+
+  .project-meta-grid > div:first-child {
+    border-top: 0;
+  }
+
+  .project-outcomes-grid,
+  .case-results-grid,
+  .process-grid,
+  .partners-wall,
+  .benefits-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .project-outcome:last-child {
+    grid-column: span 1;
+  }
+
+  .project-outcome:nth-child(2),
+  .case-result:nth-child(2) {
+    border-right: 1px solid var(--contrast-line);
+  }
+
+  .project-outcome:nth-child(even),
+  .case-result:nth-child(even) {
+    border-right: 0;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item:last-child {
+    grid-column: span 1;
+  }
+
+  .gallery-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .project-next strong {
+    font-size: 23px;
+  }
+
+  .lightbox {
+    padding: 12px;
+  }
+
+  .lightbox-inner .abstract-art {
+    aspect-ratio: 4 / 3;
+  }
+
+  .case-related-grid h3 {
+    font-size: 27px;
+  }
+
+  .case-results-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .case-feature-copy h2 {
+    font-size: clamp(30px, 8vw, 40px);
+  }
+
+  .service-row-link {
+    grid-template-columns: 26px 40px minmax(0, 1fr) 32px;
+    gap: 9px;
+    padding: 18px 8px;
+    margin-inline: -8px;
+  }
+
+  .service-row-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .service-row-main h2 {
+    font-size: 26px;
+  }
+
+  .service-row-summary {
+    font-size: 9.5px;
+  }
+
+  .service-row-arrow {
+    width: 31px;
+    height: 31px;
+  }
+
+  .service-related-metrics {
+    gap: 20px;
+  }
+
+  .outcomes-grid,
+  .partnership-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .outcome-card {
+    min-height: 140px;
+  }
+
+  .mission-card {
+    min-height: 300px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .value-card,
+  .value-card + .value-card {
+    padding: 18px 0;
+    border-right: 0;
+  }
+
+  .timeline-item {
+    grid-template-columns: 60px 1fr;
+    gap: 16px;
+  }
+
+  .timeline-year {
+    font-size: 22px;
+  }
+
+  .about-stats-values > div {
+    min-height: 100px;
+  }
+
+  .pricing-package {
+    padding: 22px;
+  }
+
+  .pricing-table th,
+  .pricing-table td {
+    padding: 12px;
+  }
+
+  .testimonials-toolbar {
+    flex-direction: column;
+  }
+
+  .testimonial-carousel {
+    min-height: 390px;
+  }
+
+  .journal-post-heading {
+    margin-top: 34px;
+  }
+
+  .journal-post-heading h1 {
+    font-size: clamp(40px, 10vw, 58px);
+  }
+
+  .journal-post-body > p {
+    font-size: 13.5px;
+  }
+
+  .journal-post-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .journal-author-card {
+    flex-direction: column;
+  }
+
+  .journal-post-newsletter {
+    gap: 20px;
+  }
+
+  .careers-intro-art .site-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .benefit-card,
+  .benefit-card + .benefit-card {
+    padding: 18px 16px 0 0;
+    border-right: 1px solid var(--line);
+  }
+
+  .benefit-card:nth-child(even) {
+    border-right: 0;
+    padding-left: 16px;
+  }
+
+  .benefit-card:nth-child(n + 3) {
+    padding-top: 22px;
+  }
+
+  .job-row {
+    grid-template-columns: 1fr 36px;
+    gap: 8px;
+  }
+
+  .job-row-team {
+    grid-column: 1 / -1;
+    margin-bottom: -4px;
+  }
+
+  .job-row-main h3 {
+    font-size: 23px;
+  }
+
+  .job-detail-aside {
+    grid-template-columns: 1fr;
+  }
+
+  .job-aside-card {
+    grid-column: span 1;
+  }
+
+  .contact-direct-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .contact-chat-band {
+    align-items: flex-start;
+  }
+
+  .contact-chat-band .btn {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .office-map-visual {
+    padding: 14px;
+    min-height: 380px;
+  }
+
+  .map-canvas {
+    min-height: 280px;
+  }
+
+  .map-legend .map-note {
+    display: none;
+  }
+
+  .office-map-panel {
+    padding: 22px;
+    min-height: 300px;
+  }
+
+  .office-map-panel h3 {
+    font-size: 44px;
+  }
+
+  .faq-layout {
+    gap: 28px;
+  }
+
+  .partners-wall {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .partner-tile {
+    min-height: 145px;
+  }
+
+  .partners-longevity-stats {
+    gap: 20px;
+  }
+
+  .resources-note {
+    align-items: start;
+  }
+
+  .legal-layout {
+    padding-top: 32px;
+  }
+
+  .legal-toc ol {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-hero {
+    padding-top: 28px;
+  }
+
+  .legal-hero h1 {
+    font-size: clamp(42px, 11vw, 62px);
+  }
+
+  .legal-cookie-action {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .legal-content p,
+  .legal-content li {
+    font-size: 11.5px;
+  }
+
+  .search-page-layout {
+    gap: 26px;
+  }
+
+  .search-page-form .btn {
+    width: auto;
+    margin-left: auto;
+  }
+
+  .search-page-form {
+    border-radius: var(--radius-pill);
+  }
+
+  .search-page-results li a {
+    align-items: flex-start;
+  }
+
+  .search-page-type {
+    flex-basis: 52px;
+    padding-top: 4px;
+  }
+
+  .search-page-copy strong {
+    font-size: 18px;
+  }
+
+  .search-page-aside {
+    display: none;
+  }
+
+  .not-found-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .not-found-actions .btn {
+    width: 100%;
+  }
+
+  .not-found-links {
+    gap: 10px;
+  }
+
+  .maintenance-page {
+    padding: 16px;
+  }
+
+  .maintenance-header {
+    gap: 10px;
+  }
+
+  .maintenance-status {
+    font-size: 7px;
+  }
+
+  .maintenance-art {
+    max-width: 260px;
+  }
+
+  .maintenance-copy h1 {
+    font-size: clamp(40px, 12vw, 62px);
+  }
+
+  .maintenance-footer {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .wizard-stepbar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .wizard-step {
+    padding: 10px 6px;
+  }
+
+  .contact-wizard form {
+    padding: 18px;
+  }
+
+  .contact-wizard {
+    border-radius: var(--radius-md);
+  }
+
+  .wizard-heading h2 {
+    font-size: 28px;
+  }
+
+  .choice-grid-services {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .calculator-summary > strong {
+    font-size: 40px;
+  }
+
+  .application-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-table-wrap table {
+    min-width: 520px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-search {
+    display: none;
+  }
+
+  .theme-toggle {
+    width: 38px;
+  }
+
+  .home-hero-copy h1 {
+    font-size: clamp(48px, 13vw, 62px);
+  }
+
+  .home-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-hero-actions .btn {
+    width: 100%;
+  }
+
+  .home-hero-proof {
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .home-hero-proof strong {
+    font-size: 20px;
+  }
+
+  .home-hero-proof span {
+    font-size: 7px;
+  }
+
+  .hero-visual {
+    min-height: 380px;
+  }
+
+  .hero-float-a {
+    display: none;
+  }
+
+  .hero-float-b {
+    right: 0;
+    bottom: 5%;
+    padding: 8px 10px;
+  }
+
+  .hero-dashboard-title strong {
+    font-size: 38px;
+  }
+
+  .hero-dashboard-footer span {
+    font-size: 5.7px;
+  }
+
+  .hero-dashboard-footer strong {
+    font-size: 9.5px;
+  }
+
+  .home-hero-foot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .stats-band-values {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-value {
+    min-height: 92px;
+  }
+
+  .stat-value strong {
+    font-size: 38px;
+  }
+
+  .posts-grid-three,
+  .posts-grid-two {
+    grid-template-columns: 1fr;
+  }
+
+  .project-outcomes-grid,
+  .case-results-grid,
+  .process-grid,
+  .partners-wall,
+  .benefits-grid,
+  .about-stats-values {
+    grid-template-columns: 1fr;
+  }
+
+  .project-outcome,
+  .project-outcome:nth-child(2),
+  .case-result,
+  .case-result:nth-child(2) {
+    border-right: 1px solid var(--contrast-line);
+  }
+
+  .project-outcome:last-child {
+    grid-column: span 1;
+  }
+
+  .process-step,
+  .process-step + .process-step {
+    padding: 18px 0;
+    border-right: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .benefit-card,
+  .benefit-card + .benefit-card,
+  .benefit-card:nth-child(even) {
+    padding: 16px 0;
+    border-right: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-legal {
+    gap: 10px;
+    line-height: 1.8;
+  }
+
+  .team-grid,
+  .quote-grid,
+  .resources-grid,
+  .about-team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-slide blockquote {
+    font-size: 25px;
+  }
+
+  .testimonial-controls {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .journal-toolbar,
+  .portfolio-toolbar,
+  .resources-toolbar {
+    gap: 12px;
+  }
+
+  .portfolio-tools {
+    flex-direction: column;
+  }
+
+  .portfolio-select,
+  .portfolio-search {
+    width: 100%;
+  }
+
+  .contact-direct-list {
+    grid-template-columns: 1fr;
+  }
+
+  .office-tabs button {
+    font-size: 8px;
+  }
+
+  .map-pin-label {
+    display: none;
+  }
+
+  .map-pin.is-active .map-pin-label {
+    display: inline;
+  }
+
+  .journey-stepbar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .choice-grid-services {
+    grid-template-columns: 1fr;
+  }
+
+  .wizard-step small {
+    display: none;
+  }
+
+  .wizard-step > span {
+    margin-inline: auto;
+  }
+
+  .contact-wizard form {
+    padding: 16px;
+  }
+
+  .form-success {
+    padding: 22px;
+  }
+
+  .form-success-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-success-actions .btn {
+    width: 100%;
+  }
+
+  .calculator-header {
+    padding: 16px;
+  }
+
+  .calculator-controls,
+  .calculator-summary {
+    padding: 18px;
+  }
+
+  .legal-hero h1 {
+    font-size: 40px;
+  }
+
+  .legal-toc {
+    display: none;
+  }
+
+  .legal-layout {
+    padding-top: 24px;
+  }
+
+  .search-page-form {
+    border-radius: var(--radius-md);
+  }
+
+  .search-page-form .btn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .maintenance-art {
+    max-width: 210px;
+  }
+
+  .maintenance-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .maintenance-header .logo-word {
+    font-size: 21px;
+  }
+
+  .maintenance-status {
+    margin-left: auto;
+  }
+
+  .announcement-link > span:nth-child(2) {
+    display: none;
+  }
+
+  .footer-cta h2 {
+    font-size: 38px;
+  }
+}

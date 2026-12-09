@@ -1,0 +1,25 @@
+{
+  "name": "veyra-global-consulting",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/generate-seo.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr --emptyOutDir && node scripts/prerender-home.mjs",
+    "preview": "vite preview",
+    "images": "node scripts/prepare-images.mjs",
+    "seo": "node scripts/generate-seo.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "purgecss": "^9.1.0",
+    "sharp": "^0.35.6",
+    "vite": "^6.0.5"
+  }
+}
