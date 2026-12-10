@@ -57,9 +57,10 @@ export function usePageMeta({
   useEffect(() => {
     const fullTitle = title ? `${title} | Veyra` : 'Veyra — Clarity for consequential decisions';
     const locationPath = window.location.pathname;
-    const appPath = BASE_PATH && locationPath.startsWith(BASE_PATH)
+    const rawPath = BASE_PATH && locationPath.startsWith(BASE_PATH)
       ? locationPath.slice(BASE_PATH.length) || '/'
       : locationPath;
+    const appPath = rawPath.length > 1 ? rawPath.replace(/\/$/, '') : '/';
     const path = canonical || appPath;
     const pageUrl = path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`;
     const imageUrl = image.startsWith('http') ? image : `${SITE_URL}${image}`;
