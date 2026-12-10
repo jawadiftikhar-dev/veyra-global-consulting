@@ -323,6 +323,12 @@
   color: var(--accent-strong);
 }
 
+.hero-float-a span{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
 .hero-float-b {
   right: -3%;
   bottom: 20%;
