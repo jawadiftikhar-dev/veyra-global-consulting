@@ -2,6 +2,24 @@
   "name": "veyra-global-consulting",
   "private": true,
   "version": "1.0.0",
+  "description": "Free open-source React business website template with 30+ pages, responsive design, SEO and accessibility.",
+  "keywords": [
+    "react",
+    "vite",
+    "business-website",
+    "free-website-template",
+    "react-template",
+    "seo",
+    "accessibility",
+    "github-pages"
+  ],
+  "homepage": "https://jawadiftikhar-dev.github.io/veyra-global-consulting/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jawadiftikhar-dev/veyra-global-consulting.git"
+  },
+  "author": "Jawad Iftikhar (https://www.jawadiftikhar.com)",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

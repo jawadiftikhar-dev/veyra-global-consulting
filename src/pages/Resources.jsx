@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
-import { Search, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight, Search, X } from 'lucide-react';
 import { PageHero } from '../components/PageHero';
 import { Reveal } from '../components/Reveal';
 import { ResourceCard } from '../components/ResourceCard';
@@ -40,6 +41,16 @@ export default function Resources() {
 
       <section className="section resources-section">
         <div className="container">
+          <div className="resources-free-banner">
+            <div>
+              <p className="eyebrow">Open source</p>
+              <h2>A free business website, ready to make yours.</h2>
+            </div>
+            <Link to="/free-business-website" className="btn btn-primary">
+              Download the template <ArrowUpRight size={15} />
+            </Link>
+          </div>
+
           <div className="resources-toolbar">
             <div className="filter-chips" aria-label="Filter resources by category">
               {categories.map((item) => (

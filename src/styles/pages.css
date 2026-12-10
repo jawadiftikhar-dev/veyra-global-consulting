@@ -19,7 +19,6 @@
   background:
     radial-gradient(circle at 38% 42%, color-mix(in srgb, var(--accent) 42%, transparent), transparent 46%),
     radial-gradient(circle at 68% 60%, color-mix(in srgb, var(--clay) 18%, transparent), transparent 52%);
-  filter: blur(30px);
   opacity: 0.75;
   pointer-events: none;
 }

@@ -139,6 +139,13 @@
   border: 1px solid var(--contrast-line);
   border-radius: 50%;
   color: var(--accent);
+  transition: background-color var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.search-command:focus-within .search-command-glyph {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
 }
 
 .search-command-glyph::after {
@@ -162,6 +169,7 @@
   outline: none;
   background: transparent;
   color: var(--on-contrast);
+  caret-color: var(--accent);
   font-family: var(--font-serif);
   font-size: clamp(24px, 3.5vw, 40px);
   font-weight: 380;
@@ -331,6 +339,10 @@
 
 .search-results-list li.is-active::before {
   transform: scaleY(1);
+}
+
+.search-results-list li.is-active .search-result-index {
+  opacity: 1;
 }
 
 .search-result-index {

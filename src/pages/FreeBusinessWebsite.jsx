@@ -18,7 +18,7 @@ import { Reveal } from '../components/Reveal';
 import { SiteImage } from '../components/Media';
 import { Accordion } from '../components/Accordion';
 import { usePageMeta } from '../hooks/usePageMeta';
-import { breadcrumbSchema, schemaGraph, softwareApplicationSchema } from '../lib/seo';
+import { breadcrumbSchema, faqSchema, schemaGraph, softwareApplicationSchema } from '../lib/seo';
 
 const GITHUB_URL = 'https://github.com/jawadiftikhar-dev/veyra-global-consulting';
 const ZIP_URL = `${GITHUB_URL}/archive/refs/heads/main.zip`;
@@ -80,6 +80,7 @@ export default function FreeBusinessWebsite() {
         { label: 'Home', path: '/' },
         { label: 'Free business website', path: '/free-business-website' },
       ]),
+      faqSchema(faqs),
     ),
   });
 

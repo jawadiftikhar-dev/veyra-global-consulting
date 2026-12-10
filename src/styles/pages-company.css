@@ -1263,6 +1263,24 @@
 /* Resources                                                                  */
 /* -------------------------------------------------------------------------- */
 
+.resources-free-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 34px;
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.resources-free-banner h2 {
+  margin-top: 10px;
+  font-size: clamp(27px, 3vw, 38px);
+}
+
 .resources-toolbar {
   display: flex;
   align-items: center;
