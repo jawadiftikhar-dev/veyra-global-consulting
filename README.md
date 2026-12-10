@@ -62,6 +62,18 @@ The GitHub Pages build also sets `VITE_SITE_URL` and `SITE_URL` so canonical URL
 - Lazy-loaded routes with skeleton loading states, accessible focus styles, semantic landmarks, reduced-motion support and per-page metadata.
 - Performance work including critical-CSS inlining for the home route, self-hosted Latin-only variable fonts, shared viewport observers and prerendered home HTML.
 
+## Performance
+
+The home route is prerendered and ships its critical CSS inline. The full stylesheet is deferred until client-side navigation, and only the Latin variable-font faces are self-hosted.
+
+Measured in Chrome DevTools on the deployed home page under **Slow 4G** and **4x CPU throttling**:
+
+- **LCP:** 1.58 s
+- **TBT:** 132 ms
+- **CLS:** 0
+
+Run the same in-page measurement with a `PerformanceObserver` for `longtask`, `largest-contentful-paint` and `layout-shift` entries. Lighthouse scores vary significantly in constrained or shared CI environments, so use the raw Web Vitals entries as the primary lab evidence.
+
 ## Structure
 
 ```

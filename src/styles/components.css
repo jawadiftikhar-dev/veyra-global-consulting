@@ -710,6 +710,41 @@
   letter-spacing: 0.08em;
 }
 
+.footer-credit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 12px;
+  margin-top: 14px;
+  border-top: 1px solid var(--contrast-line);
+  color: var(--on-contrast-muted);
+  font-size: 9px;
+}
+
+.footer-credit a {
+  color: var(--on-contrast);
+  transition: color var(--transition);
+}
+
+.footer-credit a:hover {
+  color: var(--accent);
+}
+
+.footer-credit-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+@media (max-width: 720px) {
+  .footer-credit {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
 /* -------------------------------------------------------------------------- */
 /* Section headings, page heroes and breadcrumbs                                */
 /* -------------------------------------------------------------------------- */

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, MapPin } from 'lucide-react';
 import { company, offices, services } from '../data/content';
+import { assetUrl } from '../config/site';
 import { Logo } from './Logo';
 import { NewsletterForm } from './NewsletterForm';
 
@@ -113,6 +114,18 @@ export function Footer() {
             <Link to="/cookies">Cookies</Link>
             <button type="button" onClick={openCookieSettings}>Cookie settings</button>
             <span>Global · English</span>
+          </div>
+        </div>
+        <div className="footer-credit">
+          <p>
+            Designed &amp; built by{' '}
+            <a href="https://www.jawadiftikhar.com" target="_blank" rel="noreferrer noopener">Jawad Iftikhar</a>
+            {' '}·{' '}
+            <a href="https://www.jawadiftikhar.com" target="_blank" rel="noreferrer noopener">jawadiftikhar.com</a>
+          </p>
+          <div className="footer-credit-links">
+            <a href={assetUrl('sitemap.xml')}>Sitemap</a>
+            <a href={assetUrl('feed.xml')}>RSS</a>
           </div>
         </div>
       </div>

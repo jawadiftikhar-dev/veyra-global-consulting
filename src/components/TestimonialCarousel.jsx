@@ -1,18 +1,34 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Pause, Play, Quote } from 'lucide-react';
 
 export function TestimonialCarousel({ testimonials, autoPlay = true }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const [autoPaused, setAutoPaused] = useState(!autoPlay);
+  const [inView, setInView] = useState(false);
+  const regionRef = useRef(null);
   const count = testimonials.length;
 
   useEffect(() => {
-    if (autoPaused || paused || count < 2) return undefined;
+    const node = regionRef.current;
+    if (!node || typeof IntersectionObserver === 'undefined') {
+      setInView(true);
+      return undefined;
+    }
+    const observer = new IntersectionObserver(
+      ([entry]) => setInView(entry.isIntersecting),
+      { threshold: 0.15 },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!inView || autoPaused || paused || count < 2) return undefined;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
     const timer = setInterval(() => setIndex((current) => (current + 1) % count), 8000);
     return () => clearInterval(timer);
-  }, [autoPaused, count, paused]);
+  }, [autoPaused, count, inView, paused]);
 
   if (!count) return null;
   const active = testimonials[index];
@@ -36,6 +52,7 @@ export function TestimonialCarousel({ testimonials, autoPlay = true }) {
   return (
     <div
       className="testimonial-carousel"
+      ref={regionRef}
       role="region"
       aria-roledescription="carousel"
       aria-label="Client testimonials"

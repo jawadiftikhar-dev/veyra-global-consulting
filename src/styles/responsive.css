@@ -1441,3 +1441,37 @@
     font-size: 38px;
   }
 }
+
+/* Mobile paint budget: recompose the hero instead of shrinking every effect. */
+@media (max-width: 720px) {
+  .home-hero-aura,
+  .hero-orbit,
+  .hero-visual-grid,
+  .hero-float {
+    display: none;
+  }
+
+  .hero-visual {
+    width: 100%;
+    min-height: 0;
+    padding: 8px 0 0;
+  }
+
+  .hero-dashboard {
+    width: 100%;
+    max-width: none;
+    padding: 14px;
+    border-radius: 16px;
+    background: var(--contrast);
+    box-shadow: none;
+    transform: none;
+  }
+
+  .hero-chart {
+    margin-top: 12px;
+  }
+
+  .hero-dashboard-footer {
+    margin-top: 11px;
+  }
+}
