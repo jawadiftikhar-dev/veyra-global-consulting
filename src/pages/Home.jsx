@@ -166,7 +166,7 @@ export default function Home() {
             </div>
             <div className="hero-float hero-float-a">
               <Sparkles size={14} />
-              <span>Signal <ArrowRight size={12} /> choice</span>
+              <span>Signal choice <ArrowRight size={12} /></span>
             </div>
             <div className="hero-float hero-float-b">
               <strong>28</strong>
