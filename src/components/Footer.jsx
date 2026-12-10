@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, MapPin } from 'lucide-react';
+import { ArrowUpRight, Download, MapPin } from 'lucide-react';
 import { company, offices, services } from '../data/content';
-import { assetUrl } from '../config/site';
+import { assetUrl, REPOSITORY_URL } from '../config/site';
 import { Logo } from './Logo';
 import { NewsletterForm } from './NewsletterForm';
 
@@ -124,6 +124,9 @@ export function Footer() {
             <a href="https://www.jawadiftikhar.com" target="_blank" rel="noreferrer noopener">jawadiftikhar.com</a>
           </p>
           <div className="footer-credit-links">
+            <a href={REPOSITORY_URL} target="_blank" rel="noreferrer noopener">
+              Download this site <Download size={12} />
+            </a>
             <a href={assetUrl('sitemap.xml')}>Sitemap</a>
             <a href={assetUrl('feed.xml')}>RSS</a>
           </div>

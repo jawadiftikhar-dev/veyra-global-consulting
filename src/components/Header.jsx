@@ -1,7 +1,8 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowUpRight, ChevronDown, Menu, Search, X } from 'lucide-react';
+import { ArrowUpRight, ChevronDown, Download, Menu, Search, X } from 'lucide-react';
 import { navItems } from '../data/content';
+import { REPOSITORY_URL } from '../config/site';
 import { Logo } from './Logo';
 import { ThemeToggle } from './ThemeToggle';
 
@@ -286,6 +287,16 @@ export function Header() {
             >
               <Search size={18} />
             </button>
+            <a
+              className="icon-button header-download"
+              href={REPOSITORY_URL}
+              target="_blank"
+              rel="noreferrer noopener"
+              aria-label="Download this website from GitHub"
+              title="Download this website"
+            >
+              <Download size={18} />
+            </a>
             <ThemeToggle />
             <Link to="/contact" className="btn btn-primary btn-small header-contact">
               Start a conversation <ArrowUpRight size={15} />
@@ -384,6 +395,14 @@ export function Header() {
                 </button>
                 <ThemeToggle />
               </div>
+              <a
+                href={REPOSITORY_URL}
+                className="btn btn-ghost"
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                <Download size={16} /> Download this website
+              </a>
               <Link to="/contact" className="btn btn-primary" onClick={closeMobile}>
                 Start a conversation <ArrowUpRight size={16} />
               </Link>
