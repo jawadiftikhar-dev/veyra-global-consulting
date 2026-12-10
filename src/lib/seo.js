@@ -119,6 +119,21 @@ export function breadcrumbSchema(items) {
   };
 }
 
+export function softwareApplicationSchema({ name, description, path }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name,
+    description,
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web',
+    url: `${SITE_URL}${path}`,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    license: 'https://opensource.org/licenses/MIT',
+    creator: { '@type': 'Person', name: 'Jawad Iftikhar', url: 'https://www.jawadiftikhar.com' },
+  };
+}
+
 export function schemaGraph(...nodes) {
   return {
     '@context': 'https://schema.org',

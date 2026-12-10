@@ -27,6 +27,7 @@ const Privacy = lazy(() => import('./pages/Privacy'));
 const Terms = lazy(() => import('./pages/Terms'));
 const Cookies = lazy(() => import('./pages/Cookies'));
 const SearchPage = lazy(() => import('./pages/SearchPage'));
+const FreeBusinessWebsite = lazy(() => import('./pages/FreeBusinessWebsite'));
 
 export default function App() {
   return (
@@ -60,6 +61,7 @@ export default function App() {
         <Route path="terms" element={<Terms />} />
         <Route path="cookies" element={<Cookies />} />
         <Route path="search" element={<SearchPage />} />
+        <Route path="free-business-website" element={<FreeBusinessWebsite />} />
         <Route path="404" element={<NotFound />} />
         <Route path="*" element={<NotFound />} />
       </Route>

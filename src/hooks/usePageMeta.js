@@ -1,5 +1,6 @@
-import { useEffect } from 'react';
-import { DEFAULT_DESCRIPTION, SITE_URL } from '../config/site';
+import { useContext, useEffect } from 'react';
+import { BASE_PATH, DEFAULT_DESCRIPTION, SITE_URL } from '../config/site';
+import { MetaContext } from '../context/MetaContext';
 
 function upsertMeta(attribute, key, content) {
   if (!content) return;
@@ -37,10 +38,30 @@ export function usePageMeta({
   publishedTime,
   modifiedTime,
 }) {
+  const collector = useContext(MetaContext);
+  if (collector) {
+    collector.entries.push({
+      title,
+      description,
+      type,
+      image,
+      canonical,
+      jsonLd,
+      noIndex,
+      publishedTime,
+      modifiedTime,
+      path: canonical || collector.path,
+    });
+  }
+
   useEffect(() => {
     const fullTitle = title ? `${title} | Veyra` : 'Veyra — Clarity for consequential decisions';
-    const path = canonical || window.location.pathname;
-    const pageUrl = `${SITE_URL}${path}`;
+    const locationPath = window.location.pathname;
+    const appPath = BASE_PATH && locationPath.startsWith(BASE_PATH)
+      ? locationPath.slice(BASE_PATH.length) || '/'
+      : locationPath;
+    const path = canonical || appPath;
+    const pageUrl = path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`;
     const imageUrl = image.startsWith('http') ? image : `${SITE_URL}${image}`;
 
     document.title = fullTitle;

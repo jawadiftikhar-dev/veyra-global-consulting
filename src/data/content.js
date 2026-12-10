@@ -1727,6 +1727,7 @@ export const searchablePages = [
   { type: 'Page', title: 'FAQ', description: 'Answers to common questions.', path: '/faq' },
   { type: 'Page', title: 'Partners', description: 'The organisations we work with.', path: '/partners' },
   { type: 'Page', title: 'Resources', description: 'Guides, research and toolkits.', path: '/resources' },
+  { type: 'Page', title: 'Free business website', description: 'Download this open-source React business website template.', path: '/free-business-website' },
 ];
 
 export const searchIndex = [

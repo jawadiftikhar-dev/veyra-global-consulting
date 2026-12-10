@@ -32,6 +32,7 @@ const footerColumns = [
       { label: 'Resources', path: '/resources' },
       { label: 'FAQ', path: '/faq' },
       { label: 'Search', path: '/search' },
+      { label: 'Free website template', path: '/free-business-website' },
     ],
   },
 ];

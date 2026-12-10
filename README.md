@@ -1,6 +1,28 @@
-# Veyra
+# Veyra Global Consulting Business Website
 
-A complete corporate website for **Veyra**, an independent global strategy, design and technology consultancy. Built with React and Vite, using a custom CSS design system rather than a template.
+A complete corporate website for **Veyra**, an independent global strategy, design and technology consultancy. Built with React and Vite, using a custom CSS design system, 30+ routes and openly licensed photography.
+
+- **Live site:** https://jawadiftikhar-dev.github.io/veyra-global-consulting/
+- **Source:** https://github.com/jawadiftikhar-dev/veyra-global-consulting
+
+## Free to download and use
+
+This repository is a free, open-source business website template released under the [MIT licence](LICENSE).
+
+- [Download the ZIP](https://github.com/jawadiftikhar-dev/veyra-global-consulting/archive/refs/heads/main.zip)
+- [Clone the repository](https://github.com/jawadiftikhar-dev/veyra-global-consulting)
+- [View the free business website page](https://jawadiftikhar-dev.github.io/veyra-global-consulting/free-business-website)
+
+Replace the Veyra content, colours, photography and identity with your own. The photography is openly licensed, the fonts are under the SIL Open Font License and the code is MIT licensed.
+
+## Hire me for a custom version
+
+If you want a fully customised website, premium design, full integrations, or want to turn this into your own product:
+
+- **Hire me / contact:** https://www.jawadiftikhar.com#contact
+- **Email:** hello@jawadiftikhar.com
+- **WhatsApp:** +92 307 6987496 · https://wa.me/923076987496
+- **All projects:** https://www.jawadiftikhar.com/projects
 
 ## Run it
 
@@ -16,18 +38,29 @@ npm run build
 npm run preview
 ```
 
+## Deployment
+
+The project deploys automatically to GitHub Pages through `.github/workflows/deploy.yml`. Set `GITHUB_PAGES_BASE` when the site is hosted under a repository sub-path:
+
+```bash
+GITHUB_PAGES_BASE=/veyra-global-consulting/ npm run build
+```
+
+The GitHub Pages build also sets `VITE_SITE_URL` and `SITE_URL` so canonical URLs, the sitemap and the RSS feed point at the deployed site.
+
 ## What is included
 
-- 30+ routes: home, about, services and service details, industries, portfolio and project details, case studies and details, pricing, team, testimonials, journal and articles, careers and role details, contact, FAQ, partners, resources, legal pages, search, 404 and maintenance.
+- 30+ routes: home, about, services and service details, industries, portfolio and project details, case studies and details, pricing, team, testimonials, journal and articles, careers and role details, contact, FAQ, partners, resources, free website template, legal pages, search, 404 and maintenance.
 - Sticky navigation with a services mega-menu, compact dropdowns and a full mobile drawer.
 - Light/dark theme, persisted locally.
-- Search overlay (`Ctrl/Cmd + K`), site-wide search page, portfolio/journal/resource filters and empty states.
-- Testimonial carousel, gallery lightbox, animated counters, scroll reveals, marquee and a pointer-responsive hero.
+- Full-screen search experience (`Ctrl/Cmd + K`), site-wide search page, portfolio/journal/resource filters and empty states.
+- Testimonial carousel, gallery lightbox, animated counters, CSS scroll reveals, marquee and a pointer-responsive hero.
 - Pricing calculator, four-step contact wizard, job application form, newsletter, cookie preferences and an interactive office map.
 - Functional live-chat interface with an automated assistant and quick replies.
 - Openly licensed photography, locally hosted and served as responsive AVIF/WebP with blur-up placeholders. Full attribution is in `CREDITS.md`.
-- Structured data (Organization, WebSite, Article, Service, JobPosting, FAQ and breadcrumbs), canonical URLs, social metadata, a generated sitemap and RSS feed.
+- Structured data (Organization, WebSite, Article, Service, JobPosting, FAQ, SoftwareApplication and breadcrumbs), canonical URLs, social metadata, a generated sitemap, RSS feed and `robots.txt`.
 - Lazy-loaded routes with skeleton loading states, accessible focus styles, semantic landmarks, reduced-motion support and per-page metadata.
+- Performance work including critical-CSS inlining for the home route, self-hosted Latin-only variable fonts, shared viewport observers and prerendered home HTML.
 
 ## Structure
 
@@ -36,14 +69,16 @@ public/
   images/       Optimised, responsive local photography
 scripts/
   prepare-images.mjs   Downloads, crops and compresses openly licensed sources
-  generate-seo.mjs     Builds the sitemap and RSS feed from site content
+  generate-seo.mjs     Builds the sitemap, feed and robots file from site content
+  prerender-home.mjs   Prerenders sitemap routes and inlines home critical CSS
 src/
+  assets/fonts/ Variable Latin font files and their licences
   components/   Reusable interface and interaction components
   config/       Site-wide constants
   context/      Theme and notification providers
   data/         The site's content, information architecture and image manifest
   hooks/        Page metadata
-  lib/          Structured-data helpers
+  lib/          Structured-data and viewport helpers
   pages/        One component per route
   styles/       Tokens, base rules, components, forms, page styles and responsive rules
 ```
