@@ -913,7 +913,7 @@
   }
 
   .search-command-main input {
-    font-size: 24px;
+    font-size: 18px;
   }
 
   .search-command-submit {
@@ -1096,8 +1096,8 @@
 }
 
 .search-command-main input {
-  font-size: clamp(30px, 5.2vw, 72px);
-  line-height: 1;
+  font-size: clamp(20px, 2.5vw, 34px);
+  line-height: 1.15;
 }
 
 .search-command-underline {
@@ -1198,7 +1198,7 @@
   }
 
   .search-command-main input {
-    font-size: 24px;
+    font-size: 18px;
   }
 
   .search-command-underline {
