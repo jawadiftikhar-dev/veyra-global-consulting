@@ -29,7 +29,7 @@ const WHATSAPP_URL = 'https://wa.me/923076987496';
 const included = [
   '30+ ready-made business routes, from services and work to careers, pricing, journal, legal and search',
   'Responsive React layouts with a reusable component and design-token system',
-  'Openly licensed photography, local AVIF/WebP variants and full image credits',
+  'Original project imagery, local AVIF/WebP variants and documented asset licensing',
   'Accessible navigation, forms, dialogs, carousels and reduced-motion support',
   'SEO metadata, structured data, sitemap, RSS feed, robots.txt and social image',
   'A GitHub Pages workflow and documentation for building, deploying and customising',
@@ -39,7 +39,7 @@ const faqs = [
   {
     question: 'Is this business website really free?',
     answer:
-      'Yes. The source code is published under the MIT licence, so you can download it, use it commercially, modify it and build your own site from it. The photography is openly licensed and the fonts are licensed under the SIL Open Font License.',
+      'Yes. The source code is published under the MIT licence, so you can download it, use it commercially, modify it and build your own site from it. The project imagery is owned by Jawad Iftikhar and the fonts are licensed under the SIL Open Font License. See ASSET-LICENSES.md for the full details.',
   },
   {
     question: 'What do I need to run it?',
@@ -132,7 +132,7 @@ export default function FreeBusinessWebsite() {
       <section className="free-site-stats">
         <div className="container free-site-stats-grid">
           <div><strong>30+</strong><span>business routes</span></div>
-          <div><strong>32</strong><span>openly licensed photos</span></div>
+          <div><strong>32</strong><span>original project images</span></div>
           <div><strong>176</strong><span>responsive image variants</span></div>
           <div><strong>MIT</strong><span>open-source licence</span></div>
         </div>

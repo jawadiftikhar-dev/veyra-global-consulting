@@ -1,6 +1,6 @@
 # Veyra Global Consulting Business Website
 
-A complete corporate website for **Veyra**, an independent global strategy, design and technology consultancy. Built with React and Vite, using a custom CSS design system, 30+ routes and openly licensed photography.
+A complete corporate website for **Veyra**, an independent global strategy, design and technology consultancy. Built with React and Vite, using a custom CSS design system, 30+ routes and original project imagery.
 
 - **Live site:** https://jawadiftikhar-dev.github.io/veyra-global-consulting/
 - **Source:** https://github.com/jawadiftikhar-dev/veyra-global-consulting
@@ -13,7 +13,7 @@ This repository is a free, open-source business website template released under 
 - [Clone the repository](https://github.com/jawadiftikhar-dev/veyra-global-consulting)
 - [View the free business website page](https://jawadiftikhar-dev.github.io/veyra-global-consulting/free-business-website)
 
-Replace the Veyra content, colours, photography and identity with your own. The photography is openly licensed, the fonts are under the SIL Open Font License and the code is MIT licensed.
+Replace the Veyra content, colours, imagery and identity with your own. The project imagery is owned by Jawad Iftikhar, the fonts are under the SIL Open Font License and the code is MIT licensed. See `ASSET-LICENSES.md` for details.
 
 ## Hire me for a custom version
 
@@ -57,7 +57,7 @@ The GitHub Pages build also sets `VITE_SITE_URL` and `SITE_URL` so canonical URL
 - Testimonial carousel, gallery lightbox, animated counters, CSS scroll reveals, marquee and a pointer-responsive hero.
 - Pricing calculator, four-step contact wizard, job application form, newsletter, cookie preferences and an interactive office map.
 - Functional live-chat interface with an automated assistant and quick replies.
-- Openly licensed photography, locally hosted and served as responsive AVIF/WebP with blur-up placeholders. Full attribution is in `CREDITS.md`.
+- Original project imagery, locally hosted and served as responsive AVIF/WebP with blur-up placeholders. Asset ownership and third-party licences are documented in `ASSET-LICENSES.md`.
 - Structured data (Organization, WebSite, Article, Service, JobPosting, FAQ, SoftwareApplication and breadcrumbs), canonical URLs, social metadata, a generated sitemap, RSS feed and `robots.txt`.
 - Lazy-loaded routes with skeleton loading states, accessible focus styles, semantic landmarks, reduced-motion support and per-page metadata.
 - Performance work including critical-CSS inlining for the home route, self-hosted Latin-only variable fonts, shared viewport observers and prerendered home HTML.
@@ -77,10 +77,12 @@ Run the same in-page measurement with a `PerformanceObserver` for `longtask`, `l
 ## Structure
 
 ```
+assets-src/
+  generated/   Original project image sources (not committed)
 public/
-  images/       Optimised, responsive local photography
+  images/       Optimised, responsive project imagery
 scripts/
-  prepare-images.mjs   Downloads, crops and compresses openly licensed sources
+  prepare-images.mjs   Crops and compresses the original project image sources
   generate-seo.mjs     Builds the sitemap, feed and robots file from site content
   prerender-home.mjs   Prerenders sitemap routes and inlines home critical CSS
 src/
@@ -95,4 +97,4 @@ src/
   styles/       Tokens, base rules, components, forms, page styles and responsive rules
 ```
 
-Regenerate the image library with `npm run images`, or the sitemap and feed with `npm run seo`. Production builds run the SEO generation automatically. All photography is credited in `CREDITS.md`.
+Regenerate the image library with `npm run images`, or the sitemap and feed with `npm run seo`. Production builds run the SEO generation automatically. Image ownership, font licences, icon licences and software licences are documented in `ASSET-LICENSES.md`.

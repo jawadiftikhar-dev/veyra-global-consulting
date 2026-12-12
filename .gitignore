@@ -1,6 +1,7 @@
 node_modules
 dist
 dist-ssr
+assets-src/generated
 
 *.local
 .DS_Store

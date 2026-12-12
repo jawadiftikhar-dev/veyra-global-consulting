@@ -10,13 +10,12 @@ export const imageManifest = {
       160,
       320
     ],
-    "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAQBQCdASoYABgAPwFyslIrJqSiqAqpYCAJaQAIEAHyZmQAjISICXThFEhdNJys05EgAP7uiKWEDlIU8CUHWb0ieaascTnH6qPEnCrsmpq3tqe1FrsZlHctTASFtV+ruLypSdF8mLIH+KJBgS90aTcsLfn0c3QtgwkXleKnEbb9CeL7hcUkMlN8+MFzrY5Xxq7j1dNgw6EgEVkTjyiXGeefJUAAAA==",
+    "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADQBQCdASoYABgAPvlmq06qpaQiN/VYAVAfCWgAnTMchCASLETQ5wqfAjGJocGpwRNZGjRNBcTIANj6bQpc37Uy+G7sutmCEEP1Ofj+nvHlJ4xUA42e7eJfLXgV14zlr6hTw4sO3cdmgkBgLR/Paueaij+CD2WRFLBONvG3dyoulQhSHy/taZupXeGrYrejjcEwYcPsFKxMyGZgVySMZXv7GB/wYhFGYvPQ5sQVm+J9A8SYaHO/Qa33wAA=",
     "credit": {
-      "title": "Female Portrait",
-      "creator": "Matt Moloney",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/QRVWBXC99Z.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -30,13 +29,12 @@ export const imageManifest = {
       160,
       320
     ],
-    "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABwBQCdASoYABgAPwFsr0+rJiQiKA1RYCAJQBdgAe0ay+wWraSNWwd4YVGXNZxHSppM4hkQAOJ+4azfVejwwK1/C7TMFEd1WcC9e94rlKR/DQiMqLtTya34n0aitozIH7nGGosMofsH8g2gIvkZe7hbOe4VGIkZciFAxoag/G5vcW7jpxvRjQluQ4kQn+OWM0apGP3kE9AuXMiEGX7EPB1ZzrkASwSkm1mBAFsYI0yhwtdVum3jkqWcE2nK9ErbFXi0qs5/4fI1s2SGxWmgAA==",
+    "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAwBQCdASoYABgAPwFurlCrJiQiqA1RYCAJQBYdsZeQG+z49fSlciJV0HdyY0Q6fJa0AADCQApCh7f8xOBxrEbiv0x3e1WRbR7i0q6ocB57OTbN4XhVZatV8uYJW+43+REmWJNdmy4JtD0VZUj3QxqCteW+xQovw3l3+HKE9yORrn8gcq3xh1mRh2aA0D3uo46Ml6lnxtq6q59FFiZDWqFM/yLHA/EkVjTFVO6W0xe0eb6IEui2noxijrhIp8gA",
     "credit": {
-      "title": "Business Man",
-      "creator": "Direct Media",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/IVZBYWKEFM.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -50,13 +48,12 @@ export const imageManifest = {
       160,
       320
     ],
-    "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoYABgAPwFysFIrJqSiqAqpYCAJaQAALcoGkw2e8Bst8LXhCIMrvjNeAAD+01Jz0Ewoj6wBw49c57GsRaDKLN/RpZbAsQv6XdaNswac4fxndf2ZZOcw3UUEE9xgoZg01bmF/QBc84x4ywpb0/p/DouyH+5ELIoJaZNNyujuucRtBn6sHr8LMKklA8op6RqRFQg9LX7hTV8T1Rz/s+PgfXQAAAA=",
+    "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAwBgCdASoYABgAPwF2s1OrJySiqAgBYCAJZgCdM1ZCSpXgIzcT+Hi6L23UYSZISVxl/+eS9i5k9N7YAP7n1VQ7A44LNl2hCoZbNei7AnaI4SOTht7LF5GJ5MFlfmfI8Vuk/ZuHHF2qIB+IP8kD8e9JXpR3iAlCCWePFBYfMOzZ+oTsBqA86TBIGf4kWIGaY1sWyD8+lxYKfo/9FsWIERm2q6e7G9snfKbJFZP35CK8mmz8F1+Al6vKq6RViawpegdsLrlmvBJPDpGQfiMU2EEUe5iFDQJeiyo3ebzHynM5ZaK3h16LldjROmdcc+/B2svzQAAA",
     "credit": {
-      "title": "Female Portrait",
-      "creator": "Matt Moloney",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/X3M2WEJSPH.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -70,13 +67,12 @@ export const imageManifest = {
       160,
       320
     ],
-    "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADQBACdASoYABgAPwFyr1KrJqQiqAqpYCAJaAC4MBCWb37cLbsSDjULA1AGOs5pAAD+6nwYJu6a5zHsmvDw3U+3CYc+DCZFFFxr1/PQuSOFXLyUmeJl8WSoPydOPO0CC2Jn5lUhEQFYAyS2IyeLq6flJZbpdNev8VZrRsh7rLU3LIDJmnzBDEYRJSaFdOr4LIZmu+bbftcy2vzUBx5DEaWv29zN13t27GsDxsQDZxjVVYH/I471pW8eSxG2+O8SWQAAAA==",
+    "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBQCdASoYABgAPwFysFKrJqSiqAqpYCAJYgCdMuilxQvHTwqCEy7Al956G1//qL28pN5fngQAAP6L14gfQuiy1lsqIC4F4QPaiVeftwol3fdaP4o8wjW/yl+BREcYAYeHt+msM7mRr963wqG/6xNJiFSlTcS+NBNtiiqbOeMzpviV4A2LlPVJHcpscI9TJ/plolOcVAC/Fa1Y2QrObNcVlavkj2seH8bXhnLQDXq5l2pMOKLrdOHCGHJAAA==",
     "credit": {
-      "title": "Business Man",
-      "creator": "Direct Media",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/7BQNRHB6EX.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -90,13 +86,12 @@ export const imageManifest = {
       160,
       320
     ],
-    "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBQCdASoYABgAPwFytFGrJqUiqAqpYCAJaQAD5YkHYLpogk0fislDUrAFIAQZeX0wAAD+78MSOcbrwBTzMVBy3deQHkG9o9L7seZUn3+5Z5oaziv7zcl4F5cTLrK/2Opnr4p9BNgpw8PwVZ0juAdRhBeSpt4eqbb0rhLs9+RvyEvAvJ7JkUN2CMtjnZjqmeaYix19/nfGvNF51qp6gAAA",
+    "lqip": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAABwBQCdASoYABgAPwF2slOrJySiqAgBYCAJQBWAMaLMIUDE/U6eOC5fT9PAS6KNA/mn1W8AAMrrji6DE5FR6MDcjIXq6dFaEo1cQzcy0/X4FHkctoeIYwTVZ8xqQSSLdIEAEFjSG7xpGRF30IMSDJ+JJ+ppHPTaSVyjPmsZed1uErZ+B+Hy/dIN2us3BTGwPve3LGuEsBYsdXEv2l4uJztH7ir0uUNDAiBCHPB/3Qs1at9szHgMYoa0G10UEyyJnlvKgm+auULg110AEnDQGGacqWdygAAA",
     "credit": {
-      "title": "Female Portrait",
-      "creator": "Matt Moloney",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/NHXNG1PRIY.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -110,13 +105,12 @@ export const imageManifest = {
       160,
       320
     ],
-    "lqip": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAACwBQCdASoYABgAPwF0sFIrJqSiqAqpYCAJZQC21sABs5CJwHy7ga2WP31FmC6cKllsCwJy8AAA/psFNquaXrSOIQZ+VyJzpYSeG7XxUdd+k53di4MgkNnoJApsrQEqZ2a769fFDTl/PDQHF8mw9g4WnJCDGjstYPHBGaM/TnFgt0E2MKmaQqJ6EhnrYBkFebm2BZo8s6NBfP19BQ+3mbYX7ErSUZ3A8Nd9BJ1gNvTCM9gt+FhRLbnijqLdqrUnEkH+rngU3OhfpyCmnDb4kj58p/onQJnYm0ykAA==",
+    "lqip": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAACQBQCdASoYABgAPwF0rlKrJqQiqAqpYCAJZACdM47BpEpWcObWKh5hTATXw4v1ZCMZ9i+WAAD+x/+j6MbfxVuNNgfSKHjIZnca9FSuTR5S/vGgEBhvckVhv1gFSljc8YGJINU+Fy0gxFmgw8SWt7q2gLWO6emLdzK3BRbse2Q9PDO2QNADC1dD0Y2Q1xIlNReh6ZzlsU7MlcUMA8yP4nnuJySzG6KPNN85/faQQBDmFarlVwd8myjPxTEeycon9fMZrqi1sW9xmoShrEv6NUdUf+DKlXQzxoAAAA==",
     "credit": {
-      "title": "Business Man",
-      "creator": "Direct Media",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/DAAZROYMQN.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -130,13 +124,12 @@ export const imageManifest = {
       160,
       320
     ],
-    "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBQCdASoYABgAPuFepE6opSOiN+gBEBwJaQAIEAXBur3q929Xcuy/QmOONcovQe2ZAAD+8qJa5sXgTtFeGOP4Yg+gcqoc1c4UeBbnNmBV/ysVuRbjPRZh2W/8q53VBONimm9JZH73E08RpHWCk8T9fxl88/Br8CvY2eCqeu3/V8Oz5lq4tCupI9gswxne/KK2b5WEwGunKP3OtNBTjPK1+hP7fURldEOugZX5kYNgAAAA",
+    "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADQBQCdASoYABgAPwFmqk+rJSOiMBgMAWAgCWIAVvwDxOVDepMJ4IHgfhK+1fEWZslx26780wSAAP7nHMZMeHqNAXEKSQHCvJxE0s6hQrlCDy46Nvh18AXjMgs7gLDlsoX6aLfFA5SD6wTYLUFUAAqbD+9rQFkKZjwZT6YD03oXinBW9eguUNLP4KQWt1Ip1WqyEGWrDD6zGNgXuAwOOrw2J52jcgSnVjTutG/j74un5mkMmZF4ttRgE2N8mqgpx/WQQrrkjhQcWsPlj4gAAA==",
     "credit": {
-      "title": "Female Portrait",
-      "creator": "Matt Moloney",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/STXDKVUDL5.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -150,19 +143,18 @@ export const imageManifest = {
       160,
       320
     ],
-    "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAAAQBgCdASoYABgAPwF2s1OrJySiqAgBYCAJYgC7M1X6gKnwOY02n5PXz8j9QCupGcMj3wOYQxv+tYAA/tSiKy/9RyLnO74yqNPO3hFazPDq/V5lbX/j+/+LrQH2bI/9urbOfazo2lwNxlbfp5CdeWBit5Msy92AmbShDiwWUUuLp0ffjjXe59ZF9sTe5w0o3Q7LOV+ByVFrkiJ4H6UESm01Rrzd1odqu9AcsnbOCYS2mfNudSXm2RHyUqQ/50xgxjHOncNSv5s82QnXoYgO756GdxTMAA==",
+    "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAACQBQCdASoYABgAPwF0rlKrJqQiqAqpYCAJQBYdsZZNemlUuaGjmN8SmuHGaRCFqZHSkHegAAD8UPQwNdzr/Lfmr4XkM3iy1DlwSvfOevTx1p+YZlObIw5tL8SIxRrPgxSODKR+RdaR2ykTJgebAJOjE/vA2X0ZnwseHtcUVosSARbRNmZ5HZdfsj34sqefxnDKXVt4sez1D24i+gjmJM20Z+Nzt+Bw7WPBFIfkXcwih0kHKUCzDLfrzIaVRj6PPKT4DkPaBivklp8/WcQlkJ8tyVKunTnAAAA=",
     "credit": {
-      "title": "Man Portrait",
-      "creator": "Matt Moloney",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/ZTNVVRFBWS.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
   "page-about": {
     "key": "page-about",
-    "alt": "A Veyra team working through a problem together",
+    "alt": "The Veyra team working together in the studio",
     "width": 960,
     "height": 600,
     "aspect": 1.6,
@@ -171,14 +163,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBACdASoYAA8APwFqrE8rJaQiMAgBYCAJQBOg7UpspSah2TwCMhlnAAD+rC2E5JvnqaMOfTA/N110XQAvkQFX3rstJ+XXlo08dcRQzOxnvgEmnI8+qEW9oeTxKu0xcui6EzbnFlLawW4GdjExKLqA0b3hC15UmN6Z/tYM+fMVBqaeMeqdb0dDvGTJfO7/Ft8Mg6AWDkJCz88wqAA=",
+    "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoYAA8APwForE6rJiQiMAgBYCAJYgCdAYx2zhuD0W8r9RNCtsOQANvbktpmVJRgP/r/Gw5i2V6DmZ2Q7GRddLtD7L6lHZ3OD2YHgiRGEsz5cXlaI4b8z7tyIw5sgQrhD0AbRPkA9gJBqsHDz589fbfSdN8/FPC8oDAIoETHopjd/XRgPo1ehzuhC7R+wU0hvA2AAA==",
     "credit": {
-      "title": "Team Meeting",
-      "creator": "Startup Stock Photos",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/VQXYE2ZEHC.jpg",
-      "landingUrl": "https://stocksnap.io/photo/team-meeting-VQXYE2ZEHC"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "page-careers": {
@@ -192,14 +183,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoYAA8APwFqrE8rJiQiMAgBYCAJbACdMoAlwRVa+1yMNDKxoO55wAD+0kc+Fr0E65+WpS3il2dYm1+Womy95VRTAmotbVVJWt9uJ/27XQ31pRcH1VWe9Ql6+wDjqiSzNrC16DxO658YQPRHKl32NwoNBi4I1x8zBzy8QbaYJA5b7cTv+57Ea+KPNBKftqqJ0ZNw34bJyJgVFvbu6Hoo4AAA",
+    "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACwAwCdASoYAA8APwFqrE6rJiQiMAgBYCAJYwAAUlHo+qJOItW8AAD+NBCDxmYC3TYfpxPjcnrEMwDKO3r60cAV8QNN9lIgnF+P6h6EYwo+9sUJOKXoMn5+czozc4R7loGRWvbNUQr2dNQM7xV+iMZs02XQzemqXthPgQl7hQCzKcV7wEv8L+C0daW2suQvE0fEVFSCwillPME88GhDt5vwxpwZlsSMB0TAAA==",
     "credit": {
-      "title": "Team Meeting",
-      "creator": "Startup Stock Photos",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/2R1OMUFVO5.jpg",
-      "landingUrl": "https://stocksnap.io/photo/team-meeting-2R1OMUFVO5"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "page-home-stats": {
@@ -213,19 +203,18 @@ export const imageManifest = {
       800,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoYAA4APwFqrU8rJiQiMAgBYCAJZwC+SBxKpHD8J9e3zLdIAAD+vIjFfrd6hx3lQa5hd/ugRHdEyQdgbN954VrFVoLcMkFpadd22fusk0qbj9HilGcDs+3RJKQY3XxWd1lgOXWIM+zv8JyMlMd2dzIDl+xILCau3GyAAA==",
+    "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBACdASoYAA4APwFqrE8rJiQiMAgBYCAJagCdABcVrOCaWJveRtc8G6AA/kBhJMGH7lwfOlVxbJ0t2EkLE+VpRcBqr33zW3L6ezP0euk+ncXIna/Cj+ys3pVldU+DBn/JeD/Z00qJkFr+CvgNTExutqWtDrxWSc6bYEskMw6O0WPlU3pdvR1vpM4HETWhSFxGjmK48+zv16gltagynqy4tByAAA==",
     "credit": {
-      "title": "Buildings Architecture",
-      "creator": "Matthew Henry",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/O6ZKFPOHXN.jpg",
-      "landingUrl": "https://stocksnap.io/photo/buildings-architecture-O6ZKFPOHXN"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "project-meridian-capital": {
     "key": "project-meridian-capital",
-    "alt": "London’s financial district skyline",
+    "alt": "London financial district skyline",
     "width": 960,
     "height": 720,
     "aspect": 1.3333333333333333,
@@ -234,14 +223,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwBACdASoYABIAPwF0sVIrJqSiqAqpYCAJQAAElmzo+jaoYF9CqXc/JBdg0YDAAP4UdENHbRBeEmooualQsYBcN3z0UyMzllR1Jov/yOwdX5+/9VaV007aaaKtSoozxY7OcqX8xhaziNuHdgB4VmHDhLSQoyWlvhkc2IvSCg4ub6/wAAA=",
+    "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADQBACdASoYABIAPwFwsVIrJiSiqAqpYCAJYwC7Ef/gFf1Hqiu5wq3YHULNvLNoAAD+0E140Y2tAB3R/2t8xhpxoK6buDDXwGy1rTJf/EQz5+ySt2jgwQV8Y6nk1XY22PfdCPp2Dv/xC+ryNR8ssMwN5xXtAMQPFHZSdoGwL+4pwunFif4RXYFYkGkJYShB5u3mUAAA",
     "credit": {
-      "title": "London Skyline",
-      "creator": "davidgsteadman",
-      "license": "Public Domain Mark",
-      "source": "Flickr",
-      "sourceUrl": "https://live.staticflickr.com/4096/4783425626_a6af04c6a5_b.jpg",
-      "landingUrl": "https://www.flickr.com/photos/90949166@N00/4783425626"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "project-aster-health": {
@@ -255,13 +243,12 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAACQBQCdASoYABIAPwF2s1OrJySiqAgBYCAJYgCBDIiSgAUDpzFFGRrYu97ouizViI0GstQYAADOPlMfkoiu/ci1fz330cdwk91CgtQX80CeV+p4BRVpaS6a2eGd/qeNK/s9Uvze+916pHrmMxAw9pFFHvDiiz+FP/+13Ovf1qtJgAU9WQ3dR+gw+WO94nav031yH+dsvuuh8VRtWmlgC4Dp7qm/PQHsXyziN2U+ZDnLzPqR4vfwIg+GL38DThQInUnsczVTYYWaAAAA",
+    "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABwBQCdASoYABIAPwF2slOrJySiqAgBYCAJZQDA3Yy8Za6eO78UqA0AOeuM2GLWWlHPzPMgAP7Q6pp687sipNkoMQ0e6sQOXkLowRL+aF5acJbzl7JQccqde3kzi4KA6FWERbyTvB8SLJ4DkyQRgCnSGrxiBzaChECue7SyqSX03Hbn4whRdIlhK7y9tzHnOo98XyvkBpF+60URrAQBGiWiwv5KxNpWXftWktT32oXsB91giCY9EzLFAgppYAAA",
     "credit": {
-      "title": "Doctor Looking",
-      "creator": "EVG Photos",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/GSBJXWRSDV.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -276,13 +263,12 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACwBQCdASoYABIAPwF2s1QrJySjKAgBYCAJYgCdMoMsJTMAWHgyehJ/vCt/1aQLmi5ipectKgAA/sxUOWZ+iGQh4wad/H1Tu3m0TsoZ8bwmsh55RPDPY4slyM0KiOmhAP3iPJW02lXEJF9cMeUJF8uPQzB4CmMWx5KMx5hjy390uUp0zQuIifyITHV9xu4NxIJrxbUNioh87HmciEGQcCBugtiGN5wMpn+jITz/wa7gXTQtkr06JVMZMZncap18M5eOSKXzz/Gy1X2Z/QAAAA==",
+    "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBQCdASoYABIAPwF0r1KrJqQiqAqpYCAJYwC7ABG2NyJCb/mt3KzQacOejPa2mFEaMCuAAP7ANYUfar5HHltS0Hj844trhr0iiThTJhZZVy5nswagLJJUg3UcIy3gvt2bcgslLak5l4eOYcNrnHn5dE4IWs07HMKILlwA5aID+pLIx6mrbW1XWhO2a1Z4KdAh7o4zFKkF0WJLKuEICAxieQzgAA==",
     "credit": {
-      "title": "Fashion Clothes",
-      "creator": "Hannah Morgan",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/ZN97ZIF3ZU.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -297,14 +283,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACQBACdASoYABIAPwF0r1KrJqQiqAqpYCAJQBgbtXMDoQm9XMLVG7myBt5ogCgA/uHDmLP1E7EcZgD64ubIig1J+xjS4HQsx1qi4MxKp0L7Zn3if6uzzqgG27zpgKn3rNnt1jgA4YODKwYz1nIjBSAA",
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBQCdASoYABIAPwF0r1KrJqQiqAqpYCAJYwDBDoM/2Bhkt2NxR+4j6UyiNM8NQPLokAD6bjcfPl0AeyTYN25j+zYUzu0FR9dwhFlOVLPiNTgLIYOlNGTNi3pDB9vH9dbAKBFHqgzUIyikGMB4D69TGXzx7fdPFOlH/VxOsuJ9f7JGDjbETmNio/2dkQ+qr2PIabuKQ+GBg8twjyI8XihUh7e5BAAA",
     "credit": {
-      "title": "Solar panel 2",
-      "creator": "iamme ubeyou",
-      "license": "CC0",
-      "source": "Flickr",
-      "sourceUrl": "https://live.staticflickr.com/5670/21922934980_4257bd9101_b.jpg",
-      "landingUrl": "https://www.flickr.com/photos/39482237@N07/21922934980"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "project-solace-bank": {
@@ -318,14 +303,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACwBACdASoYABIAPwF2slOrJySiqAgBYCAJaQAAHxcXs4i+TIEI0JGEX9jYhYIAAP6yEf5z5grStzfzkEy9RJkUO4eClZYW08AcUQj04fpFJMg+SZOXZxZV0SK7d31V2SJ8LxbUvG0wFsUv1yADQ2k0fxhu858lzsK52OHIqCasR09fYmlhQoV3EGz10WxiyFTYfAY1CL6M1bq9nNusb3sMdAAAAA==",
+    "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADwBACdASoYABIAPwFwtFGrJiUiqAqpYCAJZACo9A02kkMqtMVRS0umpHq25Jt9igAAzcW7dHLsw0kXrYKDpJ4yJxrFLIu08QSbiF2FtSpC5mGp02YrbR+MvZ8yAz2flUUzenqycj7BxVR9srn1lomk6KM+yf9IX2V7+zC/TlW7uChk3gUlX6hmY5mXLSt/mk0fa79fdIB9uKsn9QXJ+tCUCqDusVZACSsmtVYMNqbPQGS2AxgCDTgINKAAAA==",
     "credit": {
-      "title": "Martins Bank Liverpool",
-      "creator": "Terry Kearney",
-      "license": "CC0",
-      "source": "Flickr",
-      "sourceUrl": "https://live.staticflickr.com/7091/7265897942_40f9fa7831_b.jpg",
-      "landingUrl": "https://www.flickr.com/photos/24490288@N04/7265897942"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "project-alto-mobility": {
@@ -339,13 +323,12 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwBACdASoYABIAPwFysFIrJqSiqAqpYCAJZwDHMAvizlth/jFcE0bXy+9e+AQtziAA/uXxMorY+EqfSbUqn63SXTjqLpOIqV6B57O1IjH0GTvWcdjYkWkCZ/shyKMF9amUm2mtMwKLGCstNEVTjoBWAT9Oz2g8kVxWWOhLVrl8I+KQrTUAAA==",
+    "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACwBQCdASoYABIAPwF2s1OrJySiqAgBYCAJQBWGXqP3JgAWolGuoXs/J2GkqDgZUZ/BmqP4oQAA/okk3ACY3IsSAnhyOy0L7+O7+HcpeexQL0s69iI0mWn4UWWaV0q4PPpcFCsJI4RVu7KjmY0SXsCzoBLwI71J+D0CwLg5aht1DobevkVlRTbW+3+PhPSgLnQy5n5HS65o89PEUVoPGkE9BUXbdF20Yn3VtKSmWREAaOz1CJyzCZDc/GQ7RHL48tQo9y41TC0aGhClR8wAAA==",
     "credit": {
-      "title": "Cars Traffic",
-      "creator": "Nabeel Syed",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/OEP6DXZE7T.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -360,14 +343,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYABIAPwFur1CrJiQisBgIAWAgCUAYG4IdYahmpJyoNawA/Hw/AmwIlRok6FnMb0zw31H+/NqDPKcwrapeXrahbly2jzYA2gf9V0p0eCbNIyGudrmzgJc0284AAAAA",
+    "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAwBQCdASoYABIAPwF2s1OrJySiqAgBYCAJYwC7AYyyVyCGP6PYcAjJ6eZFOl0/683SAADicTSpQ/4ZPPDzdG30EaOzybg0YzKeGehwkPIv/3p9zsyDa73h1JVMh/0/Ygxh3xyZI54lsbaluhuU4+jUcSIQc5qm0sALN2pHHM6jcPHSA6tsGLiCkyAOvvEVh8oEGlsC6wKusRuUkf9792m1MFE9+PRoj5Zy2Z/WQK/B0wS57glGxoGCnpYnUtbHr5oAAA==",
     "credit": {
-      "title": "Community volunteers at Project PORTS",
-      "creator": "U.S. Fish and Wildlife Service",
-      "license": "Public Domain Mark",
-      "source": "Flickr",
-      "sourceUrl": "https://live.staticflickr.com/8877/18394024311_e05a0c1f4b_b.jpg",
-      "landingUrl": "https://www.flickr.com/photos/43322816@N08/18394024311"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "project-halden-industrial": {
@@ -381,13 +363,12 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwBACdASoYABIAPwFsqk6rJiOiMBgMAWAgCWcAAC51k3vDsAfie0twdJXXMMuuuAAA/cn0/U8hR6yZwHka/mfP64f1E/+KwrJoiQh6GngfZ5nBavMLFcpafatIObTgHOzNRsos7R1noARx1LlXtukUqtIBDjCoCcsx2yowyz7AAA==",
+    "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBQCdASoYABIAPwF2s1OrJySiqAgBYCAJYgC7KIAAwKxDeFWDbGB4qFo2lGjjuKIuS6kyeAD+s3NMiaBpeboxvWtwUWXl+Kqo1H2gI0+etzhEH1lBwVH0J3yRyuMRmLCDsiNXQZlYQAphGyB1w9zYfQRukjhniFGSJ491KkCUCt1YPwlPlkvxdkzvNYMLNtsuOqXPwb6OVvP7MpTf21fytk62abdBFN3rXkG0lD5AiMCS0rF9uKN2mhSmilHNZlG7PAAA",
     "credit": {
-      "title": "Industrial Factory",
-      "creator": "Leeroy",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/B144524308.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -402,13 +383,12 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACwBACdASoYABIAPwFysFIrJqSiqAqpYCAJZQC90AisUKeFDqwNwLVch1TK80gAAP7D23xuxJ06S0YFA/M2TPvd0iPBnO4CIKD2a8qkmImVUqjZWZR/Tvl4JI6mBuFbJV/zCVlJCdNnDM+Zf1uGOiisBrVHrUKmYss3o5+BI640FI7UYygNVambN02gLtRwAAA=",
+    "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBACdASoYABIAPwFwslGrJiSiqAqpYCAJYwCw7AyOERs024mRVTM7hCsUlZgAzJH1sqdOPZq6n1aeAHi64OF+2pikEpSMRBO5KNsls79Qfcb5O4jlT95pF9vBdWQQvyvyKy/DPm0sn9nmns7Q2HCbeamJbdFLYp+eHE6iY9yyv9lrSqSbfVduTFmKWIRZCv7PPOuD1ZvgovSvg60zAiXMfA7mUUIXFYfpvG2iY6ux2oNsf1t4AAAA",
     "credit": {
-      "title": "Business Newspaper",
-      "creator": "Olu Eletu",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/3H21KUXVT4.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -423,14 +403,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADQBACdASoYABIAPwFyrlKrJqQiqAqpYCAJQBlAAcl/gMWZv7g96Xg3RDB3XrJQWAD+d2oZ4q4TjdYUKpt/FSulh2BPWyIqn0W93aWYftaXVRTEBdA+S4sVfZVb7sp2PBfG5uiMNGrZO/kJerGa4R07Y9rMQdiyB/5T9xP/qSYrsmB3hjO7jcpaf7QfstF9/fhAgfdG3DjqJ2xK30cVNjgwAAA=",
+    "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBQCdASoYABIAPwF0rlKrJqOiqAqpYCAJYwCCvgOSbY3y0932XHgRXk03qi57dUlmQADMdd7J+t0EPeh7V40l5I0IDRaM7KQUq0uz02y9xcXThv1CD1fVSvm5dvCpkBmGWyju5acJzRN0mdrqz2tkXL/7CNNsn5N6jYNvi8a0NrffSO/RyCEhAiNxQNiLhALysy1XF8hvKgugAAA=",
     "credit": {
-      "title": "Whole-body PET/MRI device",
-      "creator": "National Institutes of Health",
-      "license": "Public Domain Mark",
-      "source": "Flickr",
-      "sourceUrl": "https://live.staticflickr.com/1506/24290532856_004b730713_b.jpg",
-      "landingUrl": "https://www.flickr.com/photos/132318516@N08/24290532856"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "case-northbridge-decision-engine": {
@@ -444,14 +423,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBQCdASoYABIAPwFwslGrJiSiqAqpYCAJZACxH1XBl/ZZTybIX2O1KHnn4riKQLqoYAD+Ri/ARfW29xt3Qo403NqqPdjlCm8MNtQkEtd6lcbtjkzPTb5igZ/Ac+q2/OY9umHKrIRDYNkHYZ6HNJl4zfcEFmTq6nC5R4HFqDJxNmam2czYEqRPX5kvUR2cHabIEjWSj+W2L7XIBgVPfbyrcIxfYEtXE0JNeR1BtrRWgAAA",
+    "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAQBQCdASoYABIAPwF2s1OrJySiqAgBYCAJZQDA3BGy+NJwaThxa/FAw7YR5b68GhJ4AP7QnYStssVWqF+a2Q67hcHXa252gIOWI5iF03jkyuSYerpb8r+BCMDCsX2qdn9HDYtJ96e7QX3WCHJiAyUXuFFu0+99wlyeQfrH4eXZOAtzvswl+LFl5pJp3PZ8YqNHBWxcHhckJJ/U/3R+sFfS+jEs5Od4Mqgt7EAAAAA=",
     "credit": {
-      "title": "Modern office building",
-      "creator": "ky0nch3ng",
-      "license": "CC0",
-      "source": "Flickr",
-      "sourceUrl": "https://live.staticflickr.com/4338/36910566446_5eb86051fa_b.jpg",
-      "landingUrl": "https://www.flickr.com/photos/148714304@N03/36910566446"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "case-atlas-zero-waste": {
@@ -465,13 +443,12 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADQBACdASoYABIAPwF2s1QrJySjKAgBYCAJQAXf+AdGEFRJ4Rc6sK1Ft1dPwlkiwADhVfQVfNt04KJNH7NMi0tZ6lgCo/dPfI9vNu1VKfisBLoBXhIgHXdTgK50opj7NKuMO/ZJ1TloRa/fXxBX6gzmIp8AuY33rqoGjH+3xQ/fdQ5FIqz+FSMgD8AKw9UAAAA=",
+    "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAADwBACdASoYABIAPwFwrVErJiQiqA1RYCAJYgC7BHaaZkHmmOVAKz1Sa23FSEQoWgAAzgXPEICX4SexUMbSTGCk3Etg2kyvxfkfmzdM4ob2Xzxg8TBylwFzQicY1/ZVlaj6rKKSOjMfogehO1GFFZf5GONm+h9s8OSz1PpTQYn9bznq5UYgbtk/2Okj2P8i2VtijFFSGbgjaoM2xwj8u7mYjoPuQoC9ghqw1YLaCeqG2b2ilNeBCUrOo1cig+1AoydXKAAA",
     "credit": {
-      "title": "Logistics warehouse",
-      "creator": "Rawpixel",
-      "license": "CC0",
-      "source": "Rawpixel",
-      "sourceUrl": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg3NTgwNTgtaW1hZ2Uta3d2eGZ5aTEuanBn.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -486,13 +463,12 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwBACdASoYABIAPwFwslGrJiSiqAqpYCAJZQDA3BGSNvYcdDxO58TEqdvK1ImIAP7DhOvoFZZT7oHLQ/GKcdSWCR8JPzgInjcp1ZoR6OoVGZuTr26ZyuRxLux6lLFfS2YBnlJ8/ol/EdBMJW7jLNoW36YOtrEWgH0SEoUFsokABBQAAAA=",
+    "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASoYABIAPwF0rlKrJqQiqAqpYCAJYwCo9ywAkWJCaqHTmZVFlUsTPq583e7GwADie76R1XDWDP00qPYjqsQ9rSqnQXk8urG2L55YjQCbqVIdKbsOi31C2jpBIXPedVHpHl8xr+KzLUORSVWkS0vFVFrLtDG8YAOaanon4DXNMFF3Q9rLZ49ime1nkPfHXqOwigaiQKkcJZVfjqU4zxcBkZaH0aV39EOcknC73f+MpvL92JCgAAA=",
     "credit": {
-      "title": "Doctors Hospital",
-      "creator": "Oles kanebckuu",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/5YUFL6LC0E.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -507,13 +483,12 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwBACdASoYABIAPwFysVIrJqSjqAqpYCAJZQAAL9RD5G3p+xwqVrP5xxoiJ8cgAP7DdbgIIM1eLACaC7OjgvmGQ9sbc5CfP8WOlrJEZxa6XG7tFcFrHVT/zYQp8i4/MWTkGaR5Rz5ByURicr8hjbc8mQwAAA==",
+    "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBQCdASoYABIAPwFyr1KrJqQiqAqpYCAJYgC7ABGbGk1AFrpoFTxXeLKxEYmekMYNEAD2r6uhqEnex1Y0F4sCcav+YYGzqHy2rXa0AxL9OXqr7thtvYs1CEzB3kPBARZUkGwuU/zoI0/bE0Kw7IQRgNNA7EMkl9eDIwop0YBWRognCiiCqpNvK60vcA32Pk99mJkZvrJqJm5wiS0nSabknsKkI5AzbmtYB7a5yUnCgh5gAAA=",
     "credit": {
-      "title": "Male Doctor",
-      "creator": "Direct Media",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/KN1OCKC4Y2.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -528,13 +503,12 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACwBQCdASoYABIAPwFsrlArJaQiqA1RYCAJZgCCA3qo/5dgBkNaq5OQ6nUCoT7+5Z9APhtOteAA/K0EpxOi9e1Q2bYTgpPp6vODfuLa1kNkBEL7/XEaGvb7d0SBjvhACOb2VWPkwHK8dX0m5e5TcwEZhMPIySzlqumQoFCS3R0qYKLM4LA+EKXmg/uU7KiNnT1jSJKlQOSMCGlAXIyk9vhvfe2pWwmRXmifevBPcgAAAA==",
+    "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBQCdASoYABIAPwF0r1KrJqQiqAqpYCAJQBb3O6Kw5HQWVBleu5bod6/KjDGvS923+DgucAD+lEgfk348MMTvUmKk6/bYhRME2HUCK5VsBh3R//NI+ZjkbCjL39gaOei9xnHKhCK+g2FM0+VeVjnjTHAFymRYUKh/oTUy3KFGzSrlXHBO7+6GdRYqP1o8d9w8TkSPpE6bas/zUJOna3yJclViEyiKSjjS/uoiko40v7ggfYXao/08EqjThACbByBOmyAA",
     "credit": {
-      "title": "Shop Store",
-      "creator": "Mike Petrucci",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/I93PW8NE0F.jpg",
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
       "landingUrl": ""
     }
   },
@@ -549,14 +523,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACQBACdASoYAA8APwFqrU8rJiQiMAgBYCAJQBdgMYTb7a/W92rBgRD+b+dNMIAA/t56FYx9YjwmXOGqr8B59K0vgDRJSb+V3BhZyud680BSGDVBhBwbwp1+XkLNwdjP4f8DrmHPKzB4ah7vh3oqKJmbKpDHrb/NOUbprxPmf8wQCFtCSF2nOGbqOfViYoJgAAA=",
+    "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBACdASoYAA8APwFqrE8rJiQiMAgBYCAJZACdMoACas+0HruwHSgG4ADiapV5AtXi04u1mnn/plyKof9C539ybHV3XTCA4TVvbFrr3bkCCc8QYlnyOIk1N87C9cYiYWN1a/8Kjnm9HyucKcoHQjt7rUJOBuWszBherGYhnQfed85jc3AfyzknZAA=",
     "credit": {
-      "title": "Boardroom Business",
-      "creator": "Olu Eletu",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/KCIU8RWM09.jpg",
-      "landingUrl": "https://stocksnap.io/photo/boardroom-business-KCIU8RWM09"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "post-ai-wont-fix-a-broken-operating-model": {
@@ -570,14 +543,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoYAA8APwFqrE6rJiQiMAgBYCAJaQAAW+FYAqyYClW51AAA/un5FHeH5LVANHs2c7o2QMEuBDQDXmMJLAP+Z1JNC5anEG3vCO2FCNwZjVuL3YTaLYS0ifK/YU2bz2BuYBKj/27xwNHxYLKnZReFgDetOXkxXAAA",
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBACdASoYAA8APwForE8rJaQiMAgBYCAJQBOgMYJZ+bk/GGLKM7Bb30AA+/I8YMXI9ehYRfm9+aZ+NNsN/OIcTztVSY0OkDQZpjyyxA7MEmreyle1dSxc+rsLXwZx48CH87GgPkt4mwdbLB9l7/zcKJdu9Gc2QxyOZGCg4ETUINH9rVVVcDXYBw/kgxgdk+xt7r81GpSN8F/Cxy3jMCBKYHwR4AAA",
     "credit": {
-      "title": "Office Work",
-      "creator": "Charles Forerunner",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/HZCASACP3N.jpg",
-      "landingUrl": "https://stocksnap.io/photo/office-work-HZCASACP3N"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "post-designing-trust-into-digital-services": {
@@ -591,14 +563,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQAwCdASoYAA8APwFqrE8rJiQiMAgBYCAJZwAASV7aT+qgaaqPSGAA/rGToJYBh6lgV6flXrwFDufrbgakeio+/R1YDx4m8Eo2zGH8l0uHKvn5vCBIOLA4a6o//jk45+fD1Tgy66vddZ5saU5bzs2qDvYTY6b80BdJ1TlIgAA=",
+    "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBACdASoYAA8APwFqrE8rJiQiMAgBYCAJaAC/Sf/gPJ4NOwB5Mrkr1j5jsgAA/ojbECigFnp8e5K+HMQYnPI2I60ch5KLUm5CexZs/dfAtgzBDqPtT9tESDm0gm3O40FjB22UF7E+U8fmZe8Jz/MhS95eZ46dgrtuMDK1OLrntzHDwOZBJ/g0VgYdeTAE+JQh39HUHvlmE0ZdRK/CCd0NEXlpRQN7H+PpWd027B1foAAA",
     "credit": {
-      "title": "Woman with smartphone, Moscow",
-      "creator": "Artem Beliaikin",
-      "license": "CC0",
-      "source": "Flickr",
-      "sourceUrl": "https://live.staticflickr.com/65535/40851099253_2f51f5f179_b.jpg",
-      "landingUrl": "https://www.flickr.com/photos/157635012@N07/40851099253"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "post-new-economics-of-retention": {
@@ -612,14 +583,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwAwCdASoYAA8APwForE6rJiQiMAgBYCAJYwC/OBksfPDJ8dgkIAD+a3gWbq4BzdPZ0Rj0PSQwMRKZFnLmkKmVxsQVDkquOMOprz8Qu9+loKnCIxiTd1aau3g6P36zExTJYfYpksHhxXwxKf+o7HForWAAAA==",
+    "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBACdASoYAA8APwForE6rJaQiMAgBYCAJQBOgMYdVS7St4J8lhZsFQAD+osNM5e5v9wgYRAVYupwfkb2qyGYwbsHcQ1HGUG30VAec9Z5mheKT4tdBIoPSQJQ/GzVny5G8ld3Tj+pXlXQ/3huIXgfVqjd78LfmHBy7PYihKIPlCEHUX1UK1L0QCzwW3uVk2aaYLjNRp89OQp+7abGgAA==",
     "credit": {
-      "title": "Office Work",
-      "creator": "Matt Hoffman",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/JQLWMUC4GD.jpg",
-      "landingUrl": "https://stocksnap.io/photo/office-work-JQLWMUC4GD"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "post-transformation-needs-a-translator": {
@@ -633,14 +603,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBACdASoYAA8APwFqrE8rJiQiMAgBYCAJZQC+SCP9+ZCvm28c/WpQbAAA/qvc/zOxpjgSnBhxcprmtCx3KW8vgAsP+RIqFVdZhJjhwLX6+fnHhd7+8oFVK6utHPZVCho4bC5iBLtUA/3z7hYHwnb/xFd6WHsYYAIApXhgvyk8PxC+SkLHYCyHvtPO/MeBUGoLsNvfrrxtT94LyohgiPIG/9k6GIAA",
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABQBACdASoYAA8APwFqrE6rJiQiMAgBYCAJZAC06CG+BoMz30/l1bsZsGiAAP7amZ0mrbjwFSTv20lgrTBU11hcSH6W2Cu71tzQpjz5AweIqdfQR80XTiZb0wzUo07nG9DUrlVUf7OxEg0lsYXu6+gtYsPvs7P7YbECxLxvihuoM/MhEKpFdLuSwvJqU3/XG/cG5A206U+N+JqjUNDOfYXHixYrDigA",
     "credit": {
-      "title": "Business Team",
-      "creator": "Startup Stock Photos",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/Q1OSKR7D42.jpg",
-      "landingUrl": "https://stocksnap.io/photo/business-team-Q1OSKR7D42"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   },
   "post-boardroom-agenda-2027": {
@@ -654,14 +623,13 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoYAA8APwFsrU8rJiQiMAgBYCAJZQCo9CHZv0wmzs7oVQYbAAD+kE2AITtTakL374MKbnGSF1WDlJI5XOpsWUahFffMLXEjraUzlLIakSmoiKV1BXcYzE+wwPl0Jp5dzQuV4EhBCYmHoQEAAAA=",
+    "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBACdASoYAA8APwForE6rJaQiMAgBYCAJZgCdMoADKA/AsgfN1YqLvsAA/LOhMEcptXsBrY95v0lc4GLml/+LI4BX2jYzg3bkTvMAnIqYMvBvOO1nlmBerQxNLiT3a5A5eGSz7Lz8pYTGOR1AfAWOe0WqMGdxeSnDodJWC4cXS5N5UGwAeI1dqdCTWYvaysTdarVL11fOc/epS6IAAA==",
     "credit": {
-      "title": "New York City",
-      "creator": "Anthony Delanoix",
-      "license": "CC0",
-      "source": "StockSnap",
-      "sourceUrl": "https://cdn.stocksnap.io/img-thumbs/960w/GEJ6ML9NHQ.jpg",
-      "landingUrl": "https://stocksnap.io/photo/newyork-city-GEJ6ML9NHQ"
+      "creator": "Jawad Iftikhar",
+      "license": "© 2026 Jawad Iftikhar",
+      "source": "Original project asset",
+      "sourceUrl": "",
+      "landingUrl": ""
     }
   }
 };
