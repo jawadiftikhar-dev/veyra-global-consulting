@@ -1646,7 +1646,7 @@ export const pricing = {
     {
       name: 'Sprint',
       eyebrow: 'Get unstuck',
-      price: 'Rs 6.5M',
+      price: 'Rs 150K',
       priceNote: 'from, fixed fee',
       duration: '2–3 weeks',
       description:
@@ -1664,7 +1664,7 @@ export const pricing = {
     {
       name: 'Build',
       eyebrow: 'Make it real',
-      price: 'Rs 23M',
+      price: 'Rs 650K',
       priceNote: 'from, fixed fee',
       duration: '6–10 weeks',
       description:

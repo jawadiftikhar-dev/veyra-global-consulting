@@ -4,26 +4,21 @@ import { ArrowRight, Calculator } from 'lucide-react';
 import { services } from '../data/content';
 
 const baseRates = {
-  'strategy-transformation': 11200000,
-  'digital-product-engineering': 19250000,
-  'data-ai': 21700000,
-  'customer-experience': 14700000,
-  'cybersecurity-resilience': 16800000,
-  'operations-excellence': 13300000,
+  'strategy-transformation': 180000,
+  'digital-product-engineering': 320000,
+  'data-ai': 380000,
+  'customer-experience': 260000,
+  'cybersecurity-resilience': 300000,
+  'operations-excellence': 220000,
 };
 
 const addOns = [
-  { id: 'research', label: 'Customer or stakeholder research', price: 2000000 },
-  { id: 'change', label: 'Change and capability support', price: 2500000 },
-  { id: 'assurance', label: 'Board or executive assurance', price: 1500000 },
+  { id: 'research', label: 'Customer or stakeholder research', price: 45000 },
+  { id: 'change', label: 'Change and capability support', price: 60000 },
+  { id: 'assurance', label: 'Board or executive assurance', price: 35000 },
 ];
 
-const formatPkr = (value) => {
-  if (value >= 10000000) {
-    return `Rs ${(value / 1000000).toFixed(1).replace('.0', '')}M`;
-  }
-  return `Rs ${Math.round(value / 1000)}K`;
-};
+const formatPkr = (value) => `Rs ${Math.round(value / 1000).toLocaleString('en-PK')}K`;
 
 export function PricingCalculator() {
   const [serviceSlug, setServiceSlug] = useState('strategy-transformation');
@@ -34,7 +29,7 @@ export function PricingCalculator() {
   const service = services.find((item) => item.slug === serviceSlug) || services[0];
 
   const estimate = useMemo(() => {
-    const base = baseRates[serviceSlug] || 14000000;
+    const base = baseRates[serviceSlug] || 220000;
     const teamFactor = 1 + (teamSize - 2) * 0.14;
     const durationFactor = 1 + (weeks - 4) * 0.035;
     const addOnTotal = addOns

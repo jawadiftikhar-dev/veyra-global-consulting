@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, Check, CheckCircle2, LoaderCircle } from 'lucide
 import { services } from '../data/content';
 import { useToast } from '../context/ToastContext';
 
-const budgets = ['Under Rs 5M', 'Rs 5M–Rs 15M', 'Rs 15M–Rs 30M', 'Rs 30M+', 'Not sure yet'];
+const budgets = ['Under Rs 100K', 'Rs 100K–Rs 300K', 'Rs 300K–Rs 600K', 'Rs 600K+', 'Not sure yet'];
 const timelines = ['As soon as possible', 'Within 1–3 months', 'This quarter', 'Exploring for later'];
 
 const steps = [
@@ -33,7 +33,7 @@ export function ContactWizard() {
   const estimateLabel = estimateParam
     ? estimateParam
         .split('-')
-        .map((value) => `Rs ${(Number(value) / 1000000).toFixed(1).replace('.0', '')}M`)
+        .map((value) => `Rs ${Math.round(Number(value) / 1000).toLocaleString('en-PK')}K`)
         .join('–')
     : '';
   const [step, setStep] = useState(0);
@@ -47,7 +47,7 @@ export function ContactWizard() {
     return {
       ...initialForm,
       services: match ? [match.title] : [],
-      budget: searchParams.get('estimate') ? 'Rs 15M–Rs 30M' : '',
+      budget: searchParams.get('estimate') ? 'Rs 300K–Rs 600K' : '',
     };
   });
   const [errors, setErrors] = useState({});
