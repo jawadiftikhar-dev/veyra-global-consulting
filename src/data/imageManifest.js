@@ -214,7 +214,7 @@ export const imageManifest = {
   },
   "project-meridian-capital": {
     "key": "project-meridian-capital",
-    "alt": "London financial district skyline",
+    "alt": "Islamabad financial district skyline",
     "width": 960,
     "height": 720,
     "aspect": 1.3333333333333333,
@@ -223,7 +223,7 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADQBACdASoYABIAPwFwsVIrJiSiqAqpYCAJYwC7Ef/gFf1Hqiu5wq3YHULNvLNoAAD+0E140Y2tAB3R/2t8xhpxoK6buDDXwGy1rTJf/EQz5+ySt2jgwQV8Y6nk1XY22PfdCPp2Dv/xC+ryNR8ssMwN5xXtAMQPFHZSdoGwL+4pwunFif4RXYFYkGkJYShB5u3mUAAA",
+    "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBQCdASoYABIAPvlmp06qpaMiMAwBUB8JQBYikAA2OxQZV0oPYjaHg/a0iSzKf7UWuMeqcAD+WeXlhhbjGbLrxGRoH9R0x4ygVytHR85SQINrl2W9M7U0q/zGjfYVUGt5RaKYs+twMA3bgnVW//zXRt1iltiIYVNDunBCAogDvdtKMbyMsHzbjCY2nz9E0Tc6RNQxMApcMEEwAAA=",
     "credit": {
       "creator": "Jawad Iftikhar",
       "license": "© 2026 Jawad Iftikhar",
@@ -614,7 +614,7 @@ export const imageManifest = {
   },
   "post-boardroom-agenda-2027": {
     "key": "post-boardroom-agenda-2027",
-    "alt": "The New York City skyline",
+    "alt": "The Karachi skyline at blue hour",
     "width": 960,
     "height": 600,
     "aspect": 1.6,
@@ -623,7 +623,7 @@ export const imageManifest = {
       700,
       960
     ],
-    "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBACdASoYAA8APwForE6rJaQiMAgBYCAJZgCdMoADKA/AsgfN1YqLvsAA/LOhMEcptXsBrY95v0lc4GLml/+LI4BX2jYzg3bkTvMAnIqYMvBvOO1nlmBerQxNLiT3a5A5eGSz7Lz8pYTGOR1AfAWOe0WqMGdxeSnDodJWC4cXS5N5UGwAeI1dqdCTWYvaysTdarVL11fOc/epS6IAAA==",
+    "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACQBACdASoYAA8APwForE6rJaQiMAgBYCAJbACdMoGv/gLMeTV8FLE553fkOwAA/sHk6IceZWSgC1/N5JIfPYNn/pTXa9WPGzp6O2xT/EX66vMshU+AuxTEl52Byun+FH8YcDk3lEJDinx7K4uPXJ+EyM6xHCX9o/RnOKwUCUHmMiB0WfW/CSx6pyCSlUBffxJ0uTPD1U+wLXmaVCyRAAAA",
     "credit": {
       "creator": "Jawad Iftikhar",
       "license": "© 2026 Jawad Iftikhar",

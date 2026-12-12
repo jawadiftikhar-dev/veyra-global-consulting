@@ -18,7 +18,7 @@ export default function Contact() {
   usePageMeta({
     title: 'Contact',
     description:
-      'Start a conversation with Veyra. Offices in London, New York, Singapore and Dubai, with a team that replies within one working day.',
+      'Start a conversation with Veyra. Offices in Islamabad, Karachi, Lahore and Peshawar, with a team that replies within one working day.',
   });
 
   return (
@@ -81,7 +81,7 @@ export default function Contact() {
           <div className="contact-map-heading">
             <div>
               <p className="eyebrow">Find us</p>
-              <h2>Four offices. One conversation.</h2>
+              <h2>Four cities. One conversation.</h2>
             </div>
             <p>Our teams work globally. Select an office to see the details.</p>
           </div>

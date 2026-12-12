@@ -5,7 +5,7 @@ const sections = [
     id: 'who-we-are',
     title: 'Who we are',
     content: [
-      'Veyra Global Advisory Limited (“Veyra”, “we”, “us”) is an independent strategy, design and technology consultancy headquartered at 18 Clerkenwell Green, London EC1R 0DP, United Kingdom.',
+      'Veyra Global Advisory (Pvt.) Ltd. (“Veyra”, “we”, “us”) is an independent strategy, design and technology consultancy headquartered at Office 701, Emerald Tower, Jinnah Avenue, Blue Area, Islamabad 44000, Pakistan.',
       'For personal data processed in connection with this website and our client relationships, Veyra is the controller unless we say otherwise in a specific engagement.',
     ],
   },
@@ -57,7 +57,7 @@ const sections = [
     id: 'bases',
     title: 'Legal bases',
     content: [
-      'Where UK or European data protection law applies, we rely on one or more of the following bases:',
+      'Where applicable data protection law applies, including in Pakistan, we rely on one or more of the following bases:',
       {
         items: [
           'Contract: to respond to a request or deliver services you have engaged us for.',
@@ -74,7 +74,7 @@ const sections = [
     title: 'Sharing and international transfers',
     content: [
       'We share data only where necessary with: service providers who support our website, email, document storage, recruitment and finance operations; professional advisers such as lawyers and auditors; and authorities where required by law.',
-      'Veyra operates in the United Kingdom, United States, Singapore and United Arab Emirates. Where personal data is transferred internationally, we use appropriate safeguards such as standard contractual clauses and apply additional controls where required.',
+      'Veyra operates across Pakistan, with offices in Islamabad, Karachi, Lahore and Peshawar. Where personal data is transferred internationally, we use appropriate safeguards such as standard contractual clauses and apply additional controls where required.',
     ],
   },
   {
@@ -88,7 +88,7 @@ const sections = [
     id: 'rights',
     title: 'Your rights',
     content: [
-      'Depending on where you live, you may have the right to access, correct, delete or restrict processing of your data, to object to certain processing, to data portability, and to withdraw consent. You also have the right to complain to a supervisory authority, such as the UK Information Commissioner’s Office.',
+      'Depending on where you live, you may have the right to access, correct, delete or restrict processing of your data, to object to certain processing, to data portability, and to withdraw consent. You also have the right to complain to a supervisory authority, such as the relevant data protection authority in Pakistan or your local jurisdiction.',
       'To make a request, email privacy@veyra.com. We may need to verify your identity. We aim to acknowledge requests within two working days and respond within one month.',
     ],
   },
@@ -111,7 +111,7 @@ const sections = [
     title: 'Changes and contact',
     content: [
       'We may update this notice as our work or the law changes. The date at the top shows the latest version. Material changes will be communicated where appropriate.',
-      'For privacy questions, contact privacy@veyra.com or write to Veyra Global Advisory Limited, 18 Clerkenwell Green, London EC1R 0DP, United Kingdom.',
+      'For privacy questions, contact privacy@veyra.com or write to Veyra Global Advisory (Pvt.) Ltd., Office 701, Emerald Tower, Jinnah Avenue, Blue Area, Islamabad 44000, Pakistan.',
     ],
   },
 ];

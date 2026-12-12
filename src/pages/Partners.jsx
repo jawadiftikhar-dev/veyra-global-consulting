@@ -96,7 +96,7 @@ export default function Partners() {
             <div className="partners-longevity-stats">
               <div><strong>7.4 yrs</strong><span>average relationship</span></div>
               <div><strong>94%</strong><span>client retention</span></div>
-              <div><strong>28</strong><span>countries served</span></div>
+              <div><strong>4</strong><span>cities across Pakistan</span></div>
             </div>
             <Link to="/contact" className="text-link">Talk about a partnership <ArrowUpRight size={15} /></Link>
           </Reveal>

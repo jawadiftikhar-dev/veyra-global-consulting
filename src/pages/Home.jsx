@@ -92,8 +92,8 @@ export default function Home() {
                 <span>client retention</span>
               </div>
               <div>
-                <strong>28</strong>
-                <span>countries served</span>
+                <strong>4</strong>
+                <span>cities across Pakistan</span>
               </div>
               <div>
                 <strong>140+</strong>
@@ -161,7 +161,7 @@ export default function Home() {
               <div className="hero-dashboard-footer">
                 <div><span>Confidence</span><strong>High</strong></div>
                 <div><span>Decision cycle</span><strong>−41%</strong></div>
-                <div><span>Value in view</span><strong>£2.4B</strong></div>
+                <div><span>Value in view</span><strong>Rs 840B</strong></div>
               </div>
             </div>
             <div className="hero-float hero-float-a">
@@ -169,8 +169,8 @@ export default function Home() {
               <span>Signal choice <ArrowRight size={12} /></span>
             </div>
             <div className="hero-float hero-float-b">
-              <strong>28</strong>
-              <span>countries,<br />one team</span>
+              <strong>4</strong>
+              <span>cities,<br />one team</span>
             </div>
             <div className="hero-float hero-float-c">
               <i /> Clearer choices, faster.
@@ -178,7 +178,7 @@ export default function Home() {
           </div>
         </div>
         <div className="container home-hero-foot">
-          <span>London · New York · Singapore · Dubai</span>
+          <span>Islamabad · Karachi · Lahore · Peshawar</span>
           <a href="#why-veyra" className="home-scroll-hint">
             Scroll to explore <MoveDown size={14} />
           </a>

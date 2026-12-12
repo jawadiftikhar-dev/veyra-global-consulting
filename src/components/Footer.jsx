@@ -113,7 +113,7 @@ export function Footer() {
             <Link to="/terms">Terms</Link>
             <Link to="/cookies">Cookies</Link>
             <button type="button" onClick={openCookieSettings}>Cookie settings</button>
-            <span>Global · English</span>
+            <span>Pakistan · English</span>
           </div>
         </div>
         <div className="footer-credit">

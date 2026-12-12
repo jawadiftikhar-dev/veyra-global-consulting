@@ -83,7 +83,7 @@ const sections = [
     id: 'liability',
     title: 'Limitation of liability',
     content: [
-      'To the maximum extent permitted by law, Veyra is not liable for indirect or consequential loss, loss of profit, loss of data or business interruption arising from your use of the site. Our aggregate liability arising from the site is limited to the greater of GBP 100 or the amount you paid us for the relevant service in the previous twelve months.',
+      'To the maximum extent permitted by law, Veyra is not liable for indirect or consequential loss, loss of profit, loss of data or business interruption arising from your use of the site. Our aggregate liability arising from the site is limited to the greater of Rs 10,000 or the amount you paid us for the relevant service in the previous twelve months.',
       'Nothing in these terms limits liability for death or personal injury caused by negligence, fraud, or any other liability that cannot lawfully be excluded.',
     ],
   },
@@ -91,7 +91,7 @@ const sections = [
     id: 'governing-law',
     title: 'Governing law',
     content: [
-      'These terms are governed by the laws of England and Wales. The courts of England and Wales have exclusive jurisdiction, except that either party may seek injunctive relief in any competent court to protect intellectual property or confidentiality.',
+      'These terms are governed by the laws of Pakistan. The courts of Islamabad have exclusive jurisdiction, except that either party may seek injunctive relief in any competent court to protect intellectual property or confidentiality.',
     ],
   },
   {
@@ -99,7 +99,7 @@ const sections = [
     title: 'Changes and contact',
     content: [
       'We may update these terms from time to time. The date at the top indicates the current version, and continued use of the site after changes means you accept the updated terms.',
-      'Questions about these terms can be sent to legal@veyra.com or to Veyra Global Advisory Limited, 18 Clerkenwell Green, London EC1R 0DP, United Kingdom.',
+      'Questions about these terms can be sent to legal@veyra.com or to Veyra Global Advisory (Pvt.) Ltd., Office 701, Emerald Tower, Jinnah Avenue, Blue Area, Islamabad 44000, Pakistan.',
     ],
   },
 ];

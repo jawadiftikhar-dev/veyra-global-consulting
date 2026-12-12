@@ -27,7 +27,7 @@ const pricingFaqs = [
   {
     question: 'What is included in expenses?',
     answer:
-      'Travel and third-party costs are charged at cost and agreed in advance. For most London-based work, there are no additional expenses.',
+      'Travel and third-party costs are charged at cost and agreed in advance. For most Islamabad-based work, there are no additional expenses.',
   },
 ];
 

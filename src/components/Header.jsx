@@ -406,7 +406,7 @@ export function Header() {
               <Link to="/contact" className="btn btn-primary" onClick={closeMobile}>
                 Start a conversation <ArrowUpRight size={16} />
               </Link>
-              <p>London · New York · Singapore · Dubai</p>
+              <p>Islamabad · Karachi · Lahore · Peshawar</p>
             </div>
           </div>
         </div>

@@ -5,20 +5,20 @@ import { offices } from '../data/content';
 export function InteractiveMap() {
   const [selectedId, setSelectedId] = useState(offices[0].id);
   const selected = offices.find((office) => office.id === selectedId) || offices[0];
-  const london = offices[0];
+  const headquarters = offices[0];
 
   return (
     <div className="office-map-shell">
       <div className="office-map-visual">
         <div className="map-topline">
-          <span>Global footprint</span>
-          <span>4 offices · 1 team</span>
+          <span>Pakistan footprint</span>
+          <span>4 cities · one team</span>
         </div>
         <div className="map-canvas">
           <svg className="map-lines" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true">
-            <path d={`M${london.coordinates.x} ${london.coordinates.y} C 35 20, 34 32, ${offices[1].coordinates.x} ${offices[1].coordinates.y}`} />
-            <path d={`M${london.coordinates.x} ${london.coordinates.y} C 58 33, 58 49, ${offices[3].coordinates.x} ${offices[3].coordinates.y}`} />
-            <path d={`M${london.coordinates.x} ${london.coordinates.y} C 58 30, 65 45, ${offices[2].coordinates.x} ${offices[2].coordinates.y}`} />
+            <path d={`M${headquarters.coordinates.x} ${headquarters.coordinates.y} C 43 36, 44 54, ${offices[1].coordinates.x} ${offices[1].coordinates.y}`} />
+            <path d={`M${headquarters.coordinates.x} ${headquarters.coordinates.y} C 51 22, 47 17, ${offices[3].coordinates.x} ${offices[3].coordinates.y}`} />
+            <path d={`M${headquarters.coordinates.x} ${headquarters.coordinates.y} C 61 33, 66 38, ${offices[2].coordinates.x} ${offices[2].coordinates.y}`} />
           </svg>
           <span className="map-continent map-continent-one" aria-hidden="true" />
           <span className="map-continent map-continent-two" aria-hidden="true" />
@@ -38,7 +38,7 @@ export function InteractiveMap() {
               <span className="map-pin-label">{office.city}</span>
             </button>
           ))}
-          <span className="map-coordinate">51.5246° N · 0.1018° W</span>
+          <span className="map-coordinate">33.6844° N · 73.0479° E</span>
         </div>
         <div className="map-legend">
           <span><i /> Headquarters</span>

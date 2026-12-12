@@ -128,7 +128,7 @@ export function softwareApplicationSchema({ name, description, path }) {
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     url: `${SITE_URL}${path}`,
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'PKR' },
     license: 'https://opensource.org/licenses/MIT',
     creator: { '@type': 'Person', name: 'Jawad Iftikhar', url: 'https://www.jawadiftikhar.com' },
   };

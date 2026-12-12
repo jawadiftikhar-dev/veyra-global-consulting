@@ -4,21 +4,26 @@ import { ArrowRight, Calculator } from 'lucide-react';
 import { services } from '../data/content';
 
 const baseRates = {
-  'strategy-transformation': 32000,
-  'digital-product-engineering': 55000,
-  'data-ai': 62000,
-  'customer-experience': 42000,
-  'cybersecurity-resilience': 48000,
-  'operations-excellence': 38000,
+  'strategy-transformation': 11200000,
+  'digital-product-engineering': 19250000,
+  'data-ai': 21700000,
+  'customer-experience': 14700000,
+  'cybersecurity-resilience': 16800000,
+  'operations-excellence': 13300000,
 };
 
 const addOns = [
-  { id: 'research', label: 'Customer or stakeholder research', price: 12000 },
-  { id: 'change', label: 'Change and capability support', price: 14000 },
-  { id: 'assurance', label: 'Board or executive assurance', price: 9000 },
+  { id: 'research', label: 'Customer or stakeholder research', price: 2000000 },
+  { id: 'change', label: 'Change and capability support', price: 2500000 },
+  { id: 'assurance', label: 'Board or executive assurance', price: 1500000 },
 ];
 
-const formatK = (value) => `£${Math.round(value / 1000)}k`;
+const formatPkr = (value) => {
+  if (value >= 10000000) {
+    return `Rs ${(value / 1000000).toFixed(1).replace('.0', '')}M`;
+  }
+  return `Rs ${Math.round(value / 1000)}K`;
+};
 
 export function PricingCalculator() {
   const [serviceSlug, setServiceSlug] = useState('strategy-transformation');
@@ -29,7 +34,7 @@ export function PricingCalculator() {
   const service = services.find((item) => item.slug === serviceSlug) || services[0];
 
   const estimate = useMemo(() => {
-    const base = baseRates[serviceSlug] || 40000;
+    const base = baseRates[serviceSlug] || 14000000;
     const teamFactor = 1 + (teamSize - 2) * 0.14;
     const durationFactor = 1 + (weeks - 4) * 0.035;
     const addOnTotal = addOns
@@ -110,8 +115,8 @@ export function PricingCalculator() {
         </div>
         <aside className="calculator-summary" aria-live="polite">
           <p>Your indicative investment</p>
-          <strong>{formatK(estimate.lower)}–{formatK(estimate.upper)}</strong>
-          <span>Excludes VAT and expenses. A scope conversation will refine this.</span>
+          <strong>{formatPkr(estimate.lower)}–{formatPkr(estimate.upper)}</strong>
+          <span>Excludes sales tax and expenses. A scope conversation will refine this.</span>
           <dl>
             <div><dt>Focus</dt><dd>{service.title}</dd></div>
             <div><dt>Team</dt><dd>{teamSize} specialists</dd></div>

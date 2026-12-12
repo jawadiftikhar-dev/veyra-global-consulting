@@ -45,7 +45,7 @@ export default function Maintenance() {
       </main>
       <footer className="maintenance-footer">
         <span>© {new Date().getFullYear()} Veyra Global Advisory Limited</span>
-        <span>London · New York · Singapore · Dubai</span>
+        <span>Islamabad · Karachi · Lahore · Peshawar</span>
       </footer>
     </div>
   );

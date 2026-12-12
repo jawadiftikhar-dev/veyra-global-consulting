@@ -28,6 +28,40 @@ body {
   color: var(--accent-ink);
 }
 
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink) var(--bg);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  min-height: 44px;
+  border: 3px solid var(--bg);
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-strong);
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--bg);
+}
+
 :focus-visible {
   outline: 2px solid var(--accent-strong);
   outline-offset: 3px;

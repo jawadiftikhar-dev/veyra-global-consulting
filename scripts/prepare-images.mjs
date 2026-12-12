@@ -29,7 +29,7 @@ const records = [
   { key: 'page-careers', alt: 'Colleagues collaborating around a table at Veyra', aspect: 16 / 10, widths: [400, 700, 960] },
   { key: 'page-home-stats', alt: 'Modern city architecture', aspect: 16 / 9, widths: [480, 800, 960] },
 
-  { key: 'project-meridian-capital', alt: 'London financial district skyline', aspect: 4 / 3, widths: [400, 700, 960] },
+  { key: 'project-meridian-capital', alt: 'Islamabad financial district skyline', aspect: 4 / 3, widths: [400, 700, 960] },
   { key: 'project-aster-health', alt: 'A clinician reviewing information during a consultation', aspect: 4 / 3, widths: [400, 700, 960] },
   { key: 'project-noma-retail', alt: 'A considered fashion retail collection', aspect: 4 / 3, widths: [400, 700, 960] },
   { key: 'project-gridline-energy', alt: 'Rows of solar panels under an open sky', aspect: 4 / 3, widths: [400, 700, 960] },
@@ -51,7 +51,7 @@ const records = [
   { key: 'post-designing-trust-into-digital-services', alt: 'A person using a smartphone in the city', aspect: 16 / 10, widths: [400, 700, 960] },
   { key: 'post-new-economics-of-retention', alt: 'Colleagues discussing work at a desk', aspect: 16 / 10, widths: [400, 700, 960] },
   { key: 'post-transformation-needs-a-translator', alt: 'A cross-functional team in conversation', aspect: 16 / 10, widths: [400, 700, 960] },
-  { key: 'post-boardroom-agenda-2027', alt: 'The New York City skyline', aspect: 16 / 10, widths: [400, 700, 960] },
+  { key: 'post-boardroom-agenda-2027', alt: 'The Karachi skyline at blue hour', aspect: 16 / 10, widths: [400, 700, 960] },
 ];
 
 function findSource(key) {

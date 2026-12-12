@@ -13,7 +13,7 @@ const timeline = [
   {
     year: '2014',
     title: 'A different kind of firm',
-    text: 'Amara Voss founded Veyra in London with a simple conviction: the people who shape the answer should stay accountable for making it real.',
+    text: 'Amara Voss founded Veyra in Islamabad with a simple conviction: the people who shape the answer should stay accountable for making it real.',
   },
   {
     year: '2017',
@@ -27,13 +27,13 @@ const timeline = [
   },
   {
     year: '2023',
-    title: 'One team, four regions',
-    text: 'Veyra opened in New York and Singapore, followed by Dubai, while keeping a deliberately small, senior-led model.',
+    title: 'One team, four cities',
+    text: 'Veyra expanded to Karachi, Lahore and Peshawar while keeping a deliberately small, senior-led model.',
   },
   {
     year: '2026',
     title: 'Still independent',
-    text: 'Fourteen offices would have been easy. Staying close to the work was not. We remain independent, employee-owned in spirit and clear about what we are for.',
+    text: 'A larger footprint would have been easy. Staying close to the work was not. We remain independent, employee-owned in spirit and clear about what we are for.',
   },
 ];
 
@@ -91,7 +91,7 @@ export default function About() {
               detail to be useful, and independent enough to say what we saw.
             </p>
             <p>
-              Twelve years later, we are 140 specialists across four regions. The ambition has grown.
+              Twelve years later, we are 140 specialists across four Pakistani cities. The ambition has grown.
               The principle has not. We take on the work where a better decision can change the shape
               of an institution, a service or a life.
             </p>
@@ -112,7 +112,7 @@ export default function About() {
               sizes="(max-width: 1020px) 100vw, 60vw"
             />
             <div className="about-visual-caption">
-              <span>Veyra / London</span>
+              <span>Veyra / Islamabad</span>
               <span>Est. 2014</span>
             </div>
           </Reveal>
@@ -196,7 +196,7 @@ export default function About() {
             </div>
             <div className="about-stats-values">
               <div><strong><Counter value={140} suffix="+" /></strong><span>specialists</span></div>
-              <div><strong><Counter value={28} /></strong><span>countries served</span></div>
+              <div><strong><Counter value={4} /></strong><span>cities in Pakistan</span></div>
               <div><strong><Counter value={320} suffix="+" /></strong><span>engagements</span></div>
               <div><strong><Counter value={94} suffix="%" /></strong><span>client retention</span></div>
             </div>
