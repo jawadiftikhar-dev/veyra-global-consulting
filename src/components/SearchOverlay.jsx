@@ -119,7 +119,7 @@ export function SearchOverlay({ open, onClose }) {
         <div className="search-dialog-bar">
           <span className="search-dialog-brand">
             <LogoMark size={22} />
-            <span>Veyra</span>
+            <span>Globalyn</span>
             <i aria-hidden="true" />
             <span>Index</span>
           </span>
@@ -129,14 +129,14 @@ export function SearchOverlay({ open, onClose }) {
           </button>
         </div>
 
-        <h2 id={titleId} className="sr-only">Search Veyra</h2>
+        <h2 id={titleId} className="sr-only">Search Globalyn</h2>
 
         <form className="search-command" onSubmit={submitAll} role="search">
           <span className="search-command-glyph" aria-hidden="true">
             <Search size={22} />
           </span>
           <div className="search-command-main">
-            <label className="sr-only" htmlFor="global-search-input">Search the Veyra website</label>
+            <label className="sr-only" htmlFor="global-search-input">Search the Globalyn website</label>
             <input
               id="global-search-input"
               ref={inputRef}
@@ -224,7 +224,7 @@ export function SearchOverlay({ open, onClose }) {
         </div>
 
         <div className="search-dialog-footer">
-          <span>{searchIndex.length} entries in the Veyra index</span>
+          <span>{searchIndex.length} entries in the Globalyn index</span>
           {query && (
             <button type="button" className="search-view-all" onClick={submitAll}>
               Open full search <ArrowUpRight size={14} />

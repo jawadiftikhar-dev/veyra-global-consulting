@@ -25,8 +25,8 @@ const records = [
   { key: 'team-ingrid-nilsen', alt: 'Portrait of Ingrid Nilsen', aspect: 1, widths: [160, 320], position: 'attention' },
   { key: 'team-daniel-okafor', alt: 'Portrait of Daniel Okafor', aspect: 1, widths: [160, 320], position: 'attention' },
 
-  { key: 'page-about', alt: 'The Veyra team working together in the studio', aspect: 16 / 10, widths: [400, 700, 960] },
-  { key: 'page-careers', alt: 'Colleagues collaborating around a table at Veyra', aspect: 16 / 10, widths: [400, 700, 960] },
+  { key: 'page-about', alt: 'The Globalyn team working together in the studio', aspect: 16 / 10, widths: [400, 700, 960] },
+  { key: 'page-careers', alt: 'Colleagues collaborating around a table at Globalyn', aspect: 16 / 10, widths: [400, 700, 960] },
   { key: 'page-home-stats', alt: 'Modern city architecture', aspect: 16 / 9, widths: [480, 800, 960] },
 
   { key: 'project-meridian-capital', alt: 'Islamabad financial district skyline', aspect: 4 / 3, widths: [400, 700, 960] },
@@ -135,9 +135,10 @@ async function createBrandAssets(manifest) {
       </defs>
       <rect width="1200" height="630" fill="url(#g)"/>
       <rect x="62" y="58" width="46" height="46" rx="13" fill="#10241e" stroke="#f4f1e7" stroke-opacity=".26"/>
-      <path d="M75 72h8l5 13 5-13h8l-8 20h-10L75 72Z" fill="#d8f26a"/>
-      <circle cx="103" cy="70" r="3" fill="#e9a178"/>
-      <text x="122" y="87" fill="#f4f1e7" font-family="Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-1.5">veyra</text>
+      <path d="M95 75A10.8 10.8 0 1 0 96 85H86" stroke="#d8f26a" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M86 85h10" stroke="#d8f26a" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="97" cy="70" r="3" fill="#e9a178"/>
+      <text x="122" y="87" fill="#f4f1e7" font-family="Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-1.5">globalyn</text>
       <text x="62" y="472" fill="#f4f1e7" font-family="Georgia, serif" font-size="66" letter-spacing="-3">Clarity for consequential</text>
       <text x="62" y="540" fill="#cbe85f" font-family="Georgia, serif" font-size="66" font-style="italic" letter-spacing="-3">decisions.</text>
       <text x="64" y="592" fill="#aebbb4" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">GLOBAL STRATEGY · DESIGN · TECHNOLOGY</text>

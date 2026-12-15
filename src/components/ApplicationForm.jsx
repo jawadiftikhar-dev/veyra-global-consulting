@@ -132,7 +132,7 @@ export function ApplicationForm({ job }) {
       </div>
       <label className="checkbox-field">
         <input type="checkbox" checked={form.consent} onChange={(event) => update('consent', event.target.checked)} />
-        <span>I agree that Veyra may store and use my application for recruitment purposes for up to 12 months.</span>
+        <span>I agree that Globalyn may store and use my application for recruitment purposes for up to 12 months.</span>
       </label>
       {errors.consent && <p className="field-error" role="alert">{errors.consent}</p>}
       <button type="submit" className="btn btn-primary" disabled={status === 'loading'}>

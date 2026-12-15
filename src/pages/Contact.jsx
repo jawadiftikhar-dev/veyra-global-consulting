@@ -8,17 +8,17 @@ import { company, offices } from '../data/content';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 const directContacts = [
-  { label: 'New business', email: 'hello@veyra.com', note: 'A new inquiry, partnership or general question.' },
-  { label: 'Careers', email: 'careers@veyra.com', note: 'Roles, applications and early careers.' },
-  { label: 'Media', email: 'media@veyra.com', note: 'Press, speaking and interview requests.' },
-  { label: 'Privacy', email: 'privacy@veyra.com', note: 'Data requests and privacy questions.' },
+  { label: 'New business', email: 'hello@jawadiftikhar.com', note: 'A new inquiry, partnership or general question.' },
+  { label: 'Careers', email: 'careers@jawadiftikhar.com', note: 'Roles, applications and early careers.' },
+  { label: 'Media', email: 'media@jawadiftikhar.com', note: 'Press, speaking and interview requests.' },
+  { label: 'Privacy', email: 'privacy@jawadiftikhar.com', note: 'Data requests and privacy questions.' },
 ];
 
 export default function Contact() {
   usePageMeta({
     title: 'Contact',
     description:
-      'Start a conversation with Veyra. Offices in Islamabad, Karachi, Lahore and Peshawar, with a team that replies within one working day.',
+      'Start a conversation with Globalyn. Offices in Islamabad, Karachi, Lahore and Peshawar, with a team that replies within one working day.',
   });
 
   return (

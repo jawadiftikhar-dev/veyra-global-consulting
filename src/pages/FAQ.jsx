@@ -18,7 +18,7 @@ export default function FAQ() {
   usePageMeta({
     title: 'FAQ',
     description:
-      'Answers to common questions about working with Veyra, engagements, careers, commercial terms and privacy.',
+      'Answers to common questions about working with Globalyn, engagements, careers, commercial terms and privacy.',
     jsonLd: faqSchema(faqs),
   });
 

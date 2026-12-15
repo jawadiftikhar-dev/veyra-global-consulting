@@ -1,19 +1,19 @@
-# Veyra Global Consulting Business Website
+# Globalyn Global Consulting Business Website
 
-A complete corporate website for **Veyra**, an independent global strategy, design and technology consultancy. Built with React and Vite, using a custom CSS design system, 30+ routes and original project imagery.
+A complete corporate website for **Globalyn**, an independent global strategy, design and technology consultancy. Built with React and Vite, using a custom CSS design system, 30+ routes and original project imagery.
 
-- **Live site:** https://jawadiftikhar-dev.github.io/veyra-global-consulting/
-- **Source:** https://github.com/jawadiftikhar-dev/veyra-global-consulting
+- **Live site:** https://globalyn.jawadiftikhar.com/
+- **Source:** https://github.com/jawadcraft/globalyn-global-consulting-template
 
 ## Free to download and use
 
 This repository is a free, open-source business website template released under the [MIT licence](LICENSE).
 
-- [Download the ZIP](https://github.com/jawadiftikhar-dev/veyra-global-consulting/archive/refs/heads/main.zip)
-- [Clone the repository](https://github.com/jawadiftikhar-dev/veyra-global-consulting)
-- [View the free business website page](https://jawadiftikhar-dev.github.io/veyra-global-consulting/free-business-website)
+- [Download the ZIP](https://github.com/jawadcraft/globalyn-global-consulting-template/archive/refs/heads/main.zip)
+- [Clone the repository](https://github.com/jawadcraft/globalyn-global-consulting-template)
+- [View the free business website page](https://globalyn.jawadiftikhar.com/free-business-website)
 
-Replace the Veyra content, colours, imagery and identity with your own. The project imagery is owned by Jawad Iftikhar, the fonts are under the SIL Open Font License and the code is MIT licensed. See `ASSET-LICENSES.md` for details.
+Replace the Globalyn content, colours, imagery and identity with your own. The project imagery is owned by Jawad Iftikhar, the fonts are under the SIL Open Font License and the code is MIT licensed. See `ASSET-LICENSES.md` for details.
 
 ## Hire me for a custom version
 
@@ -40,10 +40,10 @@ npm run preview
 
 ## Deployment
 
-The project deploys automatically to GitHub Pages through `.github/workflows/deploy.yml`. Set `GITHUB_PAGES_BASE` when the site is hosted under a repository sub-path:
+The project deploys automatically to GitHub Pages through `.github/workflows/deploy.yml` at the custom domain **globalyn.jawadiftikhar.com**. Because the custom domain serves from the root, `GITHUB_PAGES_BASE` is `/`:
 
 ```bash
-GITHUB_PAGES_BASE=/veyra-global-consulting/ npm run build
+GITHUB_PAGES_BASE=/ npm run build
 ```
 
 The GitHub Pages build also sets `VITE_SITE_URL` and `SITE_URL` so canonical URLs, the sitemap and the RSS feed point at the deployed site.

@@ -1,5 +1,5 @@
 {
-  "name": "veyra-global-consulting",
+  "name": "globalyn-global-consulting-template",
   "private": true,
   "version": "1.0.0",
   "description": "Free open-source React business website template with 30+ pages, responsive design, SEO and accessibility.",
@@ -13,10 +13,10 @@
     "accessibility",
     "github-pages"
   ],
-  "homepage": "https://jawadiftikhar-dev.github.io/veyra-global-consulting/",
+  "homepage": "https://globalyn.jawadiftikhar.com/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jawadiftikhar-dev/veyra-global-consulting.git"
+    "url": "https://github.com/jawadcraft/globalyn-global-consulting-template.git"
   },
   "author": "Jawad Iftikhar (https://www.jawadiftikhar.com)",
   "license": "MIT",

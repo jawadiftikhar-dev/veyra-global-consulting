@@ -58,7 +58,7 @@ const approach = [
 export default function Home() {
   usePageMeta({
     description:
-      'Veyra is an independent global consultancy helping ambitious organisations make consequential decisions across strategy, design and technology.',
+      'Globalyn is an independent global consultancy helping ambitious organisations make consequential decisions across strategy, design and technology.',
   });
 
   const featuredProjects = projects.slice(0, 3);
@@ -75,7 +75,7 @@ export default function Home() {
               We turn complexity into <em>decisive advantage.</em>
             </h1>
             <p className="home-hero-lead">
-              Veyra partners with leadership teams to shape strategy, build digital products and
+              Globalyn partners with leadership teams to shape strategy, build digital products and
               make intelligent operations real. Clarity in the choices that matter. Momentum after them.
             </p>
             <div className="home-hero-actions">
@@ -179,7 +179,7 @@ export default function Home() {
         </div>
         <div className="container home-hero-foot">
           <span>Islamabad · Karachi · Lahore · Peshawar</span>
-          <a href="#why-veyra" className="home-scroll-hint">
+          <a href="#why-globalyn" className="home-scroll-hint">
             Scroll to explore <MoveDown size={14} />
           </a>
         </div>
@@ -195,11 +195,11 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section home-intro defer-paint" id="why-veyra">
+      <section className="section home-intro defer-paint" id="why-globalyn">
         <div className="container">
           <div className="home-intro-grid">
             <Reveal>
-              <p className="eyebrow">Why Veyra</p>
+              <p className="eyebrow">Why Globalyn</p>
               <h2>
                 Independent by design.<br />
                 <em>Accountable</em> by default.
@@ -207,12 +207,12 @@ export default function Home() {
             </Reveal>
             <Reveal className="home-intro-aside" delay={100}>
               <p>
-                We built Veyra for the moments when the answer is not obvious and the stakes are real.
+                We built Globalyn for the moments when the answer is not obvious and the stakes are real.
                 A firm small enough to care about the detail, experienced enough to hold the whole system
                 in view, and independent enough to tell you what we actually think.
               </p>
               <Link to="/about" className="text-link">
-                More about Veyra <ArrowUpRight size={15} />
+                More about Globalyn <ArrowUpRight size={15} />
               </Link>
             </Reveal>
           </div>

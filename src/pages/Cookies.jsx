@@ -7,7 +7,7 @@ function CookieSettingsButton() {
       <button
         type="button"
         className="btn btn-primary"
-        onClick={() => window.dispatchEvent(new CustomEvent('veyra:open-cookie-settings'))}
+        onClick={() => window.dispatchEvent(new CustomEvent('globalyn:open-cookie-settings'))}
       >
         Open cookie settings
       </button>
@@ -40,7 +40,7 @@ const sections = [
         table: {
           headers: ['Category', 'Purpose', 'Examples', 'Choice'],
           rows: [
-            ['Essential', 'Security, core functionality and remembering your privacy choice.', 'veyra-theme, veyra-cookie-consent', 'Always active'],
+            ['Essential', 'Security, core functionality and remembering your privacy choice.', 'globalyn-theme, globalyn-cookie-consent', 'Always active'],
             ['Analytics', 'Understanding which pages are useful and improving the experience.', 'Aggregated page views, referral source', 'Optional'],
             ['Marketing', 'Measuring campaigns or showing relevant content on other sites.', 'Campaign identifiers', 'Optional'],
           ],
@@ -83,7 +83,7 @@ const sections = [
     id: 'more',
     title: 'More information',
     content: [
-      'For how we handle personal data more generally, see our privacy notice. Questions about cookies can be sent to privacy@veyra.com.',
+      'For how we handle personal data more generally, see our privacy notice. Questions about cookies can be sent to privacy@jawadiftikhar.com.',
     ],
   },
 ];
@@ -92,7 +92,7 @@ export default function Cookies() {
   return (
     <LegalPage
       title="Cookie policy"
-      description="How Veyra uses cookies and similar technologies, and how to manage them."
+      description="How Globalyn uses cookies and similar technologies, and how to manage them."
       updated="1 December 2026"
       intro="A short policy for a deliberately light approach: essential storage only by default, optional categories only with your choice."
       sections={sections}

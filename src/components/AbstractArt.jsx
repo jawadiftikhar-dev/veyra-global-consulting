@@ -13,7 +13,7 @@ export function AbstractArt({ variant = 1, label, className = '', compact = fals
       <span className="art-ring art-ring-two" />
       <span className="art-line" />
       <span className="art-dot" />
-      <span className="art-code">VYR / {String(safeVariant).padStart(2, '0')}</span>
+      <span className="art-code">GLN / {String(safeVariant).padStart(2, '0')}</span>
       {label && <span className="art-label">{label}</span>}
     </div>
   );

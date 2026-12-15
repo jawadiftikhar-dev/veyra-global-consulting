@@ -20,7 +20,7 @@ import { Accordion } from '../components/Accordion';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { breadcrumbSchema, faqSchema, schemaGraph, softwareApplicationSchema } from '../lib/seo';
 
-const GITHUB_URL = 'https://github.com/jawadiftikhar-dev/veyra-global-consulting';
+const GITHUB_URL = 'https://github.com/jawadcraft/globalyn-global-consulting-template';
 const ZIP_URL = `${GITHUB_URL}/archive/refs/heads/main.zip`;
 const PORTFOLIO_URL = 'https://www.jawadiftikhar.com/projects';
 const CONTACT_URL = 'https://www.jawadiftikhar.com#contact';
@@ -49,7 +49,7 @@ const faqs = [
   {
     question: 'Can I use it for my own business?',
     answer:
-      'Yes. Replace the Veyra content, colours, photography and identity with your own. Keep the MIT licence notice for the code and review the credits for assets you choose to keep.',
+      'Yes. Replace the Globalyn content, colours, photography and identity with your own. Keep the MIT licence notice for the code and review the credits for assets you choose to keep.',
   },
   {
     question: 'Can you customise it or build something more advanced for me?',
@@ -71,7 +71,7 @@ export default function FreeBusinessWebsite() {
     canonical: '/free-business-website',
     jsonLd: schemaGraph(
       softwareApplicationSchema({
-        name: 'Veyra Free Business Website Template',
+        name: 'Globalyn Free Business Website Template',
         description:
           'An open-source React business website template with 30+ pages, responsive design, SEO and accessible components.',
         path: '/free-business-website',
@@ -89,7 +89,7 @@ export default function FreeBusinessWebsite() {
       <PageHero
         eyebrow="Free & open source"
         title="A free business website you can make yours."
-        description="Download the complete Veyra business website: a production-ready React foundation with 30+ pages, real design systems, accessible components and the deployment workflow already in place."
+        description="Download the complete Globalyn business website: a production-ready React foundation with 30+ pages, real design systems, accessible components and the deployment workflow already in place."
         breadcrumbs={[{ label: 'Free business website' }]}
         aside={
           <div className="free-hero-note">
@@ -108,7 +108,7 @@ export default function FreeBusinessWebsite() {
               sizes="(max-width: 1020px) 100vw, 50vw"
             />
             <div className="free-site-art-caption">
-              <span>Veyra / open source</span>
+              <span>Globalyn / open source</span>
               <span>Built with React + Vite</span>
             </div>
           </Reveal>
@@ -116,7 +116,7 @@ export default function FreeBusinessWebsite() {
             <p className="eyebrow">What you get</p>
             <h2>More than a landing page.</h2>
             <p>
-              This is the same multi-page site used for the Veyra corporate experience: a complete
+              This is the same multi-page site used for the Globalyn corporate experience: a complete
               system of layouts, interactions, content patterns and technical foundations that you
               can adapt to your own business.
             </p>
@@ -223,7 +223,7 @@ export default function FreeBusinessWebsite() {
             <p className="eyebrow">Before you download</p>
             <h2>A few honest answers.</h2>
             <p>Still unsure? Email me or send a WhatsApp message. I’m happy to point you in the right direction.</p>
-            <Link to="/contact" className="text-link">Contact Veyra <ArrowUpRight size={14} /></Link>
+            <Link to="/contact" className="text-link">Contact Globalyn <ArrowUpRight size={14} /></Link>
           </Reveal>
           <Reveal delay={80}>
             <Accordion items={faqs} defaultOpen={0} />

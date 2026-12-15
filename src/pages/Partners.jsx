@@ -28,7 +28,7 @@ export default function Partners() {
   usePageMeta({
     title: 'Partners & clients',
     description:
-      'The organisations Veyra works with, and what we believe makes a lasting client partnership.',
+      'The organisations Globalyn works with, and what we believe makes a lasting client partnership.',
   });
 
   return (

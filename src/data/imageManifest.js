@@ -154,7 +154,7 @@ export const imageManifest = {
   },
   "page-about": {
     "key": "page-about",
-    "alt": "The Veyra team working together in the studio",
+    "alt": "The Globalyn team working together in the studio",
     "width": 960,
     "height": 600,
     "aspect": 1.6,
@@ -174,7 +174,7 @@ export const imageManifest = {
   },
   "page-careers": {
     "key": "page-careers",
-    "alt": "Colleagues collaborating around a table at Veyra",
+    "alt": "Colleagues collaborating around a table at Globalyn",
     "width": 960,
     "height": 600,
     "aspect": 1.6,

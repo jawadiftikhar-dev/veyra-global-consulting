@@ -16,7 +16,7 @@ export default function CaseStudies() {
   usePageMeta({
     title: 'Case studies',
     description:
-      'In-depth Veyra client stories: the challenge, the work and the measurable result.',
+      'In-depth Globalyn client stories: the challenge, the work and the measurable result.',
   });
 
   const filtered = useMemo(

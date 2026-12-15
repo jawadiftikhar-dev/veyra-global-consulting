@@ -6,7 +6,7 @@ const initialMessages = [
   {
     id: 'welcome',
     from: 'bot',
-    text: 'Hello. I’m Veyra’s digital assistant. I can point you to our services, work or the right person to speak with.',
+    text: 'Hello. I’m Globalyn’s digital assistant. I can point you to our services, work or the right person to speak with.',
     links: [],
   },
 ];
@@ -17,8 +17,8 @@ function getReply(message) {
   const text = message.toLowerCase();
   if (text.includes('human') || text.includes('person') || text.includes('contact')) {
     return {
-      text: 'Of course. Our team is available through the contact form, or by email at hello@veyra.com. I can open the contact page for you.',
-      links: [{ label: 'Contact Veyra', path: '/contact' }],
+      text: 'Of course. Our team is available through the contact form, or by email at hello@jawadiftikhar.com. I can open the contact page for you.',
+      links: [{ label: 'Contact Globalyn', path: '/contact' }],
     };
   }
   if (text.includes('work') || text.includes('project') || text.includes('case')) {
@@ -108,14 +108,14 @@ export function ChatWidget() {
   return (
     <div className="chat-widget">
       {open && (
-        <section className="chat-panel" aria-label="Veyra chat">
+        <section className="chat-panel" aria-label="Globalyn chat">
           <div className="chat-header">
             <div className="chat-identity">
               <span className="chat-avatar">
                 <Sparkles size={17} aria-hidden="true" />
               </span>
               <div>
-                <strong>Veyra assistant</strong>
+                <strong>Globalyn assistant</strong>
                 <span><i aria-hidden="true" /> Online · replies instantly</span>
               </div>
             </div>
@@ -183,12 +183,12 @@ export function ChatWidget() {
         type="button"
         className={`chat-launcher ${open ? 'is-open' : ''}`}
         onClick={() => setOpen((current) => !current)}
-        aria-label={open ? 'Close chat' : 'Ask Veyra chat'}
+        aria-label={open ? 'Close chat' : 'Ask Globalyn chat'}
         aria-expanded={open}
       >
         {open ? <X size={21} /> : <MessageCircle size={21} />}
         {!open && unread && <span className="chat-unread" aria-label="New message" />}
-        {!open && <span className="chat-launcher-label">Ask Veyra</span>}
+        {!open && <span className="chat-launcher-label">Ask Globalyn</span>}
       </button>
     </div>
   );

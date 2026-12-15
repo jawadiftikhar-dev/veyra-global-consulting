@@ -21,7 +21,7 @@ export default function SearchPage() {
 
   usePageMeta({
     title: 'Search',
-    description: 'Search Veyra services, projects, case studies, journal articles, roles and resources.',
+    description: 'Search Globalyn services, projects, case studies, journal articles, roles and resources.',
     noIndex: true,
   });
 
@@ -63,12 +63,12 @@ export default function SearchPage() {
           <div className="search-page-main">
             <form className="search-console" onSubmit={submit} role="search">
               <div className="search-console-top">
-                <span className="search-console-kicker"><i aria-hidden="true" /> Veyra index</span>
+                <span className="search-console-kicker"><i aria-hidden="true" /> Globalyn index</span>
                 <span>{searchIndex.length} entries · updated 2026</span>
               </div>
               <div className="search-console-input">
                 <Search size={23} aria-hidden="true" />
-                <label className="sr-only" htmlFor="search-page-input">Search Veyra</label>
+                <label className="sr-only" htmlFor="search-page-input">Search Globalyn</label>
                 <input
                   id="search-page-input"
                   value={query}

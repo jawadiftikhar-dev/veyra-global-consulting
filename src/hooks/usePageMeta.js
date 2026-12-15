@@ -55,7 +55,7 @@ export function usePageMeta({
   }
 
   useEffect(() => {
-    const fullTitle = title ? `${title} | Veyra` : 'Veyra — Clarity for consequential decisions';
+    const fullTitle = title ? `${title} | Globalyn` : 'Globalyn — Clarity for consequential decisions';
     const locationPath = window.location.pathname;
     const rawPath = BASE_PATH && locationPath.startsWith(BASE_PATH)
       ? locationPath.slice(BASE_PATH.length) || '/'
@@ -73,7 +73,7 @@ export function usePageMeta({
     upsertMeta('property', 'og:type', type);
     upsertMeta('property', 'og:url', pageUrl);
     upsertMeta('property', 'og:image', imageUrl);
-    upsertMeta('property', 'og:site_name', 'Veyra');
+    upsertMeta('property', 'og:site_name', 'Globalyn');
     upsertMeta('name', 'twitter:card', 'summary_large_image');
     upsertMeta('name', 'twitter:title', fullTitle);
     upsertMeta('name', 'twitter:description', description);
@@ -88,7 +88,7 @@ export function usePageMeta({
       name: fullTitle,
       description,
       url: pageUrl,
-      isPartOf: { '@type': 'WebSite', name: 'Veyra', url: SITE_URL },
+      isPartOf: { '@type': 'WebSite', name: 'Globalyn', url: SITE_URL },
     };
     let script = document.getElementById('page-structured-data');
     if (!script) {

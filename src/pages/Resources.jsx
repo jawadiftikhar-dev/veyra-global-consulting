@@ -18,7 +18,7 @@ export default function Resources() {
   usePageMeta({
     title: 'Resources',
     description:
-      'Download Veyra research, guides, playbooks and toolkits on decision quality, AI governance, customer trust and transformation.',
+      'Download Globalyn research, guides, playbooks and toolkits on decision quality, AI governance, customer trust and transformation.',
   });
 
   const filtered = useMemo(() => {

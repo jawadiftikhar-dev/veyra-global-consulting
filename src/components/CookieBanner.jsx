@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Cookie, Settings2, X } from 'lucide-react';
 import { useToast } from '../context/ToastContext';
 
-const STORAGE_KEY = 'veyra-cookie-consent';
+const STORAGE_KEY = 'globalyn-cookie-consent';
 
 function readConsent() {
   try {
@@ -37,8 +37,8 @@ export function CookieBanner() {
       setView('preferences');
       setVisible(true);
     };
-    window.addEventListener('veyra:open-cookie-settings', openSettings);
-    return () => window.removeEventListener('veyra:open-cookie-settings', openSettings);
+    window.addEventListener('globalyn:open-cookie-settings', openSettings);
+    return () => window.removeEventListener('globalyn:open-cookie-settings', openSettings);
   }, []);
 
   const save = (preferences, message) => {

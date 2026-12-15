@@ -33,9 +33,9 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          GITHUB_PAGES_BASE: /veyra-global-consulting/
-          VITE_SITE_URL: https://jawadiftikhar-dev.github.io/veyra-global-consulting
-          SITE_URL: https://jawadiftikhar-dev.github.io/veyra-global-consulting
+          GITHUB_PAGES_BASE: /
+          VITE_SITE_URL: https://globalyn.jawadiftikhar.com
+          SITE_URL: https://globalyn.jawadiftikhar.com
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

@@ -25,7 +25,7 @@ export default function Industries() {
   usePageMeta({
     title: 'Industries',
     description:
-      'Veyra works across financial services, healthcare, retail, manufacturing, technology, energy, public sector and professional services.',
+      'Globalyn works across financial services, healthcare, retail, manufacturing, technology, energy, public sector and professional services.',
   });
 
   return (

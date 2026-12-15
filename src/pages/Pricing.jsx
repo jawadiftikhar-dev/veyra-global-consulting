@@ -35,7 +35,7 @@ export default function Pricing() {
   usePageMeta({
     title: 'Pricing',
     description:
-      'Explore Veyra’s ways to work together: focused sprints, multidisciplinary builds and ongoing partnerships, with an indicative pricing calculator.',
+      'Explore Globalyn’s ways to work together: focused sprints, multidisciplinary builds and ongoing partnerships, with an indicative pricing calculator.',
   });
 
   return (
@@ -84,7 +84,7 @@ export default function Pricing() {
           />
           <div className="pricing-table-wrap">
             <table className="pricing-table">
-              <caption className="sr-only">Comparison of Veyra engagement packages</caption>
+              <caption className="sr-only">Comparison of Globalyn engagement packages</caption>
               <thead>
                 <tr>
                   <th scope="col">Included</th>

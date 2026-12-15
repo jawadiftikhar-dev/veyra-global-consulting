@@ -20,7 +20,7 @@ export default function Portfolio() {
   usePageMeta({
     title: 'Work',
     description:
-      'Explore selected Veyra projects across strategy, digital, data and AI, experience and operations.',
+      'Explore selected Globalyn projects across strategy, digital, data and AI, experience and operations.',
   });
 
   const filtered = useMemo(() => {

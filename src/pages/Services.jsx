@@ -10,7 +10,7 @@ export default function Services() {
   usePageMeta({
     title: 'Services',
     description:
-      'Explore Veyra’s six connected practices: strategy and transformation, digital product engineering, data and AI, customer experience, cybersecurity and operations.',
+      'Explore Globalyn’s six connected practices: strategy and transformation, digital product engineering, data and AI, customer experience, cybersecurity and operations.',
   });
 
   return (

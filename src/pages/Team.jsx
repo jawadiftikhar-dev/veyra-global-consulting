@@ -19,7 +19,7 @@ export default function Team() {
   usePageMeta({
     title: 'Our team',
     description:
-      'Meet the partners and leaders of Veyra, an independent global consultancy working across strategy, design, technology and operations.',
+      'Meet the partners and leaders of Globalyn, an independent global consultancy working across strategy, design, technology and operations.',
   });
 
   return (

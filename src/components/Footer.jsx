@@ -40,7 +40,7 @@ const footerColumns = [
 
 export function Footer() {
   const openCookieSettings = () => {
-    window.dispatchEvent(new CustomEvent('veyra:open-cookie-settings'));
+    window.dispatchEvent(new CustomEvent('globalyn:open-cookie-settings'));
   };
 
   return (
@@ -53,7 +53,7 @@ export function Footer() {
               Have a decision that <em>can’t wait?</em>
             </h2>
           </div>
-          <Link to="/contact" className="footer-cta-link" aria-label="Let’s talk — contact Veyra">
+          <Link to="/contact" className="footer-cta-link" aria-label="Let’s talk — contact Globalyn">
             <span>Let’s talk</span>
             <ArrowUpRight size={30} aria-hidden="true" />
           </Link>

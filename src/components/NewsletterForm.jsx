@@ -18,7 +18,7 @@ export function NewsletterForm({ compact = false, dark = false }) {
     setStatus('loading');
     window.setTimeout(() => {
       setStatus('success');
-      notify('You are on the list. Look out for the next Veyra field note.', 'success', {
+      notify('You are on the list. Look out for the next Globalyn field note.', 'success', {
         title: 'Subscription confirmed',
       });
     }, 850);
@@ -59,7 +59,7 @@ export function NewsletterForm({ compact = false, dark = false }) {
           aria-describedby={error ? 'newsletter-error' : undefined}
           disabled={status === 'loading'}
         />
-        <button type="submit" className="newsletter-submit" aria-label="Subscribe to the Veyra newsletter" disabled={status === 'loading'}>
+        <button type="submit" className="newsletter-submit" aria-label="Subscribe to the Globalyn newsletter" disabled={status === 'loading'}>
           {status === 'loading' ? <LoaderCircle size={18} className="spin" /> : <ArrowRight size={18} />}
         </button>
       </div>

@@ -14,7 +14,7 @@ export function ThemeProvider({ children }) {
     document.documentElement.dataset.theme = theme;
     document.documentElement.style.colorScheme = theme;
     try {
-      localStorage.setItem('veyra-theme', theme);
+      localStorage.setItem('globalyn-theme', theme);
     } catch {
       // Storage may be unavailable; the theme still applies for this session.
     }

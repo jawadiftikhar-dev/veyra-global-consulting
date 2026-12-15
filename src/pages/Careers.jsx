@@ -25,7 +25,7 @@ export default function Careers() {
   usePageMeta({
     title: 'Careers',
     description:
-      'Join Veyra: open roles across strategy, design, AI, cyber, operations and people. Work on consequential problems with people who care about the craft.',
+      'Join Globalyn: open roles across strategy, design, AI, cyber, operations and people. Work on consequential problems with people who care about the craft.',
   });
 
   const filtered = useMemo(
@@ -57,7 +57,7 @@ export default function Careers() {
             />
           </Reveal>
           <Reveal className="careers-intro-copy" delay={80}>
-            <p className="eyebrow">Life at Veyra</p>
+            <p className="eyebrow">Life at Globalyn</p>
             <h2>Senior problems. <em>Human</em> pace.</h2>
             <p>
               We work hard, but we do not confuse hours with value. Our teams are small, the context is

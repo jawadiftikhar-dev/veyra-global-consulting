@@ -94,7 +94,7 @@ export default function JobDetail() {
               </div>
               <div className="job-aside-note">
                 <p>Questions about the process?</p>
-                <a href="mailto:careers@veyra.com" className="text-link">careers@veyra.com</a>
+                <a href="mailto:careers@jawadiftikhar.com" className="text-link">careers@jawadiftikhar.com</a>
               </div>
             </Reveal>
           </aside>

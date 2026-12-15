@@ -5,15 +5,15 @@ const sections = [
     id: 'who-we-are',
     title: 'Who we are',
     content: [
-      'Veyra Global Advisory (Pvt.) Ltd. (“Veyra”, “we”, “us”) is an independent strategy, design and technology consultancy headquartered at Office 701, Emerald Tower, Jinnah Avenue, Blue Area, Islamabad 44000, Pakistan.',
-      'For personal data processed in connection with this website and our client relationships, Veyra is the controller unless we say otherwise in a specific engagement.',
+      'Globalyn Global Advisory (Pvt.) Ltd. (“Globalyn”, “we”, “us”) is an independent strategy, design and technology consultancy headquartered at Office 701, Emerald Tower, Jinnah Avenue, Blue Area, Islamabad 44000, Pakistan.',
+      'For personal data processed in connection with this website and our client relationships, Globalyn is the controller unless we say otherwise in a specific engagement.',
     ],
   },
   {
     id: 'scope',
     title: 'What this notice covers',
     content: [
-      'This notice explains how we collect, use, share and protect personal data when you visit veyra.com, contact us, apply for a role, subscribe to our communications or work with us as a client, partner or supplier.',
+      'This notice explains how we collect, use, share and protect personal data when you visit globalyn.jawadiftikhar.com, contact us, apply for a role, subscribe to our communications or work with us as a client, partner or supplier.',
       'It does not cover data processed on behalf of a client under their instructions. In those circumstances the client is the controller and their privacy notice applies. We handle that data under our contract with them.',
     ],
   },
@@ -74,7 +74,7 @@ const sections = [
     title: 'Sharing and international transfers',
     content: [
       'We share data only where necessary with: service providers who support our website, email, document storage, recruitment and finance operations; professional advisers such as lawyers and auditors; and authorities where required by law.',
-      'Veyra operates across Pakistan, with offices in Islamabad, Karachi, Lahore and Peshawar. Where personal data is transferred internationally, we use appropriate safeguards such as standard contractual clauses and apply additional controls where required.',
+      'Globalyn operates across Pakistan, with offices in Islamabad, Karachi, Lahore and Peshawar. Where personal data is transferred internationally, we use appropriate safeguards such as standard contractual clauses and apply additional controls where required.',
     ],
   },
   {
@@ -89,7 +89,7 @@ const sections = [
     title: 'Your rights',
     content: [
       'Depending on where you live, you may have the right to access, correct, delete or restrict processing of your data, to object to certain processing, to data portability, and to withdraw consent. You also have the right to complain to a supervisory authority, such as the relevant data protection authority in Pakistan or your local jurisdiction.',
-      'To make a request, email privacy@veyra.com. We may need to verify your identity. We aim to acknowledge requests within two working days and respond within one month.',
+      'To make a request, email privacy@jawadiftikhar.com. We may need to verify your identity. We aim to acknowledge requests within two working days and respond within one month.',
     ],
   },
   {
@@ -111,7 +111,7 @@ const sections = [
     title: 'Changes and contact',
     content: [
       'We may update this notice as our work or the law changes. The date at the top shows the latest version. Material changes will be communicated where appropriate.',
-      'For privacy questions, contact privacy@veyra.com or write to Veyra Global Advisory (Pvt.) Ltd., Office 701, Emerald Tower, Jinnah Avenue, Blue Area, Islamabad 44000, Pakistan.',
+      'For privacy questions, contact privacy@jawadiftikhar.com or write to Globalyn Global Advisory (Pvt.) Ltd., Office 701, Emerald Tower, Jinnah Avenue, Blue Area, Islamabad 44000, Pakistan.',
     ],
   },
 ];
@@ -120,7 +120,7 @@ export default function Privacy() {
   return (
     <LegalPage
       title="Privacy notice"
-      description="How Veyra collects, uses and protects personal data."
+      description="How Globalyn collects, uses and protects personal data."
       updated="1 December 2026"
       intro="We treat personal data the way we treat a confidence: collect what you need, use it for the reason it was given, and be clear about what happens next."
       sections={sections}

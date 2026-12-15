@@ -93,8 +93,8 @@ export function LegalPage({ title, description, updated, intro, sections, childr
           {children}
           <div className="legal-contact">
             <p>Questions about this policy?</p>
-            <a href="mailto:privacy@veyra.com" className="text-link">privacy@veyra.com <ArrowUpRight size={15} /></a>
-            <Link to="/contact" className="text-link">Contact Veyra <ArrowUpRight size={15} /></Link>
+            <a href="mailto:privacy@jawadiftikhar.com" className="text-link">privacy@jawadiftikhar.com <ArrowUpRight size={15} /></a>
+            <Link to="/contact" className="text-link">Contact Globalyn <ArrowUpRight size={15} /></Link>
           </div>
         </article>
       </div>

@@ -1,12 +1,12 @@
 export const company = {
-  name: 'Veyra',
-  legalName: 'Veyra Global Advisory (Pvt.) Ltd.',
+  name: 'Globalyn',
+  legalName: 'Globalyn Global Advisory (Pvt.) Ltd.',
   tagline: 'Clarity for consequential decisions.',
   description:
-    'Veyra is an independent strategy, design and technology consultancy. We help leadership teams turn complexity into momentum.',
+    'Globalyn is an independent strategy, design and technology consultancy. We help leadership teams turn complexity into momentum.',
   founded: 2014,
-  email: 'hello@veyra.com',
-  careersEmail: 'careers@veyra.com',
+  email: 'hello@jawadiftikhar.com',
+  careersEmail: 'careers@jawadiftikhar.com',
   phone: '+92 51 280 0182',
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com' },
@@ -29,7 +29,7 @@ export const offices = [
     label: 'Global headquarters',
     address: 'Office 701, Emerald Tower, Jinnah Avenue, Blue Area, Islamabad 44000',
     phone: '+92 51 280 0182',
-    email: 'hello@veyra.com',
+    email: 'hello@jawadiftikhar.com',
     timezone: 'PKT',
     coordinates: { x: 52, y: 30 },
   },
@@ -40,7 +40,7 @@ export const offices = [
     label: 'South',
     address: '12th Floor, Ocean Tower, Clifton Block 9, Karachi 75600',
     phone: '+92 21 3456 0190',
-    email: 'karachi@veyra.com',
+    email: 'karachi@jawadiftikhar.com',
     timezone: 'PKT',
     coordinates: { x: 48, y: 68 },
   },
@@ -51,7 +51,7 @@ export const offices = [
     label: 'East',
     address: '3rd Floor, Arfa Tower, Main Boulevard, Gulberg III, Lahore 54660',
     phone: '+92 42 3578 0148',
-    email: 'lahore@veyra.com',
+    email: 'lahore@jawadiftikhar.com',
     timezone: 'PKT',
     coordinates: { x: 67, y: 42 },
   },
@@ -62,7 +62,7 @@ export const offices = [
     label: 'North',
     address: 'Suite 4, Dean’s Trade Centre, University Road, Peshawar 25000',
     phone: '+92 91 570 0148',
-    email: 'peshawar@veyra.com',
+    email: 'peshawar@jawadiftikhar.com',
     timezone: 'PKT',
     coordinates: { x: 43, y: 20 },
   },
@@ -351,7 +351,7 @@ export const projects = [
       { value: '11 wks', label: 'faster acquisition integration' },
     ],
     quote: {
-      text: 'Veyra did something rare: they made the hard choices feel obvious, then stayed close enough to make sure we could execute them.',
+      text: 'Globalyn did something rare: they made the hard choices feel obvious, then stayed close enough to make sure we could execute them.',
       name: 'Elena Marsh',
       role: 'Chief Operating Officer, Meridian Capital',
     },
@@ -456,7 +456,7 @@ export const projects = [
       { value: '92%', label: 'operator trust score' },
     ],
     quote: {
-      text: 'The model is impressive. What made it useful was the way Veyra designed the relationship between the model and the people running the network.',
+      text: 'The model is impressive. What made it useful was the way Globalyn designed the relationship between the model and the people running the network.',
       name: 'Marcus Bell',
       role: 'Director of Network Operations, Gridline Energy',
     },
@@ -526,7 +526,7 @@ export const projects = [
       { value: '8', label: 'cities on one platform' },
     ],
     quote: {
-      text: 'We had plenty of dashboards. Veyra gave us a decision system.',
+      text: 'We had plenty of dashboards. Globalyn gave us a decision system.',
       name: 'Samir Al-Farsi',
       role: 'Chief Executive Officer, Alto Mobility',
     },
@@ -737,7 +737,7 @@ export const caseStudies = [
       { value: '6', label: 'sites in the first wave' },
     ],
     quote: {
-      text: 'The surprise was how much waste was a consequence of our own rules. Veyra made that impossible to unsee.',
+      text: 'The surprise was how much waste was a consequence of our own rules. Globalyn made that impossible to unsee.',
       name: 'Tomas Eriksen',
       role: 'Group Operations Director, Atlas Materials',
     },
@@ -772,7 +772,7 @@ export const caseStudies = [
       { value: '4', label: 'releases, zero downtime' },
     ],
     quote: {
-      text: 'We finally designed for the member, not for the org chart. Veyra kept us honest about the difference.',
+      text: 'We finally designed for the member, not for the org chart. Globalyn kept us honest about the difference.',
       name: 'Marisa Grant',
       role: 'Chief Member Officer, Kinetic Health',
     },
@@ -860,7 +860,7 @@ export const team = [
     location: 'Islamabad',
     initials: 'AV',
     accent: 'lime',
-    bio: 'Amara founded Veyra in 2014 after leadership roles in financial services and public sector transformation. She works with boards on the decisions that shape an institution’s next decade.',
+    bio: 'Amara founded Globalyn in 2014 after leadership roles in financial services and public sector transformation. She works with boards on the decisions that shape an institution’s next decade.',
     focus: 'Board advisory · Enterprise transformation',
   },
   {
@@ -870,7 +870,7 @@ export const team = [
     location: 'Karachi',
     initials: 'JP',
     accent: 'sky',
-    bio: 'Julian leads Veyra’s Karachi office and its work with technology and financial services clients. He is a former product executive who believes the best strategy is one that survives contact with delivery.',
+    bio: 'Julian leads Globalyn’s Karachi office and its work with technology and financial services clients. He is a former product executive who believes the best strategy is one that survives contact with delivery.',
     focus: 'Growth strategy · Technology',
   },
   {
@@ -880,7 +880,7 @@ export const team = [
     location: 'Islamabad',
     initials: 'LH',
     accent: 'clay',
-    bio: 'Leila shapes Veyra’s strategy and its point of view on transformation. She has worked across healthcare, consumer and public systems, and is known for making complex choices legible to large groups.',
+    bio: 'Leila shapes Globalyn’s strategy and its point of view on transformation. She has worked across healthcare, consumer and public systems, and is known for making complex choices legible to large groups.',
     focus: 'Strategy · Organisational change',
   },
   {
@@ -900,7 +900,7 @@ export const team = [
     location: 'Karachi',
     initials: 'SR',
     accent: 'sand',
-    bio: 'Sofia leads experience design across Veyra. She has spent two decades helping service organisations see their own operations through the eyes of the people they serve.',
+    bio: 'Sofia leads experience design across Globalyn. She has spent two decades helping service organisations see their own operations through the eyes of the people they serve.',
     focus: 'Service design · Customer strategy',
   },
   {
@@ -938,7 +938,7 @@ export const team = [
 export const testimonials = [
   {
     quote:
-      'Veyra did something rare: they made the hard choices feel obvious, then stayed close enough to make sure we could execute them.',
+      'Globalyn did something rare: they made the hard choices feel obvious, then stayed close enough to make sure we could execute them.',
     name: 'Elena Marsh',
     role: 'Chief Operating Officer',
     company: 'Meridian Capital',
@@ -965,7 +965,7 @@ export const testimonials = [
   },
   {
     quote:
-      'The model is impressive. What made it useful was the way Veyra designed the relationship between the model and the people running the network.',
+      'The model is impressive. What made it useful was the way Globalyn designed the relationship between the model and the people running the network.',
     name: 'Marcus Bell',
     role: 'Director of Network Operations',
     company: 'Gridline Energy',
@@ -974,7 +974,7 @@ export const testimonials = [
   },
   {
     quote:
-      'We had plenty of dashboards. Veyra gave us a decision system.',
+      'We had plenty of dashboards. Globalyn gave us a decision system.',
     name: 'Samir Al-Farsi',
     role: 'Chief Executive Officer',
     company: 'Alto Mobility',
@@ -1290,7 +1290,7 @@ export const jobs = [
       'Structure ambiguous problems into clear, testable work plans.',
       'Facilitate executive working sessions and build trusted client relationships.',
       'Lead analysis, synthesis and the development of practical recommendations.',
-      'Coach consultants and contribute to Veyra’s thought leadership.',
+      'Coach consultants and contribute to Globalyn’s thought leadership.',
     ],
     requirements: [
       '5+ years in strategy consulting, corporate strategy or a comparable role.',
@@ -1348,7 +1348,7 @@ export const jobs = [
       'Design and ship reliable applications using modern foundation models and classical ML.',
       'Build evaluation, observability and guardrails appropriate to the risk context.',
       'Work directly with clients and domain experts to shape the use case.',
-      'Contribute reusable patterns to Veyra’s AI engineering practice.',
+      'Contribute reusable patterns to Globalyn’s AI engineering practice.',
     ],
     requirements: [
       '4+ years of software engineering, including 2+ years applied AI or ML.',
@@ -1377,7 +1377,7 @@ export const jobs = [
       'Lead multi-disciplinary delivery teams and manage client relationships day to day.',
       'Translate strategic intent into workstream plans, governance and measurable outcomes.',
       'Manage commercial performance, scope and risk on engagements.',
-      'Grow Veyra’s relationships and reputation across Pakistan.',
+      'Grow Globalyn’s relationships and reputation across Pakistan.',
     ],
     requirements: [
       '6+ years in consulting, transformation or a relevant operating role.',
@@ -1401,7 +1401,7 @@ export const jobs = [
     salary: 'Rs 4,000,000–6,000,000 + bonus',
     posted: '2026-10-28',
     summary:
-      'Shape the experience of working at Veyra as we grow across four Pakistani cities, with a focus on performance, learning and belonging.',
+      'Shape the experience of working at Globalyn as we grow across four Pakistani cities, with a focus on performance, learning and belonging.',
     responsibilities: [
       'Partner with practice leaders on talent planning and performance.',
       'Design and run learning and development programmes.',
@@ -1446,7 +1446,7 @@ export const jobs = [
     benefits: [
       'A 9-month engagement with extension potential',
       'Flexible working arrangements',
-      'Access to Veyra’s learning community',
+      'Access to Globalyn’s learning community',
       'A collaborative, low-ego team',
     ],
   },
@@ -1464,7 +1464,7 @@ export const resources = [
       'A survey of 600 senior executives on where decision quality creates or destroys enterprise value.',
     accent: 'sage',
     content:
-      'DECISION ADVANTAGE INDEX 2026\n\nA Veyra research report\n\nKEY FINDINGS\n\n1. Companies that explicitly assign decision ownership grow revenue 1.7x faster than those that rely on consensus.\n\n2. Only 29% of executives say they can see the cost of a delayed decision in their organisation.\n\n3. The highest-performing organisations use fewer approval forums and more explicit risk tolerances.\n\n4. AI improves decision quality only when the underlying decision is already well defined.\n\n5. Board time is still concentrated on information review rather than choice.\n\nMETHODOLOGY\n\nThe index is based on a survey of 600 senior executives across financial services, healthcare, consumer, technology, manufacturing and the public sector, supplemented by 24 in-depth interviews.\n\nFIVE PRACTICES THAT CORRELATE WITH PERFORMANCE\n\n- Name one accountable owner for every consequential decision.\n- Make the cost of waiting visible.\n- Separate advice from authority.\n- Design a reversible path where possible.\n- Review decisions for quality, not just outcome.\n\nFor the full report and data appendix, contact hello@veyra.com.',
+      'DECISION ADVANTAGE INDEX 2026\n\nA Globalyn research report\n\nKEY FINDINGS\n\n1. Companies that explicitly assign decision ownership grow revenue 1.7x faster than those that rely on consensus.\n\n2. Only 29% of executives say they can see the cost of a delayed decision in their organisation.\n\n3. The highest-performing organisations use fewer approval forums and more explicit risk tolerances.\n\n4. AI improves decision quality only when the underlying decision is already well defined.\n\n5. Board time is still concentrated on information review rather than choice.\n\nMETHODOLOGY\n\nThe index is based on a survey of 600 senior executives across financial services, healthcare, consumer, technology, manufacturing and the public sector, supplemented by 24 in-depth interviews.\n\nFIVE PRACTICES THAT CORRELATE WITH PERFORMANCE\n\n- Name one accountable owner for every consequential decision.\n- Make the cost of waiting visible.\n- Separate advice from authority.\n- Design a reversible path where possible.\n- Review decisions for quality, not just outcome.\n\nFor the full report and data appendix, contact hello@jawadiftikhar.com.',
   },
   {
     slug: 'operating-model-field-guide',
@@ -1477,7 +1477,7 @@ export const resources = [
       'A practical set of questions for leaders redesigning how work gets decided, owned and measured.',
     accent: 'sky',
     content:
-      'THE OPERATING MODEL FIELD GUIDE\n\nA practical resource from Veyra\n\nSTART WITH THE WORK\n\nAn operating model is not an org chart. It is how an organisation turns intent into decisions and outcomes.\n\nFIVE LENSES\n\n1. Value: Where does the organisation genuinely create value, and for whom?\n\n2. Decisions: Who owns the choices that matter, and with what evidence?\n\n3. Capabilities: What must the organisation be excellent at, versus merely competent?\n\n4. Flow: Where does work wait, and why?\n\n5. Measures: What does the organisation see, and what does it ignore?\n\nFIVE QUESTIONS TO ASK THIS WEEK\n\n- Which decision takes the longest, and who owns it?\n- Where do we have accountability without authority?\n- What are we measuring only because we always have?\n- Which shared service genuinely benefits from scale?\n- What would we stop doing if we redesigned today?\n\nA NOTE ON DESIGN\n\nDesign the model for the 80% of work that repeats, then create a clear route for the 20% that does not. Complexity is not a badge of seriousness.\n\nFor a facilitated workshop using this guide, contact hello@veyra.com.',
+      'THE OPERATING MODEL FIELD GUIDE\n\nA practical resource from Globalyn\n\nSTART WITH THE WORK\n\nAn operating model is not an org chart. It is how an organisation turns intent into decisions and outcomes.\n\nFIVE LENSES\n\n1. Value: Where does the organisation genuinely create value, and for whom?\n\n2. Decisions: Who owns the choices that matter, and with what evidence?\n\n3. Capabilities: What must the organisation be excellent at, versus merely competent?\n\n4. Flow: Where does work wait, and why?\n\n5. Measures: What does the organisation see, and what does it ignore?\n\nFIVE QUESTIONS TO ASK THIS WEEK\n\n- Which decision takes the longest, and who owns it?\n- Where do we have accountability without authority?\n- What are we measuring only because we always have?\n- Which shared service genuinely benefits from scale?\n- What would we stop doing if we redesigned today?\n\nA NOTE ON DESIGN\n\nDesign the model for the 80% of work that repeats, then create a clear route for the 20% that does not. Complexity is not a badge of seriousness.\n\nFor a facilitated workshop using this guide, contact hello@jawadiftikhar.com.',
   },
   {
     slug: 'ai-governance-checklist',
@@ -1490,7 +1490,7 @@ export const resources = [
       'The questions to answer before an AI system reaches a customer, a clinician or a credit decision.',
     accent: 'plum',
     content:
-      'AI GOVERNANCE CHECKLIST\n\nA Veyra working resource\n\nPURPOSE AND OWNERSHIP\n\n[ ] The decision the system supports is clearly defined.\n[ ] A named human owner is accountable for the system.\n[ ] The consequence of an error is understood.\n[ ] The system has an explicit stop condition.\n\nDATA\n\n[ ] Data sources have a lawful and documented purpose.\n[ ] Known gaps and proxies have been assessed.\n[ ] Data quality is monitored in production.\n[ ] Retention and deletion are defined.\n\nMODEL AND EVALUATION\n\n[ ] Evaluation reflects the context of use, not just a benchmark.\n[ ] Failure modes have been tested, including edge cases.\n[ ] Performance is monitored for drift.\n[ ] Uncertainty is communicated appropriately.\n\nHUMAN OVERSIGHT\n\n[ ] A human can understand the basis of a recommendation.\n[ ] There is a route to challenge or override.\n[ ] Users have been involved in the design.\n[ ] Escalation is fast enough for the consequence.\n\nGOVERNANCE\n\n[ ] A review forum has real authority.\n[ ] Incidents have an owner and a response path.\n[ ] The system is included in the enterprise risk register.\n[ ] Lessons feed back into the next release.\n\nThis checklist is a starting point, not a substitute for legal or regulatory advice.',
+      'AI GOVERNANCE CHECKLIST\n\nA Globalyn working resource\n\nPURPOSE AND OWNERSHIP\n\n[ ] The decision the system supports is clearly defined.\n[ ] A named human owner is accountable for the system.\n[ ] The consequence of an error is understood.\n[ ] The system has an explicit stop condition.\n\nDATA\n\n[ ] Data sources have a lawful and documented purpose.\n[ ] Known gaps and proxies have been assessed.\n[ ] Data quality is monitored in production.\n[ ] Retention and deletion are defined.\n\nMODEL AND EVALUATION\n\n[ ] Evaluation reflects the context of use, not just a benchmark.\n[ ] Failure modes have been tested, including edge cases.\n[ ] Performance is monitored for drift.\n[ ] Uncertainty is communicated appropriately.\n\nHUMAN OVERSIGHT\n\n[ ] A human can understand the basis of a recommendation.\n[ ] There is a route to challenge or override.\n[ ] Users have been involved in the design.\n[ ] Escalation is fast enough for the consequence.\n\nGOVERNANCE\n\n[ ] A review forum has real authority.\n[ ] Incidents have an owner and a response path.\n[ ] The system is included in the enterprise risk register.\n[ ] Lessons feed back into the next release.\n\nThis checklist is a starting point, not a substitute for legal or regulatory advice.',
   },
   {
     slug: 'customer-trust-blueprint',
@@ -1503,7 +1503,7 @@ export const resources = [
       'How to find, design and measure the moments that create trust in a digital service.',
     accent: 'clay',
     content:
-      'CUSTOMER TRUST BLUEPRINT\n\nA Veyra playbook\n\nTRUST IS BUILT IN THE GAPS\n\nPeople trust a service most when their expectation and the next event match. The moments of uncertainty matter disproportionately.\n\nTHREE TRUST MOMENTS\n\n1. The first consequential action: Can I see what will happen?\n2. The failure: Do I know what went wrong and what happens next?\n3. The waiting: Am I kept informed without being overwhelmed?\n\nA FOUR-STEP METHOD\n\nMap: Collect moments of uncertainty, not just complaints.\nTest: Prototype the language, evidence and recovery path.\nMeasure: Use behaviour and resolution, not satisfaction alone.\nEmbed: Put the moments into service standards and product quality gates.\n\nDESIGN PRINCIPLES\n\n- Say what you know and what you do not.\n- Make the next step visible.\n- Give people a route back.\n- Do not use reassurance where evidence is possible.\n\nFor a trust diagnostic, contact hello@veyra.com.',
+      'CUSTOMER TRUST BLUEPRINT\n\nA Globalyn playbook\n\nTRUST IS BUILT IN THE GAPS\n\nPeople trust a service most when their expectation and the next event match. The moments of uncertainty matter disproportionately.\n\nTHREE TRUST MOMENTS\n\n1. The first consequential action: Can I see what will happen?\n2. The failure: Do I know what went wrong and what happens next?\n3. The waiting: Am I kept informed without being overwhelmed?\n\nA FOUR-STEP METHOD\n\nMap: Collect moments of uncertainty, not just complaints.\nTest: Prototype the language, evidence and recovery path.\nMeasure: Use behaviour and resolution, not satisfaction alone.\nEmbed: Put the moments into service standards and product quality gates.\n\nDESIGN PRINCIPLES\n\n- Say what you know and what you do not.\n- Make the next step visible.\n- Give people a route back.\n- Do not use reassurance where evidence is possible.\n\nFor a trust diagnostic, contact hello@jawadiftikhar.com.',
   },
   {
     slug: 'transformation-that-pays',
@@ -1516,11 +1516,11 @@ export const resources = [
       'A concise board-level briefing on designing transformation for value, pace and durable capability.',
     accent: 'lime',
     content:
-      'TRANSFORMATION THAT PAYS\n\nA board briefing from Veyra\n\nTHE QUESTION BEHIND THE QUESTION\n\nBoards often ask whether a transformation will deliver its business case. A better question: what would have to be true for this to be worth continuing after year one?\n\nFOUR TESTS\n\n1. Is the value specific enough to be wrong?\n2. Is the operating model changing, or only the technology?\n3. Does the organisation have the capability to sustain it?\n4. What will we stop if the evidence changes?\n\nTHE COST OF FALSE MOMENTUM\n\nLarge programmes create their own social gravity. Stopping feels like failure. Boards can counter this by defining decision points in advance and separating the quality of a decision from its outcome.\n\nA PRACTICAL BOARD RHYTHM\n\n- Quarterly value and learning review.\n- A standing view of the top five risks.\n- Direct exposure to customers and frontline teams.\n- A named executive owner with real authority.\n\nFor board advisory support, contact hello@veyra.com.',
+      'TRANSFORMATION THAT PAYS\n\nA board briefing from Globalyn\n\nTHE QUESTION BEHIND THE QUESTION\n\nBoards often ask whether a transformation will deliver its business case. A better question: what would have to be true for this to be worth continuing after year one?\n\nFOUR TESTS\n\n1. Is the value specific enough to be wrong?\n2. Is the operating model changing, or only the technology?\n3. Does the organisation have the capability to sustain it?\n4. What will we stop if the evidence changes?\n\nTHE COST OF FALSE MOMENTUM\n\nLarge programmes create their own social gravity. Stopping feels like failure. Boards can counter this by defining decision points in advance and separating the quality of a decision from its outcome.\n\nA PRACTICAL BOARD RHYTHM\n\n- Quarterly value and learning review.\n- A standing view of the top five risks.\n- Direct exposure to customers and frontline teams.\n- A named executive owner with real authority.\n\nFor board advisory support, contact hello@jawadiftikhar.com.',
   },
   {
-    slug: 'veyra-2026-outlook',
-    title: 'Veyra 2026 outlook: the decade of discernment',
+    slug: 'globalyn-2026-outlook',
+    title: 'Globalyn 2026 outlook: the decade of discernment',
     category: 'Research',
     format: 'Outlook',
     pages: 28,
@@ -1529,7 +1529,7 @@ export const resources = [
       'Our annual view on the forces shaping enterprise decisions, from AI to trust to the new shape of work.',
     accent: 'sand',
     content:
-      'VEYRA 2026 OUTLOOK\n\nThe decade of discernment\n\nINTRODUCTION\n\nMore information has not made decisions easier. It has made the quality of attention the scarce resource.\n\nFIVE SHIFTS\n\n1. From AI experimentation to AI accountability.\n2. From customer experience to customer trust.\n3. From transformation programmes to operating model choices.\n4. From talent as a market to capability as an architecture.\n5. From global efficiency to local resilience.\n\nWHAT THIS MEANS FOR LEADERS\n\nThe winners will not be the organisations with the most data or the loudest strategy. They will be the ones that can see clearly, decide honestly and keep a promise when conditions change.\n\nA YEAR OF DISCERNMENT\n\nWe expect 2026 to reward organisations that choose fewer things and do them with more care. That is not a slower strategy. It is a more effective one.\n\nFor a conversation about what this means for your organisation, contact hello@veyra.com.',
+      'GLOBALYN 2026 OUTLOOK\n\nThe decade of discernment\n\nINTRODUCTION\n\nMore information has not made decisions easier. It has made the quality of attention the scarce resource.\n\nFIVE SHIFTS\n\n1. From AI experimentation to AI accountability.\n2. From customer experience to customer trust.\n3. From transformation programmes to operating model choices.\n4. From talent as a market to capability as an architecture.\n5. From global efficiency to local resilience.\n\nWHAT THIS MEANS FOR LEADERS\n\nThe winners will not be the organisations with the most data or the loudest strategy. They will be the ones that can see clearly, decide honestly and keep a promise when conditions change.\n\nA YEAR OF DISCERNMENT\n\nWe expect 2026 to reward organisations that choose fewer things and do them with more care. That is not a slower strategy. It is a more effective one.\n\nFor a conversation about what this means for your organisation, contact hello@jawadiftikhar.com.',
   },
 ];
 
@@ -1550,19 +1550,19 @@ export const partners = [
 
 export const faqs = [
   {
-    category: 'Working with Veyra',
+    category: 'Working with Globalyn',
     question: 'What kinds of organisations do you work with?',
     answer:
       'We work with large enterprises, growth-stage companies, public institutions and foundations. Our clients typically share a serious ambition and a complex operating reality. We are independent, so we choose engagements where we believe we can create meaningful value.',
   },
   {
-    category: 'Working with Veyra',
+    category: 'Working with Globalyn',
     question: 'Are you a strategy firm, a design studio or a technology company?',
     answer:
       'All three, deliberately. We believe the most important problems do not respect those boundaries. A strategy that cannot be delivered is a document. A product without a commercial model is a demo. Our teams combine advisory, design and engineering capability under one accountable engagement.',
   },
   {
-    category: 'Working with Veyra',
+    category: 'Working with Globalyn',
     question: 'Where are you based?',
     answer:
       'Our headquarters are in Islamabad, with teams in Karachi, Lahore and Peshawar. We work with clients across Pakistan and internationally.',
@@ -1601,7 +1601,7 @@ export const faqs = [
     category: 'Careers',
     question: 'Do you offer internships or graduate roles?',
     answer:
-      'We run a small graduate programme and a summer associate programme in Islamabad and Karachi. Applications open in the autumn. You can register for alerts by writing to careers@veyra.com.',
+      'We run a small graduate programme and a summer associate programme in Islamabad and Karachi. Applications open in the autumn. You can register for alerts by writing to careers@jawadiftikhar.com.',
   },
   {
     category: 'Careers',
@@ -1631,7 +1631,7 @@ export const faqs = [
     category: 'Privacy',
     question: 'How do I make a data request?',
     answer:
-      'Write to privacy@veyra.com with the nature of your request. We will acknowledge it within two working days and respond in line with applicable data protection law, normally within one month.',
+      'Write to privacy@jawadiftikhar.com with the nature of your request. We will acknowledge it within two working days and respond in line with applicable data protection law, normally within one month.',
   },
   {
     category: 'Privacy',
@@ -1713,16 +1713,16 @@ export const pricing = {
 };
 
 export const searchablePages = [
-  { type: 'Page', title: 'About Veyra', description: 'Our story, mission, values and leadership.', path: '/about' },
+  { type: 'Page', title: 'About Globalyn', description: 'Our story, mission, values and leadership.', path: '/about' },
   { type: 'Page', title: 'Services', description: 'Strategy, digital, data, experience, cyber and operations.', path: '/services' },
   { type: 'Page', title: 'Industries', description: 'The sectors we serve and understand.', path: '/industries' },
   { type: 'Page', title: 'Work', description: 'Selected projects and client outcomes.', path: '/work' },
   { type: 'Page', title: 'Case studies', description: 'In-depth client stories.', path: '/case-studies' },
-  { type: 'Page', title: 'Pricing', description: 'Ways to work with Veyra and a pricing calculator.', path: '/pricing' },
-  { type: 'Page', title: 'Our team', description: 'The partners and leaders behind Veyra.', path: '/team' },
+  { type: 'Page', title: 'Pricing', description: 'Ways to work with Globalyn and a pricing calculator.', path: '/pricing' },
+  { type: 'Page', title: 'Our team', description: 'The partners and leaders behind Globalyn.', path: '/team' },
   { type: 'Page', title: 'Testimonials', description: 'What clients say about working with us.', path: '/testimonials' },
   { type: 'Page', title: 'Journal', description: 'Perspectives on strategy, technology, design and culture.', path: '/journal' },
-  { type: 'Page', title: 'Careers', description: 'Open roles and life at Veyra.', path: '/careers' },
+  { type: 'Page', title: 'Careers', description: 'Open roles and life at Globalyn.', path: '/careers' },
   { type: 'Page', title: 'Contact', description: 'Start a conversation with our team.', path: '/contact' },
   { type: 'Page', title: 'FAQ', description: 'Answers to common questions.', path: '/faq' },
   { type: 'Page', title: 'Partners', description: 'The organisations we work with.', path: '/partners' },
@@ -1827,7 +1827,7 @@ export const navItems = [
     label: 'Company',
     path: '/about',
     dropdown: [
-      { label: 'About Veyra', path: '/about', description: 'Our story, values and ambition.' },
+      { label: 'About Globalyn', path: '/about', description: 'Our story, values and ambition.' },
       { label: 'Our team', path: '/team', description: 'The people accountable for the work.' },
       { label: 'Careers', path: '/careers', description: 'Build consequential things with us.' },
       { label: 'Partners', path: '/partners', description: 'The organisations we grow with.' },

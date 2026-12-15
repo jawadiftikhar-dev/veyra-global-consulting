@@ -6,7 +6,7 @@ export function ResourceCard({ resource }) {
 
   const download = () => {
     const body = [
-      `VEYRA · ${resource.format.toUpperCase()}`,
+      `GLOBALYN · ${resource.format.toUpperCase()}`,
       resource.title,
       `Published ${new Date(resource.date).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })} · ${resource.pages} pages`,
       '',
@@ -15,14 +15,14 @@ export function ResourceCard({ resource }) {
       resource.content,
       '',
       '─'.repeat(56),
-      'Veyra · Clarity for consequential decisions.',
-      'hello@veyra.com · veyra.com',
+      'Globalyn · Clarity for consequential decisions.',
+      'hello@jawadiftikhar.com · globalyn.jawadiftikhar.com',
     ].join('\n');
     const blob = new Blob([body], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement('a');
     anchor.href = url;
-    anchor.download = `veyra-${resource.slug}.txt`;
+    anchor.download = `globalyn-${resource.slug}.txt`;
     document.body.appendChild(anchor);
     anchor.click();
     anchor.remove();

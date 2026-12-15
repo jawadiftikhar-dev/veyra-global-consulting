@@ -9,7 +9,7 @@ import react from '@vitejs/plugin-react';
 function preloadCriticalFonts() {
   let base = '/';
   return {
-    name: 'veyra-preload-critical-fonts',
+    name: 'globalyn-preload-critical-fonts',
     apply: 'build',
     enforce: 'post',
     configResolved(config) {

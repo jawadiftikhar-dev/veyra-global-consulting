@@ -19,7 +19,7 @@ export default function Journal() {
   usePageMeta({
     title: 'Journal',
     description:
-      'Veyra’s journal of ideas on strategy, AI, design, culture and the decisions shaping modern organisations.',
+      'Globalyn’s journal of ideas on strategy, AI, design, culture and the decisions shaping modern organisations.',
   });
 
   const filtered = useMemo(() => {

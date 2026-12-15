@@ -10,10 +10,10 @@ import { PurgeCSS } from 'purgecss';
 const root = process.cwd();
 const dist = path.join(root, 'dist');
 const ssrEntry = path.join(root, 'dist-ssr', 'entry-server.js');
-const siteUrl = (process.env.VITE_SITE_URL || process.env.SITE_URL || 'https://veyra.com').replace(/\/$/, '');
+const siteUrl = (process.env.VITE_SITE_URL || process.env.SITE_URL || 'https://globalyn.jawadiftikhar.com').replace(/\/$/, '');
 const base = (process.env.GITHUB_PAGES_BASE || '/').replace(/\/$/, '');
 const defaultDescription =
-  'Veyra is an independent global consultancy shaping strategy, digital products and intelligent operations for ambitious organisations.';
+  'Globalyn is an independent global consultancy shaping strategy, digital products and intelligent operations for ambitious organisations.';
 
 const { renderRoute } = await import(pathToFileURL(ssrEntry).href);
 const shell = await readFile(path.join(dist, 'index.html'), 'utf8');
@@ -58,7 +58,7 @@ function upsertCanonical(html, href) {
 }
 
 function applyMeta(html, meta, route) {
-  const fullTitle = meta?.title ? `${meta.title} | Veyra` : 'Veyra — Clarity for consequential decisions';
+  const fullTitle = meta?.title ? `${meta.title} | Globalyn` : 'Globalyn — Clarity for consequential decisions';
   const description = meta?.description || defaultDescription;
   const type = meta?.type || 'website';
   const pagePath = meta?.path || route;
@@ -72,7 +72,7 @@ function applyMeta(html, meta, route) {
       name: fullTitle,
       description,
       url: pageUrl,
-      isPartOf: { '@type': 'WebSite', name: 'Veyra', url: siteUrl },
+      isPartOf: { '@type': 'WebSite', name: 'Globalyn', url: siteUrl },
     };
 
   let output = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(fullTitle)}</title>`);

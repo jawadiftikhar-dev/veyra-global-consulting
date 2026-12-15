@@ -1,8 +1,8 @@
 # Asset Licences
 
-This document records the ownership and licensing of the visual assets and third-party dependencies used in the Veyra Global Consulting website.
+This document records the ownership and licensing of the visual assets and third-party dependencies used in the Globalyn Global Consulting website.
 
-Project: **Veyra Global Consulting**  
+Project: **Globalyn Global Consulting**  
 Owner: **Jawad Iftikhar**  
 Copyright: **© 2026 Jawad Iftikhar**
 
@@ -16,7 +16,7 @@ This includes:
 
 - Every image under `public/images/`
 - `public/og-image.jpg`
-- The Veyra logo mark and wordmark
+- The Globalyn logo mark and wordmark
 - `public/favicon.svg`
 - Generated application icons: `icon-192.png`, `icon-512.png` and `apple-touch-icon.png`
 
@@ -56,7 +56,7 @@ The application source code is licensed under the **MIT License**.
 - Copyright: © 2026 Jawad Iftikhar
 - Full text: `LICENSE`
 
-The MIT licence applies to the source code and software. It does not transfer ownership of the project image assets, brand identity or the Veyra name.
+The MIT licence applies to the source code and software. It does not transfer ownership of the project image assets, brand identity or the Globalyn name.
 
 ## 5. Third-Party Software
 

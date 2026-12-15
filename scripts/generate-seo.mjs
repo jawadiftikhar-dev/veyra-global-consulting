@@ -12,7 +12,7 @@ import {
   services,
 } from '../src/data/content.js';
 
-const SITE_URL = (process.env.SITE_URL || process.env.VITE_SITE_URL || 'https://veyra.com').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || process.env.VITE_SITE_URL || 'https://globalyn.jawadiftikhar.com').replace(/\/$/, '');
 const root = process.cwd();
 const today = new Date().toISOString().slice(0, 10);
 
@@ -118,7 +118,7 @@ const feedItems = posts
 const feed = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Veyra Journal</title>
+    <title>Globalyn Journal</title>
     <link>${SITE_URL}/journal</link>
     <description>Ideas on strategy, technology, design and the craft of deciding well.</description>
     <language>en-GB</language>

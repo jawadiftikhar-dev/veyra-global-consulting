@@ -15,7 +15,7 @@ export default function Testimonials() {
   usePageMeta({
     title: 'Client voices',
     description:
-      'What clients say about working with Veyra across financial services, healthcare, retail, energy, manufacturing and the public sector.',
+      'What clients say about working with Globalyn across financial services, healthcare, retail, energy, manufacturing and the public sector.',
   });
 
   const filtered = useMemo(

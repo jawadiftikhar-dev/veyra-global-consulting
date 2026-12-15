@@ -13,7 +13,7 @@ const timeline = [
   {
     year: '2014',
     title: 'A different kind of firm',
-    text: 'Amara Voss founded Veyra in Islamabad with a simple conviction: the people who shape the answer should stay accountable for making it real.',
+    text: 'Amara Voss founded Globalyn in Islamabad with a simple conviction: the people who shape the answer should stay accountable for making it real.',
   },
   {
     year: '2017',
@@ -28,7 +28,7 @@ const timeline = [
   {
     year: '2023',
     title: 'One team, four cities',
-    text: 'Veyra expanded to Karachi, Lahore and Peshawar while keeping a deliberately small, senior-led model.',
+    text: 'Globalyn expanded to Karachi, Lahore and Peshawar while keeping a deliberately small, senior-led model.',
   },
   {
     year: '2026',
@@ -64,13 +64,13 @@ export default function About() {
   usePageMeta({
     title: 'About',
     description:
-      'Veyra is an independent global consultancy founded in 2014. Learn about our story, mission, values and the people behind the work.',
+      'Globalyn is an independent global consultancy founded in 2014. Learn about our story, mission, values and the people behind the work.',
   });
 
   return (
     <>
       <PageHero
-        eyebrow="About Veyra"
+        eyebrow="About Globalyn"
         title="Built for the moments that define what comes next."
         description="We are an independent consultancy of strategists, designers, engineers and operators. We work where the stakes are high and the answer is not obvious."
         breadcrumbs={[{ label: 'About' }]}
@@ -86,7 +86,7 @@ export default function About() {
           </Reveal>
           <Reveal className="about-intro-copy" delay={100}>
             <p>
-              Veyra began in 2014 with three people, a shared table and a frustration: too much advice
+              Globalyn began in 2014 with three people, a shared table and a frustration: too much advice
               was separated from the reality of making it work. We wanted to be close enough to the
               detail to be useful, and independent enough to say what we saw.
             </p>
@@ -112,7 +112,7 @@ export default function About() {
               sizes="(max-width: 1020px) 100vw, 60vw"
             />
             <div className="about-visual-caption">
-              <span>Veyra / Islamabad</span>
+              <span>Globalyn / Islamabad</span>
               <span>Est. 2014</span>
             </div>
           </Reveal>

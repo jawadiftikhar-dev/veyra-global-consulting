@@ -102,7 +102,7 @@ export function ContactWizard() {
     if (!validate(3)) return;
     setStatus('loading');
     window.setTimeout(() => {
-      const ref = `VYR-${new Date().getFullYear()}-${Math.floor(1000 + Math.random() * 9000)}`;
+      const ref = `GLN-${new Date().getFullYear()}-${Math.floor(1000 + Math.random() * 9000)}`;
       setReference(ref);
       setStatus('success');
       notify('Your inquiry has been received. Our team will be in touch shortly.', 'success', {
@@ -312,7 +312,7 @@ export function ContactWizard() {
                 aria-invalid={Boolean(errors.consent)}
               />
               <span>
-                I’m happy for Veyra to contact me about this inquiry. I have read the{' '}
+                I’m happy for Globalyn to contact me about this inquiry. I have read the{' '}
                 <Link to="/privacy">privacy notice</Link>.
               </span>
             </label>

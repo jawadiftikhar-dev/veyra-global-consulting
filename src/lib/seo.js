@@ -93,7 +93,7 @@ export function faqSchema(faqs) {
   };
 }
 
-export function creativeWorkSchema({ title, description, path, image, creator = 'Veyra' }) {
+export function creativeWorkSchema({ title, description, path, image, creator = 'Globalyn' }) {
   return {
     '@context': 'https://schema.org',
     '@type': 'CreativeWork',
