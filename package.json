@@ -26,7 +26,8 @@
     "build": "node scripts/generate-seo.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr --emptyOutDir && node scripts/prerender-home.mjs",
     "preview": "vite preview",
     "images": "node scripts/prepare-images.mjs",
-    "seo": "node scripts/generate-seo.mjs"
+    "seo": "node scripts/generate-seo.mjs",
+    "qa": "node scripts/qa.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

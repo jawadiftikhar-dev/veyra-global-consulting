@@ -1,5 +1,8 @@
 # Globalyn Global Consulting Business Website
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/globalyn-global-consulting-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/globalyn-global-consulting-template).
+
 A complete corporate website for **Globalyn**, an independent global strategy, design and technology consultancy. Built with React and Vite, using a custom CSS design system, 30+ routes and original project imagery.
 
 - **Live site:** https://globalyn.jawadiftikhar.com/
@@ -9,7 +12,7 @@ A complete corporate website for **Globalyn**, an independent global strategy, d
 
 This repository is a free, open-source business website template released under the [MIT licence](LICENSE).
 
-- [Download the ZIP](https://github.com/jawadcraft/globalyn-global-consulting-template/archive/refs/heads/main.zip)
+- [Download the ZIP](https://github.com/jawadcraft/globalyn-global-consulting-template)
 - [Clone the repository](https://github.com/jawadcraft/globalyn-global-consulting-template)
 - [View the free business website page](https://globalyn.jawadiftikhar.com/free-business-website)
 

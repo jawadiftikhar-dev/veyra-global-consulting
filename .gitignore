@@ -7,3 +7,12 @@ assets-src/generated
 .DS_Store
 .vscode/*
 !.vscode/extensions.json
+
+# --- standard ignores ---
+out/
+.next/
+.env
+*.log
+.playwright-mcp/
+.git__nested_bak/
+*.tsbuildinfo
