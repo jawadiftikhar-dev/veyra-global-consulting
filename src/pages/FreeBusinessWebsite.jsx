@@ -21,7 +21,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 import { breadcrumbSchema, faqSchema, schemaGraph, softwareApplicationSchema } from '../lib/seo';
 
 const GITHUB_URL = 'https://github.com/jawadcraft/globalyn-global-consulting-template';
-const ZIP_URL = `${GITHUB_URL}/archive/refs/heads/main.zip`;
+const SOURCE_URL = GITHUB_URL;
 const PORTFOLIO_URL = 'https://www.jawadiftikhar.com/projects';
 const CONTACT_URL = 'https://www.jawadiftikhar.com#contact';
 const WHATSAPP_URL = 'https://wa.me/923076987496';
@@ -149,8 +149,8 @@ export default function FreeBusinessWebsite() {
               want to start immediately.
             </p>
             <div className="free-download-actions">
-              <a href={ZIP_URL} className="btn btn-primary" target="_blank" rel="noreferrer noopener">
-                Download ZIP <Download size={16} />
+              <a href={SOURCE_URL} className="btn btn-primary" target="_blank" rel="noreferrer noopener">
+                View source code <Download size={16} />
               </a>
               <a href={GITHUB_URL} className="btn btn-ghost" target="_blank" rel="noreferrer noopener">
                 View on GitHub <Github size={16} />
