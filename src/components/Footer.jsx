@@ -129,6 +129,7 @@ export function Footer() {
             </a>
             <a href={assetUrl('sitemap.xml')}>Sitemap</a>
             <a href={assetUrl('feed.xml')}>RSS</a>
+                <a href="https://docs.jawadiftikhar.com/docs/globalyn.html">Documentation</a>
           </div>
         </div>
       </div>
